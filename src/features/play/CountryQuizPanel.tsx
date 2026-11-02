@@ -8,7 +8,15 @@ import { useCountryExercises } from './useCountryExercises'
 import type { CountryExercise } from '@/engine/countryExercises'
 import './country-exercises.css'
 
-export function CountryQuizPanel({ country, onClose }: { country: Country; onClose?: () => void }) {
+export function CountryQuizPanel({
+  country,
+  onClose,
+  heading,
+}: {
+  country: Country
+  onClose?: () => void
+  heading?: string
+}) {
   const { options, loading, failed, retry } = useCountryExercises(country.id)
   const groups = [
     { title: 'Land kennenlernen', items: options.filter((option) => option.exercise.kind === 'profile') },
@@ -46,7 +54,7 @@ export function CountryQuizPanel({ country, onClose }: { country: Country; onClo
       <header className="country-exercise-header">
         <div>
           <Flag entity={country} size="md" />
-          <h2>{country.names.de}</h2>
+          <h2>{heading ?? country.names.de}</h2>
         </div>
         <div className="country-exercise-actions">
           <Link to={`/country/${country.attributes.iso2}`}>

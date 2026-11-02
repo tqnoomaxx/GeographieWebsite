@@ -24,28 +24,28 @@ test('Ein Thema, klare Übungen und nur passende Auswahlmöglichkeiten', async (
   await expect(page.locator('[data-exercise="regional-flags"]')).toBeVisible()
 })
 
-test('Jede Übung und jede angebotene Antwortart startet wirklich den gewählten Spieltyp', async ({
-  page,
-}) => {
-  test.setTimeout(180_000)
-  const errors: string[] = []
-  page.on('pageerror', (error) => errors.push(error.message))
-  for (const exercise of EXERCISES)
-    for (const form of Object.keys(exercise.variants)) {
+for (const exercise of EXERCISES)
+  for (const form of Object.keys(exercise.variants))
+    test(`${exercise.id}/${form}: startet den gewählten Spieltyp`, async ({ page }) => {
+      const errors: string[] = []
+      page.on('pageerror', (error) => errors.push(error.message))
       await page.goto(`play/${exercise.topic}?quiz=${exercise.id}&mode=${form}`)
-      await page.getByRole('button', { name: 'Quiz starten', exact: true }).click()
+      await page
+        .getByRole('button', {
+          name: exercise.kind === 'language-course' ? 'Übung starten' : 'Quiz starten',
+          exact: true,
+        })
+        .click()
       const question = page.locator('[data-question-type]')
-      await expect(question, exercise.id + '/' + form).toBeVisible()
+      await expect(question).toBeVisible()
       const generator = await question.getAttribute('data-generator')
       expect(
         exercise.topic === 'mixed' ||
           exercise.variants[form as keyof typeof exercise.variants]?.includes(generator!),
-        exercise.id + '/' + form,
       ).toBe(true)
       await expect(page.locator('vite-error-overlay')).toHaveCount(0)
-    }
-  expect(errors).toEqual([])
-})
+      expect(errors).toEqual([])
+    })
 
 test('Karte, Schrift und Sammlung behalten die ausgewählte Aufgabe', async ({ page }) => {
   await page.goto('play/regions?quiz=regional-flags')

@@ -347,7 +347,7 @@ test('Setup jeder Kategorie startet eine Runde', async ({ page }) => {
     await page.locator('[data-exercise], .exercise-start').first().waitFor()
     const exercises = page.locator('[data-exercise]')
     if (await exercises.count()) await exercises.first().click()
-    await page.getByRole('button', { name: 'Quiz starten', exact: true }).click()
+    await page.getByRole('button', { name: /^(Quiz|Übung) starten$/ }).click()
     await expect(page.locator('[data-question-type]')).toBeVisible()
   }
 })

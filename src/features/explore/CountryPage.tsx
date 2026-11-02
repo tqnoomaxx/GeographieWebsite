@@ -228,7 +228,7 @@ export default function CountryPage() {
         </Section>
       )}
       <div id="country-exercises">
-        <CountryQuizPanel key={country.id} country={country} />
+        <CountryQuizPanel key={country.id} country={country} heading={`Quizze für ${country.names.de}`} />
       </div>
     </Page>
   )
