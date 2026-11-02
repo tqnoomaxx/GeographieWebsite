@@ -1,4 +1,4 @@
-import languageCourses from './languageCourses.json'
+import languageCourses from './languageCourses.json' with { type: 'json' }
 import type { CategoryId } from '@/engine/types'
 import type { Entity } from '@/domain/types'
 import type { DataResource } from '@/app/DataProvider'
