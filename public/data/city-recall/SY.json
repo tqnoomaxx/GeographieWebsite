@@ -545,7 +545,6 @@
     "Derezor",
     "Deyr əz-Zor",
     "Deyr-el-Zor",
-    "Deyrez-Zor",
     "Deyrizor",
     "Deïr ez Zor",
     "Dêrezor",
@@ -2370,6 +2369,20 @@
    "lon": 36.51522,
    "population": 22436,
    "geonameId": "168629"
+  },
+  {
+   "id": "city:geonames-172198",
+   "name": "‘Ayn al Kurūm",
+   "aliases": [
+    "'Ayn al Kurum",
+    "Ain el Kroum",
+    "Aïn el Kroûm",
+    "عين الكروم"
+   ],
+   "lat": 35.35283,
+   "lon": 36.26429,
+   "population": 22000,
+   "geonameId": "172198"
   },
   {
    "id": "city:geonames-174259",

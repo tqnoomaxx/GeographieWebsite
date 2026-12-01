@@ -495,6 +495,7 @@
     "Kalikata",
     "Kalikātā",
     "Kalkata",
+    "Kalkatʻa",
     "Kalkota",
     "Kalkouta",
     "Kalkueta",
@@ -1942,21 +1943,22 @@
     "Aurangâbâd",
     "Aurangābād",
     "Chhatrapati Sambhaji Nagar",
+    "Chhatrapati Sambhajinagar",
     "IXU",
     "a'orangabada",
     "a'urangabada",
     "aurangabada",
-    "aurangabada sahara",
     "aurangabado",
     "awrng abad",
     "awrng‌abad",
     "awrnk abad",
+    "chatrapati sambhajinagara",
     "Аурангабад",
     "أورنك آباد",
     "اورنگ آباد",
     "اورنگ‌آباد",
     "औरंगाबाद",
-    "औरंगाबाद शहर",
+    "छत्रपती संभाजीनगर",
     "আউরঙ্গাবাদ",
     "আওরঙ্গাবাদ",
     "アウランガーバード"
@@ -42190,6 +42192,15 @@
    "geonameId": "1259446"
   },
   {
+   "id": "city:geonames-13731844",
+   "name": "Cooper's Camp",
+   "aliases": [],
+   "lat": 23.16614,
+   "lon": 88.58949,
+   "population": 23119,
+   "geonameId": "13731844"
+  },
+  {
    "id": "city:geonames-11189027",
    "name": "Iroopara",
    "aliases": [
@@ -43195,7 +43206,9 @@
    "aliases": [
     "Kailashahar",
     "IXH",
-    "Kailasahar"
+    "Kailasahar",
+    "kailasahara",
+    "কৈলাসহর"
    ],
    "lat": 24.33199,
    "lon": 92.00391,
@@ -43553,10 +43566,10 @@
   },
   {
    "id": "city:geonames-1261870",
-   "name": "Nārāinpur",
+   "name": "Narayanpur",
    "aliases": [
     "Narainpur",
-    "Narayanpur"
+    "Nārāinpur"
    ],
    "lat": 19.71794,
    "lon": 81.24437,
@@ -47891,6 +47904,15 @@
    "lon": 75.3952,
    "population": 19191,
    "geonameId": "1270036"
+  },
+  {
+   "id": "city:geonames-11027750",
+   "name": "Sabalpur",
+   "aliases": [],
+   "lat": 25.5609,
+   "lon": 85.27029,
+   "population": 19183,
+   "geonameId": "11027750"
   },
   {
    "id": "city:geonames-1265910",
@@ -55870,6 +55892,18 @@
    "lon": 82.64297,
    "population": 15056,
    "geonameId": "1260954"
+  },
+  {
+   "id": "city:geonames-13732932",
+   "name": "Baeiapur",
+   "aliases": [
+    "baiyapura",
+    "बैयपुर"
+   ],
+   "lat": 26.47269,
+   "lon": 83.86281,
+   "population": 15043,
+   "geonameId": "13732932"
   },
   {
    "id": "city:geonames-1255478",

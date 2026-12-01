@@ -2531,6 +2531,15 @@
    "geonameId": "12750614"
   },
   {
+   "id": "city:geonames-6697380",
+   "name": "Putrajaya",
+   "aliases": [],
+   "lat": 2.93527,
+   "lon": 101.69112,
+   "population": 50000,
+   "geonameId": "6697380"
+  },
+  {
    "id": "city:geonames-7779082",
    "name": "Sri Petaling",
    "aliases": [
@@ -2541,15 +2550,6 @@
    "lon": 101.68971,
    "population": 50000,
    "geonameId": "7779082"
-  },
-  {
-   "id": "city:MY-putrajaya",
-   "name": "Putrajaya",
-   "aliases": [],
-   "lat": 2.93527,
-   "lon": 101.69112,
-   "population": 50000,
-   "geonameId": "6697380"
   },
   {
    "id": "city:geonames-1779790",
@@ -3130,6 +3130,7 @@
     "Beton'nk",
     "Betonga",
     "Betongas",
+    "UBL",
     "baitonga",
     "berang",
     "betam",

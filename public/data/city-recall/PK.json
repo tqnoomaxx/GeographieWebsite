@@ -826,12 +826,12 @@
     "Gudzrat",
     "Gudžrat",
     "gjrat",
-    "gujarata",
+    "gujarata  pakistana",
     "Гуджарат",
     "Гуджрат",
     "Гуџрат",
     "گجرات",
-    "गुजरात"
+    "गुजरात  पाकिस्तान"
    ],
    "lat": 32.5742,
    "lon": 74.07542,
@@ -2201,6 +2201,15 @@
    "geonameId": "1170486"
   },
   {
+   "id": "city:geonames-13732115",
+   "name": "Kabal",
+   "aliases": [],
+   "lat": 34.79176,
+   "lon": 72.28451,
+   "population": 132414,
+   "geonameId": "13732115"
+  },
+  {
    "id": "city:geonames-1182815",
    "name": "Bhakkar",
    "aliases": [
@@ -2334,6 +2343,18 @@
    "lon": 68.31835,
    "population": 128958,
    "geonameId": "1180374"
+  },
+  {
+   "id": "city:geonames-1180436",
+   "name": "Daska",
+   "aliases": [
+    "Daska Kalan",
+    "Даска"
+   ],
+   "lat": 32.32422,
+   "lon": 74.35039,
+   "population": 126924,
+   "geonameId": "1180436"
   },
   {
    "id": "city:geonames-1165388",
@@ -2969,6 +2990,7 @@
    "name": "Rohri",
    "aliases": [
     "Lohri",
+    "Roree",
     "rohari",
     "rwھڙy",
     "روھڙي",
@@ -3169,6 +3191,21 @@
    "geonameId": "1164069"
   },
   {
+   "id": "city:geonames-1335232",
+   "name": "Talagang",
+   "aliases": [
+    "Awan Mahal",
+    "talajanj",
+    "tlہ gng",
+    "تالاجانج",
+    "تلہ گنگ"
+   ],
+   "lat": 33.07278,
+   "lon": 71.93222,
+   "population": 79431,
+   "geonameId": "1335232"
+  },
+  {
    "id": "city:geonames-1175453",
    "name": "Kahna Nau",
    "aliases": [
@@ -3280,6 +3317,7 @@
     "bhalavala",
     "bhalval",
     "bhlwal",
+    "bھlwal  dlʿ srgwdھa",
     "palval",
     "Μπχαλβάλ",
     "Бгалвал",
@@ -3287,6 +3325,7 @@
     "بالوال",
     "بهلوال",
     "بھلوال",
+    "بھلوال، ضلع سرگودھا",
     "ڀلوال",
     "भलवाल",
     "भालवाल",
@@ -4322,7 +4361,11 @@
   {
    "id": "city:geonames-1181910",
    "name": "Chak",
-   "aliases": [],
+   "aliases": [
+    "Tjak",
+    "chaڪ",
+    "چَڪ"
+   ],
    "lat": 27.85838,
    "lon": 68.83378,
    "population": 40000,

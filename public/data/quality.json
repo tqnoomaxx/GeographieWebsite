@@ -1,30 +1,43 @@
 {
- "generated_at": "2026-10-31T00:44:24.695Z",
+ "generated_at": "2026-12-01T22:20:10.736Z",
  "counts": {
   "country": 254,
-  "city": 2561,
+  "city": 2537,
   "landmark": 255,
   "river": 220,
-  "lake": 113,
-  "mountain": 201,
+  "lake": 114,
+  "mountain": 206,
   "script_word": 5353,
   "language_sample": 63,
   "trivia": 150,
   "region": 817,
-  "license_plate": 1388
+  "license_plate": 1408
  },
  "media": 1364,
- "relationships": 6032,
+ "relationships": 6009,
  "city_recall": {
   "countries": 210,
-  "cities": 31735,
+  "cities": 31763,
   "minimum_population": 15000
  },
  "countries_without_population": [
   "country:AC",
+  "country:AQ",
+  "country:AX",
+  "country:BV",
+  "country:CC",
+  "country:CX",
   "country:EU",
+  "country:GS",
+  "country:HM",
   "country:IC",
-  "country:TA"
+  "country:IO",
+  "country:NF",
+  "country:PN",
+  "country:SJ",
+  "country:TA",
+  "country:TF",
+  "country:UM"
  ],
  "countries_without_capital": [
   "country:AC",
@@ -250,30 +263,7 @@
   "country:YT"
  ],
  "entities_without_media": [],
- "conflicts": [
-  {
-   "id": "country:AQ",
-   "conflicts": [
-    {
-     "field": "population",
-     "values": [
-      {
-       "source": "wikidata",
-       "value": 5000
-      },
-      {
-       "source": "wikidata",
-       "value": 4400
-      },
-      {
-       "source": "wikidata",
-       "value": 1100
-      }
-     ]
-    }
-   ]
-  }
- ],
+ "conflicts": [],
  "flag_aspect_ratios": {
   "AC": 1.3333,
   "AD": 1.4286,

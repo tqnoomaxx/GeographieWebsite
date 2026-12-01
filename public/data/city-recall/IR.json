@@ -525,6 +525,7 @@
     "KSH",
     "Kampanda",
     "Karmisin",
+    "Kermaansjaah",
     "Kermansah",
     "Kermansaho",
     "Kermanshahan",
@@ -764,6 +765,7 @@
    "name": "Arak",
    "aliases": [
     "Arāk",
+    "'Iraq",
     "Arak - sawh",
     "Arok",
     "Ehrak",
@@ -771,7 +773,6 @@
     "Solţānābād",
     "Sultanabad",
     "Sultānābād",
-    "`Iraq",
     "arak",
     "sawh",
     "sultan abad",
@@ -1743,6 +1744,7 @@
     "khۆy",
     "Хой",
     "Խոյ",
+    "Խօյ",
     "خوی",
     "خۆی"
    ],
@@ -2348,7 +2350,9 @@
     "Turshiz",
     "Turshīz",
     "kashmr",
+    "trshyz",
     "Кашмер",
+    "ترشیز",
     "کاشمر"
    ],
    "lat": 35.23831,
@@ -2543,7 +2547,7 @@
   },
   {
    "id": "city:geonames-130697",
-   "name": "Īz̄eh",
+   "name": "Īẕeh",
    "aliases": [
     "Izeh",
     "Ize",
@@ -2614,9 +2618,9 @@
     "prdys",
     "shhr jdyd prdys",
     "Пардис",
-    "جديد پرديس",
+    "جديد پردیس",
     "شهر جدید پردیس",
-    "پرديس"
+    "پردیس"
    ],
    "lat": 35.74687,
    "lon": 51.81222,
@@ -2649,6 +2653,8 @@
     "Quchan",
     "Gochan",
     "Kuchan",
+    "Qucan",
+    "Qūčān",
     "qwchan",
     "Кучан",
     "قوچان"
@@ -2867,6 +2873,22 @@
    "geonameId": "124620"
   },
   {
+   "id": "city:geonames-1159362",
+   "name": "Torbat-e Jām",
+   "aliases": [
+    "Torbat-e Jam",
+    "Torbat-e Sheykh Jam",
+    "Torbat-e Sheykh Jām",
+    "Turbat-i-Shaikh Jam",
+    "trbt jam",
+    "تربت جام"
+   ],
+   "lat": 35.244,
+   "lon": 60.6225,
+   "population": 100449,
+   "geonameId": "1159362"
+  },
+  {
    "id": "city:geonames-6663569",
    "name": "Shahrak-e Pardīsān",
    "aliases": [
@@ -3030,6 +3052,30 @@
    "lon": 53.55262,
    "population": 94702,
    "geonameId": "140918"
+  },
+  {
+   "id": "city:geonames-124210",
+   "name": "Meshgīn Shahr",
+   "aliases": [
+    "Meshgin Shahr",
+    "Kheyav",
+    "Kheyāv",
+    "Khiav",
+    "Khiov",
+    "Khiyav",
+    "Khiyov",
+    "Khīyāv",
+    "Khīāv",
+    "Meshkin Shahr",
+    "Meshkīn Shahr",
+    "Mishgin",
+    "mshgyn shhr",
+    "مشگين شهر"
+   ],
+   "lat": 38.399,
+   "lon": 47.682,
+   "population": 90987,
+   "geonameId": "124210"
   },
   {
    "id": "city:geonames-135175",
@@ -3278,6 +3324,24 @@
    "geonameId": "122698"
   },
   {
+   "id": "city:geonames-125897",
+   "name": "Langarūd",
+   "aliases": [
+    "Langarud",
+    "Langarood",
+    "Langerud",
+    "Langerūd",
+    "Shahr-e Langarud",
+    "Shahr-e Langarūd",
+    "lngrwd",
+    "لنگرود"
+   ],
+   "lat": 37.19548,
+   "lon": 50.15263,
+   "population": 79445,
+   "geonameId": "125897"
+  },
+  {
    "id": "city:geonames-139879",
    "name": "Būmahen",
    "aliases": [
@@ -3327,6 +3391,7 @@
     "bandara-e-imama khumeyani",
     "bandare・emamu・homeini",
     "bndr amam khmyny",
+    "bndr shahpwr",
     "bndramam khmyny",
     "huo mei ni gang",
     "mynaʾ alamam alkhmyny",
@@ -3334,6 +3399,7 @@
     "Бендер-Хомейни",
     "بندر امام خمينى",
     "بندر امام خمینی",
+    "بندر شاهپور",
     "بندرامام خمینی",
     "ميناء الإمام الخميني",
     "बंदर-ए-इमाम खुमेयनी",
@@ -3429,30 +3495,6 @@
    "geonameId": "118826"
   },
   {
-   "id": "city:geonames-124210",
-   "name": "Meshgīn Shahr",
-   "aliases": [
-    "Meshgin Shahr",
-    "Kheyav",
-    "Kheyāv",
-    "Khiav",
-    "Khiov",
-    "Khiyav",
-    "Khiyov",
-    "Khīyāv",
-    "Khīāv",
-    "Meshkin Shahr",
-    "Meshkīn Shahr",
-    "Mishgin",
-    "mshgyn shhr",
-    "مشگين شهر"
-   ],
-   "lat": 38.399,
-   "lon": 47.682,
-   "population": 74109,
-   "geonameId": "124210"
-  },
-  {
    "id": "city:geonames-113491",
    "name": "Tākestān",
    "aliases": [
@@ -3544,24 +3586,6 @@
    "lon": 51.50205,
    "population": 69449,
    "geonameId": "418625"
-  },
-  {
-   "id": "city:geonames-125897",
-   "name": "Langarūd",
-   "aliases": [
-    "Langarud",
-    "Langarood",
-    "Langerud",
-    "Langerūd",
-    "Shahr-e Langarud",
-    "Shahr-e Langarūd",
-    "lngrwd",
-    "لنگرود"
-   ],
-   "lat": 37.19548,
-   "lon": 50.15263,
-   "population": 68148,
-   "geonameId": "125897"
   },
   {
    "id": "city:geonames-138025",
@@ -3895,22 +3919,6 @@
    "geonameId": "133037"
   },
   {
-   "id": "city:geonames-1159362",
-   "name": "Torbat-e Jām",
-   "aliases": [
-    "Torbat-e Jam",
-    "Torbat-e Sheykh Jam",
-    "Torbat-e Sheykh Jām",
-    "Turbat-i-Shaikh Jam",
-    "trbt jam",
-    "تربت جام"
-   ],
-   "lat": 35.244,
-   "lon": 60.6225,
-   "population": 58928,
-   "geonameId": "1159362"
-  },
-  {
    "id": "city:geonames-143073",
    "name": "Ardakān",
    "aliases": [
@@ -4129,9 +4137,11 @@
   },
   {
    "id": "city:geonames-114106",
-   "name": "Eqbālīyeh",
+   "name": "Eqbāliyeh",
    "aliases": [
     "Eqbaliyeh",
+    "Eqbalieh",
+    "Eqbālīeh",
     "Soltanabad",
     "Soltanabad-e Eqbaliyeh",
     "Solţānābād",
@@ -4198,8 +4208,10 @@
     "bandari shah",
     "bandari turkman",
     "bndr trkmn",
-    "بندر تركمن",
-    "بَندَرِ تُركمَن",
+    "bndrtrkmn",
+    "بندر ترکمن",
+    "بندرترکمن",
+    "بَندَرِ تُرکمَن",
     "بَندَرِ شاه"
    ],
    "lat": 36.90124,
@@ -4236,9 +4248,9 @@
     "pychwa",
     "pyshwa",
     "pyshyan",
-    "پيشوا",
     "پيشيان",
-    "پيچوا"
+    "پیشوا",
+    "پیچوا"
    ],
    "lat": 35.308,
    "lon": 51.7267,
@@ -4530,33 +4542,6 @@
    "geonameId": "139706"
   },
   {
-   "id": "city:geonames-418851",
-   "name": "Falāvarjān",
-   "aliases": [
-    "Falavarjan",
-    "Falavar Jan",
-    "Falāvar Jān",
-    "Felavarjan",
-    "Felāvarjān",
-    "Mollavarjan",
-    "Mollāvarjān",
-    "Pol-e Vargan",
-    "Pol-e Vargān",
-    "Pol-e Varqan",
-    "Pol-e Varqān",
-    "Pul-i-Vargan",
-    "Pul-i-Vargān",
-    "flawrjan",
-    "mlawrjan",
-    "فلاورجان",
-    "ملاورجان"
-   ],
-   "lat": 32.5553,
-   "lon": 51.50973,
-   "population": 49843,
-   "geonameId": "418851"
-  },
-  {
    "id": "city:geonames-32723",
    "name": "Īstgāh-e Rāh Āhan-e Garmsār",
    "aliases": [
@@ -4580,26 +4565,6 @@
    "lon": 52.30942,
    "population": 49491,
    "geonameId": "32723"
-  },
-  {
-   "id": "city:geonames-418521",
-   "name": "Rehnān",
-   "aliases": [
-    "Rehnan",
-    "Rahnan",
-    "Renan",
-    "Renān",
-    "Rohanan",
-    "Rohnan",
-    "rhnan",
-    "rnan",
-    "رنان",
-    "رهنان"
-   ],
-   "lat": 32.68325,
-   "lon": 51.60158,
-   "population": 49143,
-   "geonameId": "418521"
   },
   {
    "id": "city:geonames-41672",
@@ -4762,18 +4727,18 @@
   },
   {
    "id": "city:geonames-113860",
-   "name": "Şowme‘eh Sarā",
+   "name": "Ṣowme‘eh Sarā",
    "aliases": [
     "Sowme'eh Sara",
     "Somee Sara",
-    "Sowma`eh Sara",
-    "Sowme`eh Sara",
-    "Sume`eh Sara",
+    "Sowma'eh Sara",
+    "Sume'eh Sara",
     "Sumehsara",
     "Sumesera",
-    "Şowma‘eh Sarā",
-    "Şūme‘eh Sarā",
-    "صومعه سرا"
+    "swmʿh sra",
+    "صومعه سرا",
+    "Ṣowma‘eh Sarā",
+    "Ṣūme‘eh Sarā"
    ],
    "lat": 37.30134,
    "lon": 49.31504,
@@ -5308,12 +5273,27 @@
     "KIH",
     "kysh",
     "Киш",
-    "كيش"
+    "کیش"
    ],
    "lat": 26.55778,
    "lon": 54.01944,
    "population": 39853,
    "geonameId": "126914"
+  },
+  {
+   "id": "city:geonames-134809",
+   "name": "Farīmān",
+   "aliases": [
+    "Fariman",
+    "Farimun",
+    "Farīmūn",
+    "fryman",
+    "فریمان"
+   ],
+   "lat": 35.70685,
+   "lon": 59.85006,
+   "population": 39515,
+   "geonameId": "134809"
   },
   {
    "id": "city:geonames-142676",
@@ -5345,6 +5325,35 @@
    "lon": 60.7525,
    "population": 37722,
    "geonameId": "1159877"
+  },
+  {
+   "id": "city:geonames-418851",
+   "name": "Falāvarjān",
+   "aliases": [
+    "Falavarjan",
+    "Falavar Jan",
+    "Falāvar Jān",
+    "Felavarjan",
+    "Felāvarjān",
+    "Mollavarjan",
+    "Mollāvarjān",
+    "Pol-e Vargan",
+    "Pol-e Vargān",
+    "Pol-e Varqan",
+    "Pol-e Varqān",
+    "Polavarjan",
+    "Polāvarjān",
+    "Pul-i-Vargan",
+    "Pul-i-Vargān",
+    "flawrjan",
+    "mlawrjan",
+    "فلاورجان",
+    "ملاورجان"
+   ],
+   "lat": 32.5553,
+   "lon": 51.50973,
+   "population": 37704,
+   "geonameId": "418851"
   },
   {
    "id": "city:geonames-11980175",
@@ -7125,6 +7134,21 @@
    "geonameId": "400773"
   },
   {
+   "id": "city:geonames-133345",
+   "name": "Gīlān-e Gharb",
+   "aliases": [
+    "Gilan-e Gharb",
+    "Gilan",
+    "Gīlān",
+    "gylan ghrb",
+    "گیلان غرب"
+   ],
+   "lat": 34.1421,
+   "lon": 45.9203,
+   "population": 22331,
+   "geonameId": "133345"
+  },
+  {
    "id": "city:geonames-116126",
    "name": "Shabestar",
    "aliases": [
@@ -7400,6 +7424,8 @@
    "id": "city:geonames-7100777",
    "name": "Mahdishahr",
    "aliases": [
+    "Mehdishahr",
+    "Mehdīshahr",
     "Sangsar",
     "mhdyshhr",
     "sngsr",
@@ -7843,7 +7869,9 @@
     "Kabūd Rāhang",
     "Kabūtarāhang",
     "kbwdr ahng",
-    "کبودر آهنگ"
+    "kbwdrahng",
+    "کبودر آهنگ",
+    "کبودرآهنگ"
    ],
    "lat": 35.20924,
    "lon": 48.72341,
@@ -8056,7 +8084,9 @@
     "Qasr-i-Shirin",
     "Qasr-ī-Shīrīn",
     "qsr shyryn",
-    "قصر شيرين"
+    "qsrshyryn",
+    "قصر شیرین",
+    "قصرشیرین"
    ],
    "lat": 34.5156,
    "lon": 45.5791,
@@ -8263,6 +8293,7 @@
    "id": "city:geonames-116326",
    "name": "Seyah Cheshmeh",
    "aliases": [
+    "Garein",
     "Kara Aineh",
     "Qareh Eyni",
     "Qareh Eynī",
@@ -8275,8 +8306,9 @@
     "qarih ainy",
     "syah chishmih",
     "syh chshmh",
+    "Ղարէին",
     "سياه چِشمِه",
-    "سيه چشمه",
+    "سیه چشمه",
     "قَرِه اِينی"
    ],
    "lat": 39.06508,
@@ -8496,6 +8528,25 @@
    "geonameId": "113636"
   },
   {
+   "id": "city:geonames-9480732",
+   "name": "Boshrūyeh",
+   "aliases": [
+    "Boshruyeh",
+    "Boshruiyeh",
+    "Boshrūīyeh",
+    "Bushruieh",
+    "Bushruiyeh",
+    "Bushrūīeh",
+    "Bushrūīyeh",
+    "bshrwyh",
+    "بشرویه"
+   ],
+   "lat": 33.86845,
+   "lon": 57.42885,
+   "population": 16426,
+   "geonameId": "9480732"
+  },
+  {
    "id": "city:geonames-117814",
    "name": "Sa‘īdābād",
    "aliases": [
@@ -8704,26 +8755,6 @@
    "lon": 55.5851,
    "population": 15320,
    "geonameId": "127992"
-  },
-  {
-   "id": "city:geonames-9480732",
-   "name": "Boshrūyeh",
-   "aliases": [
-    "Boshruyeh",
-    "Bocruye",
-    "Boshruiyeh",
-    "Boshrūīyeh",
-    "Bushruieh",
-    "Bushruiyeh",
-    "Bushrūīeh",
-    "Bushrūīyeh",
-    "bshrwyh",
-    "بشرویه"
-   ],
-   "lat": 33.86845,
-   "lon": 57.42885,
-   "population": 15318,
-   "geonameId": "9480732"
   },
   {
    "id": "city:geonames-112029",

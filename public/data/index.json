@@ -10,7 +10,7 @@
   },
   "DE": {
    "file": "entities/license-plates/DE.json",
-   "count": 588
+   "count": 608
   },
   "PL": {
    "file": "entities/license-plates/PL.json",
@@ -1108,20 +1108,20 @@
  },
  "counts": {
   "country": 254,
-  "city": 2561,
+  "city": 2537,
   "landmark": 255,
   "river": 220,
-  "lake": 113,
-  "mountain": 201,
+  "lake": 114,
+  "mountain": 206,
   "script_word": 5353,
   "language_sample": 63,
   "trivia": 150,
   "region": 817,
-  "license_plate": 1388,
+  "license_plate": 1408,
   "flags": 1071,
   "photos": 293,
   "capitals": 242,
-  "water": 333,
+  "water": 334,
   "languages": 5416
  },
  "continents": {

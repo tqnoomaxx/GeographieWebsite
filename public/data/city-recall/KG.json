@@ -2,7 +2,7 @@
  "country": "country:KG",
  "cities": [
   {
-   "id": "city:KG-bischkek",
+   "id": "city:KG-bishkek",
    "name": "Bischkek",
    "aliases": [
     "Bishkek",
@@ -429,9 +429,11 @@
    "name": "Bazar-Korgon",
    "aliases": [
     "Bazar",
-    "Bozor-Qo`rg`on",
-    "Bozor-Qo‘rg‘on",
-    "Базар-Коргон"
+    "Bazarkˌorgan",
+    "Bozorqo'rg'on",
+    "Bozorqo‘rg‘on",
+    "Базар-Коргон",
+    "Базарқорған"
    ],
    "lat": 41.0376,
    "lon": 72.74586,

@@ -2,7 +2,7 @@
  "country": "country:IQ",
  "cities": [
   {
-   "id": "city:IQ-bagdad",
+   "id": "city:IQ-baghdad",
    "name": "Bagdad",
    "aliases": [
     "Baghdad",
@@ -232,6 +232,7 @@
    "name": "Kerbela",
    "aliases": [
     "Karbala",
+    "KHB",
     "Karbala'",
     "Karbalaa",
     "Karbalo",
@@ -581,27 +582,6 @@
    "geonameId": "13631407"
   },
   {
-   "id": "city:geonames-99100",
-   "name": "Al Maḩmūdīyah",
-   "aliases": [
-    "Al Mahmudiyah",
-    "Al Mahmudiya",
-    "Al Mahmūdīya",
-    "Al Makhmudijakh",
-    "Mahmudie",
-    "Mahmudiya",
-    "Mahmudiyeh",
-    "Mahmūdīya",
-    "almhmwdyt",
-    "Ал Махмудиях",
-    "المحمودية"
-   ],
-   "lat": 33.06221,
-   "lon": 44.36564,
-   "population": 350000,
-   "geonameId": "99100"
-  },
-  {
    "id": "city:geonames-96994",
    "name": "Dihok",
    "aliases": [
@@ -741,6 +721,30 @@
    "lon": 45.81817,
    "population": 315162,
    "geonameId": "99131"
+  },
+  {
+   "id": "city:geonames-89570",
+   "name": "Zaxo",
+   "aliases": [
+    "Zakhaw",
+    "Zakho",
+    "Zakhu",
+    "Zaxu",
+    "Zākhaw",
+    "Zākhū",
+    "zakhw",
+    "zakhۆ",
+    "zakiwo",
+    "Заху",
+    "Զախո",
+    "زاخو",
+    "زاخۆ",
+    "ܙܵܟ݂ܘܿ"
+   ],
+   "lat": 37.14871,
+   "lon": 42.68591,
+   "population": 297254,
+   "geonameId": "89570"
   },
   {
    "id": "city:geonames-99106",
@@ -1116,36 +1120,6 @@
    "geonameId": "90532"
   },
   {
-   "id": "city:geonames-96833",
-   "name": "Xebat",
-   "aliases": [
-    "Aski Kalak",
-    "Askī Kalak",
-    "Eski Kalak",
-    "Eski Kellek",
-    "Kalak",
-    "Kelek",
-    "Kelleck",
-    "Kellek",
-    "Khabat",
-    "Khabāt",
-    "Ksebat",
-    "Qalak",
-    "Qalaq",
-    "khbat",
-    "klk",
-    "Ксебат",
-    "خبات",
-    "خەبات",
-    "كلك",
-    "كەلەك"
-   ],
-   "lat": 36.27798,
-   "lon": 43.67065,
-   "population": 148047,
-   "geonameId": "96833"
-  },
-  {
    "id": "city:geonames-446208",
    "name": "Khasnahzān",
    "aliases": [
@@ -1326,6 +1300,27 @@
    "lon": 47.70175,
    "population": 122676,
    "geonameId": "98245"
+  },
+  {
+   "id": "city:geonames-99100",
+   "name": "Al Maḩmūdīyah",
+   "aliases": [
+    "Al Mahmudiyah",
+    "Al Mahmudiya",
+    "Al Mahmūdīya",
+    "Al Makhmudijakh",
+    "Mahmudie",
+    "Mahmudiya",
+    "Mahmudiyeh",
+    "Mahmūdīya",
+    "almhmwdyt",
+    "Ал Махмудиях",
+    "المحمودية"
+   ],
+   "lat": 33.06221,
+   "lon": 44.36564,
+   "population": 122384,
+   "geonameId": "99100"
   },
   {
    "id": "city:geonames-90026",
@@ -1613,26 +1608,6 @@
    "geonameId": "99226"
   },
   {
-   "id": "city:geonames-89570",
-   "name": "Zaxo",
-   "aliases": [
-    "Zakhaw",
-    "Zakho",
-    "Zakhu",
-    "Zaxu",
-    "Zākhaw",
-    "Zākhū",
-    "zakhw",
-    "Заху",
-    "زاخو",
-    "زاخۆ"
-   ],
-   "lat": 37.14871,
-   "lon": 42.68591,
-   "population": 95052,
-   "geonameId": "89570"
-  },
-  {
    "id": "city:geonames-99010",
    "name": "Al-Qāsim",
    "aliases": [
@@ -1733,6 +1708,29 @@
    "lon": 44.77583,
    "population": 77200,
    "geonameId": "98459"
+  },
+  {
+   "id": "city:geonames-91283",
+   "name": "Seyid Sadiq",
+   "aliases": [
+    "Said Sadiq",
+    "Saiyid Sadiq",
+    "Sayyid Sadiq",
+    "Sayyid Şādiq",
+    "Seyid Ṣadiq",
+    "Seyyed Sadeq",
+    "Seyyed Şādeq",
+    "syd sadq",
+    "سيد صادق",
+    "سید صادق",
+    "سیّد صادق",
+    "سەيد سادق",
+    "سەيد صادق"
+   ],
+   "lat": 35.35278,
+   "lon": 45.86682,
+   "population": 77122,
+   "geonameId": "91283"
   },
   {
    "id": "city:geonames-92138",
@@ -1902,6 +1900,36 @@
    "geonameId": "92430"
   },
   {
+   "id": "city:geonames-96833",
+   "name": "Xebat",
+   "aliases": [
+    "Aski Kalak",
+    "Askī Kalak",
+    "Eski Kalak",
+    "Eski Kellek",
+    "Kalak",
+    "Kelek",
+    "Kelleck",
+    "Kellek",
+    "Khabat",
+    "Khabāt",
+    "Ksebat",
+    "Qalak",
+    "Qalaq",
+    "khbat",
+    "klk",
+    "Ксебат",
+    "خبات",
+    "خەبات",
+    "كلك",
+    "كەلەك"
+   ],
+   "lat": 36.27798,
+   "lon": 43.67065,
+   "population": 49377,
+   "geonameId": "96833"
+  },
+  {
    "id": "city:geonames-98685",
    "name": "Ar Rumaythah",
    "aliases": [
@@ -1935,6 +1963,7 @@
     "Koysinjaq",
     "Kuwaysinjaq",
     "Kuyah",
+    "Kuysanjaq",
     "Kuysinjaq",
     "Kūyah",
     "Kūysinjaq",

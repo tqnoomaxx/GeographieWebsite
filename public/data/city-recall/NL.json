@@ -2,7 +2,7 @@
  "country": "country:NL",
  "cities": [
   {
-   "id": "city:NL-rotterdam",
+   "id": "city:geonames-2747891",
    "name": "Rotterdam",
    "aliases": [
     "RTM",
@@ -18,6 +18,7 @@
     "Roterntam",
     "Roterodamum",
     "Rottérdam",
+    "Rtdm",
     "Róterdam",
     "Róterdan",
     "loteleudam",
@@ -278,7 +279,7 @@
    "geonameId": "2745912"
   },
   {
-   "id": "city:NL-groningen",
+   "id": "city:geonames-2755251",
    "name": "Groningen",
    "aliases": [
     "Chronin'nken",
@@ -333,7 +334,7 @@
    "geonameId": "2755251"
   },
   {
-   "id": "city:NL-eindhoven",
+   "id": "city:geonames-2756253",
    "name": "Eindhoven",
    "aliases": [
     "Aintchofen",
@@ -385,7 +386,7 @@
    "geonameId": "2756253"
   },
   {
-   "id": "city:NL-tilburg",
+   "id": "city:geonames-2746301",
    "name": "Tilburg",
    "aliases": [
     "Cilburg",
@@ -416,7 +417,7 @@
    "geonameId": "2746301"
   },
   {
-   "id": "city:NL-breda",
+   "id": "city:geonames-2758401",
    "name": "Breda",
    "aliases": [
     "Breda khot",
@@ -521,10 +522,10 @@
    "geonameId": "2750053"
   },
   {
-   "id": "city:NL-almere",
-   "name": "Almere",
+   "id": "city:geonames-2759879",
+   "name": "Almere Stad",
    "aliases": [
-    "Almere Stad",
+    "Almere",
     "almrh astad",
     "Алмере Стад",
     "آلمره استاد"
@@ -535,7 +536,7 @@
    "geonameId": "2759879"
   },
   {
-   "id": "city:NL-haarlem",
+   "id": "city:geonames-2755003",
    "name": "Haarlem",
    "aliases": [
     "Chaarlem",
@@ -583,13 +584,13 @@
    "geonameId": "2755003"
   },
   {
-   "id": "city:NL-arnheim",
-   "name": "Arnheim",
+   "id": "city:geonames-2759661",
+   "name": "Arnhem",
    "aliases": [
-    "Arnhem",
     "Arecanum",
     "Arnem",
     "Arnema",
+    "Arnheim",
     "Arnhemas",
     "Arnhemia",
     "Arnhim",
@@ -631,10 +632,9 @@
    "geonameId": "2759661"
   },
   {
-   "id": "city:NL-herzogenbusch",
-   "name": "Herzogenbusch",
+   "id": "city:geonames-2747351",
+   "name": "'s-Hertogenbosch",
    "aliases": [
-    "'s-Hertogenbosch",
     "'s Bosch",
     "Bois-le-Duc",
     "Bolduque",
@@ -642,6 +642,7 @@
     "De Bosk",
     "Den Bosch",
     "Hertogenbosch",
+    "Herzogenbusch",
     "Khertogenbos",
     "NL416",
     "NL_GM0796",
@@ -675,7 +676,7 @@
    "geonameId": "2747351"
   },
   {
-   "id": "city:NL-enschede",
+   "id": "city:geonames-2756071",
    "name": "Enschede",
    "aliases": [
     "ENS",
@@ -1545,18 +1546,6 @@
    "geonameId": "2759633"
   },
   {
-   "id": "city:geonames-2745673",
-   "name": "Velsen-Zuid",
-   "aliases": [
-    "Velsen",
-    "Velzen"
-   ],
-   "lat": 52.46,
-   "lon": 4.65,
-   "population": 67758,
-   "geonameId": "2745673"
-  },
-  {
    "id": "city:geonames-2756429",
    "name": "Ede",
    "aliases": [
@@ -2118,6 +2107,26 @@
    "geonameId": "2748000"
   },
   {
+   "id": "city:geonames-2755996",
+   "name": "Etten-Leur",
+   "aliases": [
+    "Eten-Leur",
+    "Etenas-Leras",
+    "Etten en Leur",
+    "aytn- lwr",
+    "eteonloeleu",
+    "etten=ruru",
+    "Էտեն-Լեուր",
+    "إيتن- لور",
+    "エッテン＝ルール",
+    "에턴뢰르"
+   ],
+   "lat": 51.57056,
+   "lon": 4.63726,
+   "population": 43869,
+   "geonameId": "2755996"
+  },
+  {
    "id": "city:geonames-2754669",
    "name": "Heerenveen",
    "aliases": [
@@ -2557,6 +2566,17 @@
    "geonameId": "2753376"
   },
   {
+   "id": "city:geonames-2750121",
+   "name": "Nieuw-Vennep",
+   "aliases": [
+    "Venneperdorp"
+   ],
+   "lat": 52.26417,
+   "lon": 4.63056,
+   "population": 31790,
+   "geonameId": "2750121"
+  },
+  {
    "id": "city:geonames-2748729",
    "name": "Papendrecht",
    "aliases": [
@@ -2571,17 +2591,6 @@
    "lon": 4.6875,
    "population": 31621,
    "geonameId": "2748729"
-  },
-  {
-   "id": "city:geonames-2750121",
-   "name": "Nieuw-Vennep",
-   "aliases": [
-    "Venneperdorp"
-   ],
-   "lat": 52.26417,
-   "lon": 4.63056,
-   "population": 31415,
-   "geonameId": "2750121"
   },
   {
    "id": "city:geonames-2749644",
@@ -2756,6 +2765,25 @@
    "geonameId": "2757340"
   },
   {
+   "id": "city:geonames-2745973",
+   "name": "Uithoorn",
+   "aliases": [
+    "Authorn",
+    "Ehjtkhorn",
+    "Uthoarn",
+    "ao te huo lun",
+    "awthwrn",
+    "Эйтхорн",
+    "Աուտհորն",
+    "آوتهورن",
+    "奥特霍伦"
+   ],
+   "lat": 52.2375,
+   "lon": 4.82639,
+   "population": 28434,
+   "geonameId": "2745973"
+  },
+  {
    "id": "city:geonames-2745783",
    "name": "Veendam",
    "aliases": [],
@@ -2807,31 +2835,13 @@
    "id": "city:geonames-2748083",
    "name": "Rijssen",
    "aliases": [
+    "Riesn",
     "Riessen"
    ],
    "lat": 52.30667,
    "lon": 6.51806,
    "population": 27740,
    "geonameId": "2748083"
-  },
-  {
-   "id": "city:geonames-2745973",
-   "name": "Uithoorn",
-   "aliases": [
-    "Authorn",
-    "Ehjtkhorn",
-    "Uthoarn",
-    "ao te huo lun",
-    "awthwrn",
-    "Эйтхорн",
-    "Աուտհորն",
-    "آوتهورن",
-    "奥特霍伦"
-   ],
-   "lat": 52.2375,
-   "lon": 4.82639,
-   "population": 26846,
-   "geonameId": "2745973"
   },
   {
    "id": "city:geonames-2757872",
@@ -3331,21 +3341,6 @@
    "lon": 5.075,
    "population": 23000,
    "geonameId": "2751456"
-  },
-  {
-   "id": "city:geonames-2760134",
-   "name": "Aalsmeer",
-   "aliases": [
-    "Alsmer",
-    "QFA",
-    "a er si mei er",
-    "Алсмер",
-    "阿尔斯梅尔"
-   ],
-   "lat": 52.25917,
-   "lon": 4.75972,
-   "population": 22991,
-   "geonameId": "2760134"
   },
   {
    "id": "city:geonames-2755464",
@@ -3850,6 +3845,15 @@
    "geonameId": "2756619"
   },
   {
+   "id": "city:geonames-2750521",
+   "name": "Naarden",
+   "aliases": [],
+   "lat": 52.29583,
+   "lon": 5.1625,
+   "population": 18520,
+   "geonameId": "2750521"
+  },
+  {
    "id": "city:geonames-2744344",
    "name": "Winschoten",
    "aliases": [
@@ -4084,15 +4088,6 @@
    "geonameId": "2746766"
   },
   {
-   "id": "city:geonames-2750521",
-   "name": "Naarden",
-   "aliases": [],
-   "lat": 52.29583,
-   "lon": 5.1625,
-   "population": 17115,
-   "geonameId": "2750521"
-  },
-  {
    "id": "city:geonames-2747227",
    "name": "Sint-Oedenrode",
    "aliases": [],
@@ -4100,18 +4095,6 @@
    "lon": 5.45972,
    "population": 16931,
    "geonameId": "2747227"
-  },
-  {
-   "id": "city:geonames-2744042",
-   "name": "Zandvoort",
-   "aliases": [
-    "Landvoort",
-    "Зандвоорт"
-   ],
-   "lat": 52.37125,
-   "lon": 4.53306,
-   "population": 16868,
-   "geonameId": "2744042"
   },
   {
    "id": "city:geonames-2755584",
@@ -4145,6 +4128,18 @@
    "lon": 6.64861,
    "population": 16493,
    "geonameId": "2756295"
+  },
+  {
+   "id": "city:geonames-2744042",
+   "name": "Zandvoort",
+   "aliases": [
+    "Landvoort",
+    "Зандвоорт"
+   ],
+   "lat": 52.37125,
+   "lon": 4.53306,
+   "population": 16325,
+   "geonameId": "2744042"
   },
   {
    "id": "city:geonames-2748130",
@@ -4223,6 +4218,15 @@
    "geonameId": "2746839"
   },
   {
+   "id": "city:geonames-2759524",
+   "name": "Badhoevedorp",
+   "aliases": [],
+   "lat": 52.33723,
+   "lon": 4.78523,
+   "population": 15625,
+   "geonameId": "2759524"
+  },
+  {
    "id": "city:geonames-2747751",
    "name": "Sassenheim",
    "aliases": [
@@ -4251,6 +4255,18 @@
    "lon": 4.74028,
    "population": 15380,
    "geonameId": "2753184"
+  },
+  {
+   "id": "city:geonames-2745674",
+   "name": "Velsen-Noord",
+   "aliases": [
+    "Velseroord",
+    "Velzeroord"
+   ],
+   "lat": 52.47167,
+   "lon": 4.64722,
+   "population": 15340,
+   "geonameId": "2745674"
   },
   {
    "id": "city:geonames-2750815",
@@ -4289,15 +4305,6 @@
    "lon": 5.67639,
    "population": 15160,
    "geonameId": "2759197"
-  },
-  {
-   "id": "city:geonames-2759524",
-   "name": "Badhoevedorp",
-   "aliases": [],
-   "lat": 52.33723,
-   "lon": 4.78523,
-   "population": 15080,
-   "geonameId": "2759524"
   }
  ]
 }

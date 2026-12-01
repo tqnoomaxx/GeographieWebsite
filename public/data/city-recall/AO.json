@@ -2,7 +2,7 @@
  "country": "country:AO",
  "cities": [
   {
-   "id": "city:geonames-2240449",
+   "id": "city:AO-luanda",
    "name": "Luanda",
    "aliases": [
     "LAD",
@@ -96,10 +96,9 @@
    "geonameId": "7758790"
   },
   {
-   "id": "city:AO-luanda",
-   "name": "Luanda",
+   "id": "city:geonames-2239888",
+   "name": "Maianga",
    "aliases": [
-    "Maianga",
     "maianga",
     "Маианга",
     "マイアンガ"

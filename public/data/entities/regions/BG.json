@@ -4,10 +4,11 @@
   "type": "region",
   "names": {
    "de": "Oblast Sofia-Stadt",
-   "en": "Sofia City"
+   "en": "Sofia City Province"
   },
   "aliases": [
    "Sofia City",
+   "Sofia City Province",
    "Sofia-Stadt"
   ],
   "media": [
@@ -33,7 +34,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Sofia"
   }
  }

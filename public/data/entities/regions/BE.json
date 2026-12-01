@@ -33,7 +33,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_Brussels-Capital_Region"
   }
  },
@@ -41,13 +41,10 @@
   "id": "region:BE-VAN",
   "type": "region",
   "names": {
-   "de": "Provinz Antwerpen",
-   "en": "Province of Antwerp"
+   "de": "Antwerpen",
+   "en": "Antwerp"
   },
-  "aliases": [
-   "Antwerpen",
-   "Province of Antwerp"
-  ],
+  "aliases": [],
   "media": [
    {
     "id": "media:flag:BE-VAN",
@@ -71,7 +68,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Antwerp_Province"
   }
  },
@@ -106,7 +103,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Flemish_Brabant"
   }
  },
@@ -143,7 +140,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Flanders"
   }
  },
@@ -178,7 +175,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Limburg_(Belgium)"
   }
  },
@@ -213,7 +210,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Flanders"
   }
  },
@@ -248,7 +245,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_West_Flanders"
   }
  },
@@ -257,11 +254,11 @@
   "type": "region",
   "names": {
    "de": "Wallonische Region",
-   "en": "Walloon Region"
+   "en": "Wallonia"
   },
   "aliases": [
    "Wallonien",
-   "Walloon Region"
+   "Wallonia"
   ],
   "media": [
    {
@@ -285,7 +282,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Wallonia"
   }
  },
@@ -320,7 +317,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_and_coat_of_arms_of_Walloon_Brabant"
   }
  },
@@ -358,7 +355,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/List_of_Belgian_flags"
   }
  },
@@ -366,13 +363,10 @@
   "id": "region:BE-WLG",
   "type": "region",
   "names": {
-   "de": "Provinz Lüttich",
-   "en": "Province of Liege"
+   "de": "Lüttich",
+   "en": "Liege"
   },
-  "aliases": [
-   "Lüttich",
-   "Province of Liege"
-  ],
+  "aliases": [],
   "media": [
    {
     "id": "media:flag:BE-WLG",
@@ -396,7 +390,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_Province"
   }
  },
@@ -405,11 +399,11 @@
   "type": "region",
   "names": {
    "de": "Provinz Luxemburg",
-   "en": "province of Luxembourg"
+   "en": "Luxembourg Province"
   },
   "aliases": [
    "Luxemburg",
-   "province of Luxembourg"
+   "Luxembourg Province"
   ],
   "media": [
    {
@@ -434,7 +428,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/List_of_Belgian_flags"
   }
  },
@@ -442,13 +436,10 @@
   "id": "region:BE-WNA",
   "type": "region",
   "names": {
-   "de": "Provinz Namur",
-   "en": "Province of Namur"
+   "de": "Namur",
+   "en": "Namur"
   },
-  "aliases": [
-   "Namur",
-   "Province of Namur"
-  ],
+  "aliases": [],
   "media": [
    {
     "id": "media:flag:BE-WNA",
@@ -472,7 +463,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/List_of_Belgian_flags"
   }
  }

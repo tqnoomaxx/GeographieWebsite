@@ -615,7 +615,7 @@
    "geonameId": "4560349"
   },
   {
-   "id": "city:US-san-antonio",
+   "id": "city:geonames-4726206",
    "name": "San Antonio",
    "aliases": [
     "SAT",
@@ -843,7 +843,7 @@
    "geonameId": "4684888"
   },
   {
-   "id": "city:geonames-4160021",
+   "id": "city:US-jacksonville",
    "name": "Jacksonville",
    "aliases": [
     "Ceksonvill",
@@ -19501,6 +19501,17 @@
    "geonameId": "5007402"
   },
   {
+   "id": "city:geonames-4206830",
+   "name": "Lost Mountain",
+   "aliases": [
+    "Lost Mountain Crossroads"
+   ],
+   "lat": 33.94066,
+   "lon": -84.70244,
+   "population": 73312,
+   "geonameId": "4206830"
+  },
+  {
    "id": "city:geonames-4236895",
    "name": "Decatur",
    "aliases": [
@@ -21613,7 +21624,6 @@
    "id": "city:geonames-4153132",
    "name": "Delray Beach",
    "aliases": [
-    "Del Ray Beach",
     "Delrej Bich",
     "Delrej-Bich",
     "de la hai tan",
@@ -28982,6 +28992,7 @@
    "aliases": [
     "GLS",
     "Galvestan",
+    "Kalvestʻən",
     "gaelbeoseuteon",
     "galwstwn  tgzas",
     "garubesuton",
@@ -28991,6 +29002,7 @@
     "Галвестан",
     "Галвестон",
     "Ґалвестoн",
+    "Կալվէսթըն",
     "غالفستون",
     "گالوستون، تگزاس",
     "गॅल्व्हस्टन",
@@ -29408,6 +29420,18 @@
    "lon": -118.01201,
    "population": 49520,
    "geonameId": "5364007"
+  },
+  {
+   "id": "city:geonames-7259466",
+   "name": "Redford DUPLICATE OF https://www.geonames.org/5006917/redford.html",
+   "aliases": [
+    "Redford",
+    "Redford CDP"
+   ],
+   "lat": 42.39475,
+   "lon": -83.29554,
+   "population": 49504,
+   "geonameId": "7259466"
   },
   {
    "id": "city:geonames-5690532",
@@ -52014,6 +52038,25 @@
    "geonameId": "4670592"
   },
   {
+   "id": "city:geonames-5219062",
+   "name": "Wexford",
+   "aliases": [
+    "uekkusufodo",
+    "wei ke si fu de",
+    "wksfwrd",
+    "wksfwrd  pnsylwanya",
+    "وکسفورد",
+    "وکسفورد، پنسیلوانیا",
+    "ウェックスフォード",
+    "韋克斯福德",
+    "韦克斯福德"
+   ],
+   "lat": 40.62646,
+   "lon": -80.05589,
+   "population": 25763,
+   "geonameId": "5219062"
+  },
+  {
    "id": "city:geonames-4160812",
    "name": "Key West",
    "aliases": [
@@ -53171,6 +53214,35 @@
    "lon": -88.84427,
    "population": 25132,
    "geonameId": "4884453"
+  },
+  {
+   "id": "city:geonames-7259029",
+   "name": "Springfield",
+   "aliases": [
+    "Municipio de Springfield",
+    "Springfield CDP",
+    "Springfield Township",
+    "Springfield Udalerria",
+    "Springfijld",
+    "Springfild Taunship",
+    "Springfild-Taunship",
+    "Xa Springfield",
+    "Xã Springfield",
+    "spryngpyld",
+    "supuringufirudo",
+    "Спрингфийлд",
+    "Спрингфилд-Тауншип",
+    "Спрінгфілд Тауншип",
+    "Սփրինգֆիլդ Թաունշիփ",
+    "ספרינגפילד",
+    "اسپرینگفیلد تاون‌شیپ، شهرستان دلاویر، پنسیلوانیا",
+    "سپرنگفیلڈ ٹاؤن شپ، ڈیلاویئر کاؤنٹی، پنسلوانیا",
+    "スプリングフィールド"
+   ],
+   "lat": 39.92788,
+   "lon": -75.33614,
+   "population": 25070,
+   "geonameId": "7259029"
   },
   {
    "id": "city:geonames-5601538",
@@ -62672,8 +62744,8 @@
     "Betani",
     "Бетани"
    ],
-   "lat": 45.55789,
-   "lon": -122.8676,
+   "lat": 45.556,
+   "lon": -122.834,
    "population": 20646,
    "geonameId": "5713759"
   },
@@ -72762,6 +72834,23 @@
    "lon": -90.57093,
    "population": 16847,
    "geonameId": "4421935"
+  },
+  {
+   "id": "city:geonames-7259028",
+   "name": "Springfield",
+   "aliases": [
+    "Gmina Springfield",
+    "Municipio de Springfield",
+    "Springfield CDP",
+    "Springfield Township",
+    "aspryngfyld  nywjrsy",
+    "اسپرینگفیلد، نیوجرسی",
+    "سپرنگفیلڈ ٹاؤن شپ، یونین کاؤنٹی، نیو جرسی"
+   ],
+   "lat": 40.69932,
+   "lon": -74.32593,
+   "population": 16846,
+   "geonameId": "7259028"
   },
   {
    "id": "city:geonames-4238132",

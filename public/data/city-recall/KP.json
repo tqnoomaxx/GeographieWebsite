@@ -2,7 +2,7 @@
  "country": "country:KP",
  "cities": [
   {
-   "id": "city:KP-pjongjang",
+   "id": "city:KP-pyongyang",
    "name": "Pjöngjang",
    "aliases": [
     "Pyongyang",
@@ -182,10 +182,9 @@
    "geonameId": "1873757"
   },
   {
-   "id": "city:KP-sunch-on-nordkorea",
-   "name": "Sunch’ŏn (Nordkorea)",
+   "id": "city:KP-sunch-on",
+   "name": "Sunch’ŏn",
    "aliases": [
-    "Sunch’ŏn",
     "Sunch'on",
     "Junsen",
     "Sunch'on-dong",

@@ -31,7 +31,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Drenthe"
   }
  },
@@ -67,7 +67,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Flevoland"
   }
  },
@@ -103,7 +103,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Friesland"
   }
  },
@@ -139,7 +139,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Gelderland"
   }
  },
@@ -175,7 +175,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Groningen_(province)"
   }
  },
@@ -211,7 +211,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Limburg_(Netherlands)"
   }
  },
@@ -250,7 +250,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_North_Brabant"
   }
  },
@@ -289,7 +289,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_North_Holland"
   }
  },
@@ -325,7 +325,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Overijssel"
   }
  },
@@ -361,7 +361,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Utrecht_(province)"
   }
  },
@@ -369,12 +369,10 @@
   "id": "region:NL-ZE",
   "type": "region",
   "names": {
-   "de": "Seeland",
+   "de": "Zeeland",
    "en": "Zeeland"
   },
-  "aliases": [
-   "Zeeland"
-  ],
+  "aliases": [],
   "media": [
    {
     "id": "media:flag:NL-ZE",
@@ -399,7 +397,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Zeeland"
   }
  },
@@ -438,7 +436,7 @@
   },
   "provenance": {
    "source": "ugbzspiele",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_url": "https://en.wikipedia.org/wiki/Flag_of_South_Holland"
   }
  }

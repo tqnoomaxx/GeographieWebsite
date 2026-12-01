@@ -615,7 +615,7 @@
    "geonameId": "3530589"
   },
   {
-   "id": "city:geonames-3996069",
+   "id": "city:MX-mexicali",
    "name": "Mexicali",
    "aliases": [
     "MXL",
@@ -800,7 +800,7 @@
    "geonameId": "3522790"
   },
   {
-   "id": "city:MX-hermosillo",
+   "id": "city:geonames-4004898",
    "name": "Hermosillo",
    "aliases": [
     "Ehrmosil'o",
@@ -1491,7 +1491,6 @@
    "aliases": [
     "ESE",
     "Ehnsenada",
-    "Enseada",
     "ansnada  bakha kalyfrnya",
     "ansynada",
     "aynsynada  bakha kylyfwrnya",
@@ -10686,24 +10685,6 @@
    "lon": -98.55309,
    "population": 15244,
    "geonameId": "3515902"
-  },
-  {
-   "id": "city:geonames-3517524",
-   "name": "Tecámac de Felipe Villanueva",
-   "aliases": [
-    "Tecamac de Felipe Villanueva",
-    "Santa Cruz",
-    "Santa Cruz Tecamac",
-    "Tecama",
-    "Tecamac",
-    "Tecámac",
-    "Tekamak",
-    "Текамак"
-   ],
-   "lat": 19.71197,
-   "lon": -98.96854,
-   "population": 15244,
-   "geonameId": "3517524"
   },
   {
    "id": "city:geonames-8858123",

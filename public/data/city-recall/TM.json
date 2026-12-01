@@ -434,8 +434,8 @@
     "Gowurdak",
     "Магданлы"
    ],
-   "lat": 37.81244,
-   "lon": 66.04656,
+   "lat": 37.80725,
+   "lon": 66.05688,
    "population": 44508,
    "geonameId": "1219392"
   },
@@ -615,8 +615,10 @@
     "Chaacha",
     "Kaakcha",
     "Kaakhka",
+    "Kaxka",
     "Каахка",
-    "Кака"
+    "Кака",
+    "Կախկա"
    ],
    "lat": 37.34821,
    "lon": 59.61431,
@@ -689,6 +691,20 @@
    "lon": 54.58746,
    "population": 30884,
    "geonameId": "161943"
+  },
+  {
+   "id": "city:geonames-1218420",
+   "name": "Seýdi",
+   "aliases": [
+    "Seydi",
+    "Neftezavodsk",
+    "Sejdi",
+    "Сейди"
+   ],
+   "lat": 39.4816,
+   "lon": 62.91374,
+   "population": 29670,
+   "geonameId": "1218420"
   },
   {
    "id": "city:geonames-162199",
@@ -788,7 +804,7 @@
    ],
    "lat": 41.18746,
    "lon": 61.4036,
-   "population": 21021,
+   "population": 21035,
    "geonameId": "1514792"
   },
   {
@@ -811,6 +827,22 @@
    "geonameId": "1218987"
   },
   {
+   "id": "city:geonames-601532",
+   "name": "Saparmyrat Türkmenbaşy",
+   "aliases": [
+    "Saparmyrat Tuerkmenbasy",
+    "Leningrad",
+    "Oktyabr'sk",
+    "Oktyabr’sk",
+    "Saparmyrat Tuerkmenbasy adyndaky",
+    "Saparmyrat Türkmenbaşy adyndaky"
+   ],
+   "lat": 42.37986,
+   "lon": 58.814,
+   "population": 20720,
+   "geonameId": "601532"
+  },
+  {
    "id": "city:geonames-161940",
    "name": "Gämi",
    "aliases": [
@@ -819,6 +851,8 @@
     "Geami",
     "Gjami",
     "Gyami",
+    "Tuerkmenistan",
+    "Türkmenistan",
     "Геами",
     "Гями"
    ],
@@ -826,19 +860,6 @@
    "lon": 58.47039,
    "population": 18148,
    "geonameId": "161940"
-  },
-  {
-   "id": "city:geonames-1218420",
-   "name": "Seydi",
-   "aliases": [
-    "Neftezavodsk",
-    "Sejdi",
-    "Сейди"
-   ],
-   "lat": 39.4816,
-   "lon": 62.91374,
-   "population": 17762,
-   "geonameId": "1218420"
   },
   {
    "id": "city:geonames-1218436",
@@ -917,6 +938,31 @@
    "lon": 61.54905,
    "population": 15470,
    "geonameId": "1219638"
+  },
+  {
+   "id": "city:geonames-1219525",
+   "name": "Dänew",
+   "aliases": [
+    "Daenew",
+    "Danew",
+    "Deanew",
+    "Deinach",
+    "Deinau",
+    "Deynau",
+    "Djanev",
+    "Galkynys",
+    "Galkynyş",
+    "dyanw",
+    "qalkynysh",
+    "Динәү",
+    "Дянев",
+    "دیانو",
+    "قالکینیش"
+   ],
+   "lat": 39.26284,
+   "lon": 63.18429,
+   "population": 15409,
+   "geonameId": "1219525"
   },
   {
    "id": "city:geonames-161980",

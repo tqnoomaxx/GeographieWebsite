@@ -18,16 +18,16 @@
    ],
    "continent": "asia",
    "elevation_m": 8850,
-   "sitelinks": 237,
+   "sitelinks": 238,
    "kind": "mountain",
    "wikidata": "Q513"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q513",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -51,16 +51,16 @@
    ],
    "continent": "asia",
    "elevation_m": 3777.2,
-   "sitelinks": 146,
+   "sitelinks": 147,
    "kind": "mountain",
    "wikidata": "Q39231"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q39231",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -84,16 +84,16 @@
    ],
    "continent": "europe",
    "elevation_m": 1297,
-   "sitelinks": 135,
+   "sitelinks": 136,
    "kind": "mountain",
    "wikidata": "Q524"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q524",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -121,10 +121,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q583",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -152,10 +152,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q39739",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -185,41 +185,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q43105",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q43512",
-  "type": "mountain",
-  "names": {
-   "de": "K2",
-   "en": "K2"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 35.881111111111,
-   "lon": 76.513333333333
-  },
-  "attributes": {
-   "country": "country:PK",
-   "countries": [
-    "country:PK"
-   ],
-   "continent": "asia",
-   "elevation_m": 8611,
-   "sitelinks": 112,
-   "kind": "mountain",
-   "wikidata": "Q43512"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q43512",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -243,16 +212,47 @@
    ],
    "continent": "asia",
    "elevation_m": 5137,
-   "sitelinks": 111,
+   "sitelinks": 112,
    "kind": "mountain",
    "wikidata": "Q72303"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q72303",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q43512",
+  "type": "mountain",
+  "names": {
+   "de": "K2",
+   "en": "K2"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 35.881111111111,
+   "lon": 76.513333333333
+  },
+  "attributes": {
+   "country": "country:PK",
+   "countries": [
+    "country:PK"
+   ],
+   "continent": "asia",
+   "elevation_m": 8611,
+   "sitelinks": 111,
+   "kind": "mountain",
+   "wikidata": "Q43512"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q43512",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -276,16 +276,16 @@
    ],
    "continent": "europe",
    "elevation_m": 2917.7,
-   "sitelinks": 109,
+   "sitelinks": 110,
    "kind": "mountain",
    "wikidata": "Q80344"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q80344",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -315,10 +315,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q725591",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -346,10 +346,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q38954",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -373,23 +373,24 @@
    ],
    "continent": "asia",
    "elevation_m": 8586,
-   "sitelinks": 102,
+   "sitelinks": 103,
    "kind": "mountain",
    "wikidata": "Q82019"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q82019",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
   "id": "mountain:Q130018",
   "type": "mountain",
   "names": {
-   "de": "Denali"
+   "de": "Denali",
+   "en": "Denali"
   },
   "aliases": [],
   "location": {
@@ -409,10 +410,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q130018",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -440,10 +441,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q83497",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -471,10 +472,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1374",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -504,10 +505,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q229107",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -535,10 +536,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q130736",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -566,10 +567,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q165440",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q377485",
+  "type": "mountain",
+  "names": {
+   "de": "Sinai",
+   "en": "Mount Sinai"
+  },
+  "aliases": [
+   "Mount Sinai"
+  ],
+  "location": {
+   "lat": 28.5384,
+   "lon": 33.9752
+  },
+  "attributes": {
+   "country": "country:EG",
+   "countries": [
+    "country:EG"
+   ],
+   "continent": "africa",
+   "elevation_m": 2287,
+   "sitelinks": 90,
+   "kind": "mountain",
+   "wikidata": "Q377485"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q377485",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -597,10 +631,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q169986",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -630,10 +664,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q172070",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -663,10 +697,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q130321",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -694,43 +728,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q131230",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q377485",
-  "type": "mountain",
-  "names": {
-   "de": "Sinai",
-   "en": "Mount Sinai"
-  },
-  "aliases": [
-   "Mount Sinai"
-  ],
-  "location": {
-   "lat": 28.5384,
-   "lon": 33.9752
-  },
-  "attributes": {
-   "country": "country:EG",
-   "countries": [
-    "country:EG"
-   ],
-   "continent": "africa",
-   "elevation_m": 2287,
-   "sitelinks": 87,
-   "kind": "mountain",
-   "wikidata": "Q377485"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q377485",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -758,10 +759,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q168702",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -789,41 +790,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q178167",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q170089",
-  "type": "mountain",
-  "names": {
-   "de": "Cho Oyu",
-   "en": "Cho Oyu"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 28.094166666667,
-   "lon": 86.660833333333
-  },
-  "attributes": {
-   "countries": [
-    "country:CN",
-    "country:NP"
-   ],
-   "continent": "asia",
-   "elevation_m": 8188,
-   "sitelinks": 84,
-   "kind": "mountain",
-   "wikidata": "Q170089"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q170089",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -851,10 +821,72 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q14081",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q170089",
+  "type": "mountain",
+  "names": {
+   "de": "Cho Oyu",
+   "en": "Cho Oyu"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 28.094166666667,
+   "lon": 86.660833333333
+  },
+  "attributes": {
+   "countries": [
+    "country:CN",
+    "country:NP"
+   ],
+   "continent": "asia",
+   "elevation_m": 8188,
+   "sitelinks": 84,
+   "kind": "mountain",
+   "wikidata": "Q170089"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q170089",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q4675",
+  "type": "mountain",
+  "names": {
+   "de": "Mount St. Helens",
+   "en": "Mount St. Helens"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.200277777778,
+   "lon": -122.18944444444
+  },
+  "attributes": {
+   "country": "country:US",
+   "countries": [
+    "country:US"
+   ],
+   "continent": "north-america",
+   "elevation_m": 2549,
+   "sitelinks": 82,
+   "kind": "mountain",
+   "wikidata": "Q4675"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q4675",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -882,10 +914,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q170070",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -907,16 +939,16 @@
    ],
    "continent": "asia",
    "elevation_m": 5628,
-   "sitelinks": 79,
+   "sitelinks": 80,
    "kind": "mountain",
    "wikidata": "Q40758"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q40758",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -944,10 +976,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q104674",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -975,10 +1007,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q105124",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1008,10 +1040,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q107635",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1039,10 +1071,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q180996",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1072,10 +1104,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1045888",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q3375",
+  "type": "mountain",
+  "names": {
+   "de": "Zugspitze",
+   "en": "Zugspitze"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 47.421066111111,
+   "lon": 10.985365
+  },
+  "attributes": {
+   "countries": [
+    "country:AT",
+    "country:DE"
+   ],
+   "continent": "europe",
+   "elevation_m": 2962.1,
+   "sitelinks": 76,
+   "kind": "mountain",
+   "wikidata": "Q3375"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q3375",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1103,41 +1166,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q120306",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q3375",
-  "type": "mountain",
-  "names": {
-   "de": "Zugspitze",
-   "en": "Zugspitze"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 47.421217,
-   "lon": 10.986314
-  },
-  "attributes": {
-   "countries": [
-    "country:AT",
-    "country:DE"
-   ],
-   "continent": "europe",
-   "elevation_m": 2962.1,
-   "sitelinks": 75,
-   "kind": "mountain",
-   "wikidata": "Q3375"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q3375",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1165,10 +1197,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q168714",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1198,10 +1230,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q213360",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q216059",
+  "type": "mountain",
+  "names": {
+   "de": "Tai Shan",
+   "en": "Mount Tai"
+  },
+  "aliases": [
+   "Mount Tai"
+  ],
+  "location": {
+   "lat": 36.266666666667,
+   "lon": 117.1
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 1545,
+   "sitelinks": 72,
+   "kind": "mountain",
+   "wikidata": "Q216059"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q216059",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1231,10 +1296,76 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q233836",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q1484",
+  "type": "mountain",
+  "names": {
+   "de": "Mayon",
+   "en": "Mayon Volcano"
+  },
+  "aliases": [
+   "Mayon Volcano"
+  ],
+  "location": {
+   "lat": 13.256666666667,
+   "lon": 123.685
+  },
+  "attributes": {
+   "country": "country:PH",
+   "countries": [
+    "country:PH"
+   ],
+   "continent": "asia",
+   "elevation_m": 2462,
+   "sitelinks": 71,
+   "kind": "mountain",
+   "wikidata": "Q1484"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1484",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q60967",
+  "type": "mountain",
+  "names": {
+   "de": "Kinabalu",
+   "en": "Mount Kinabalu"
+  },
+  "aliases": [
+   "Mount Kinabalu"
+  ],
+  "location": {
+   "lat": 6.075,
+   "lon": 116.55861111111
+  },
+  "attributes": {
+   "country": "country:MY",
+   "countries": [
+    "country:MY"
+   ],
+   "continent": "asia",
+   "elevation_m": 4095,
+   "sitelinks": 71,
+   "kind": "mountain",
+   "wikidata": "Q60967"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q60967",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1264,10 +1395,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q187138",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q1451",
+  "type": "mountain",
+  "names": {
+   "de": "Pinatubo",
+   "en": "Pinatubo"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 15.13,
+   "lon": 120.35
+  },
+  "attributes": {
+   "country": "country:PH",
+   "countries": [
+    "country:PH"
+   ],
+   "continent": "asia",
+   "elevation_m": 1486,
+   "sitelinks": 70,
+   "kind": "mountain",
+   "wikidata": "Q1451"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1451",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1295,138 +1457,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q186853",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q216059",
-  "type": "mountain",
-  "names": {
-   "de": "Tai Shan",
-   "en": "Mount Tai"
-  },
-  "aliases": [
-   "Mount Tai"
-  ],
-  "location": {
-   "lat": 36.266666666667,
-   "lon": 117.1
-  },
-  "attributes": {
-   "country": "country:CN",
-   "countries": [
-    "country:CN"
-   ],
-   "continent": "asia",
-   "elevation_m": 1545,
-   "sitelinks": 70,
-   "kind": "mountain",
-   "wikidata": "Q216059"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q216059",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q60967",
-  "type": "mountain",
-  "names": {
-   "de": "Kinabalu",
-   "en": "Mount Kinabalu"
-  },
-  "aliases": [
-   "Mount Kinabalu"
-  ],
-  "location": {
-   "lat": 6.075,
-   "lon": 116.55861111111
-  },
-  "attributes": {
-   "country": "country:MY",
-   "countries": [
-    "country:MY"
-   ],
-   "continent": "asia",
-   "elevation_m": 4095,
-   "sitelinks": 70,
-   "kind": "mountain",
-   "wikidata": "Q60967"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q60967",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q194057",
-  "type": "mountain",
-  "names": {
-   "de": "Mount Rainier",
-   "en": "Mount Rainier"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 46.851666666667,
-   "lon": -121.76027777778
-  },
-  "attributes": {
-   "country": "country:US",
-   "countries": [
-    "country:US"
-   ],
-   "continent": "north-america",
-   "elevation_m": 4389,
-   "sitelinks": 69,
-   "kind": "mountain",
-   "wikidata": "Q194057"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q194057",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q1451",
-  "type": "mountain",
-  "names": {
-   "de": "Pinatubo",
-   "en": "Pinatubo"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 15.13,
-   "lon": 120.35
-  },
-  "attributes": {
-   "country": "country:PH",
-   "countries": [
-    "country:PH"
-   ],
-   "continent": "asia",
-   "elevation_m": 1486,
-   "sitelinks": 69,
-   "kind": "mountain",
-   "wikidata": "Q1451"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q1451",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1456,10 +1490,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q5059",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q194057",
+  "type": "mountain",
+  "names": {
+   "de": "Mount Rainier",
+   "en": "Mount Rainier"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.851666666667,
+   "lon": -121.76027777778
+  },
+  "attributes": {
+   "country": "country:US",
+   "countries": [
+    "country:US"
+   ],
+   "continent": "north-america",
+   "elevation_m": 4389,
+   "sitelinks": 69,
+   "kind": "mountain",
+   "wikidata": "Q194057"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q194057",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1483,49 +1548,16 @@
    ],
    "continent": "asia",
    "elevation_m": 4090,
-   "sitelinks": 68,
+   "sitelinks": 69,
    "kind": "mountain",
    "wikidata": "Q203568"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q203568",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q1484",
-  "type": "mountain",
-  "names": {
-   "de": "Mayon",
-   "en": "Mayon Volcano"
-  },
-  "aliases": [
-   "Mayon Volcano"
-  ],
-  "location": {
-   "lat": 13.256666666667,
-   "lon": 123.685
-  },
-  "attributes": {
-   "country": "country:PH",
-   "countries": [
-    "country:PH"
-   ],
-   "continent": "asia",
-   "elevation_m": 2462,
-   "sitelinks": 68,
-   "kind": "mountain",
-   "wikidata": "Q1484"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q1484",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1555,10 +1587,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q205976",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1588,10 +1620,74 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q105261",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q238147",
+  "type": "mountain",
+  "names": {
+   "de": "Citlaltépetl",
+   "en": "Citlaltepetl"
+  },
+  "aliases": [
+   "Citlaltepetl"
+  ],
+  "location": {
+   "lat": 19.03,
+   "lon": -97.27
+  },
+  "attributes": {
+   "country": "country:MX",
+   "countries": [
+    "country:MX"
+   ],
+   "continent": "north-america",
+   "elevation_m": 5636,
+   "sitelinks": 66,
+   "kind": "mountain",
+   "wikidata": "Q238147"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q238147",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q1024",
+  "type": "mountain",
+  "names": {
+   "de": "Triglav",
+   "en": "Triglav"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.378333,
+   "lon": 13.836667
+  },
+  "attributes": {
+   "country": "country:SI",
+   "countries": [
+    "country:SI"
+   ],
+   "continent": "europe",
+   "elevation_m": 2864,
+   "sitelinks": 65,
+   "kind": "mountain",
+   "wikidata": "Q1024"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1024",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1621,74 +1717,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q181476",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q238147",
+  "id": "mountain:Q194215",
   "type": "mountain",
   "names": {
-   "de": "Citlaltépetl",
-   "en": "Citlaltepetl"
+   "de": "Amsterdam-Insel",
+   "en": "Île Amsterdam"
   },
   "aliases": [
-   "Citlaltepetl"
+   "Île Amsterdam"
   ],
   "location": {
-   "lat": 19.03,
-   "lon": -97.27
+   "lat": -37.825833333333,
+   "lon": 77.554722222222
   },
   "attributes": {
-   "country": "country:MX",
+   "country": "country:FR",
    "countries": [
-    "country:MX"
-   ],
-   "continent": "north-america",
-   "elevation_m": 5636,
-   "sitelinks": 65,
-   "kind": "mountain",
-   "wikidata": "Q238147"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q238147",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q1024",
-  "type": "mountain",
-  "names": {
-   "de": "Triglav",
-   "en": "Triglav"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 46.378333,
-   "lon": 13.836667
-  },
-  "attributes": {
-   "country": "country:SI",
-   "countries": [
-    "country:SI"
+    "country:FR"
    ],
    "continent": "europe",
-   "elevation_m": 2864,
+   "elevation_m": 867,
    "sitelinks": 65,
-   "kind": "mountain",
-   "wikidata": "Q1024"
+   "kind": "volcano",
+   "wikidata": "Q194215"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q1024",
+   "imported_at": "2026-12-01",
+   "source_id": "Q194215",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1717,10 +1782,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q211529",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1748,76 +1813,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q219986",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q194215",
-  "type": "mountain",
-  "names": {
-   "de": "Amsterdam-Insel",
-   "en": "Île Amsterdam"
-  },
-  "aliases": [
-   "Île Amsterdam"
-  ],
-  "location": {
-   "lat": -37.825833333333,
-   "lon": 77.554722222222
-  },
-  "attributes": {
-   "country": "country:FR",
-   "countries": [
-    "country:FR"
-   ],
-   "continent": "europe",
-   "elevation_m": 867,
-   "sitelinks": 63,
-   "kind": "volcano",
-   "wikidata": "Q194215"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q194215",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q207680",
-  "type": "mountain",
-  "names": {
-   "de": "Kasbek",
-   "en": "Mount Kazbek"
-  },
-  "aliases": [
-   "Mount Kazbek"
-  ],
-  "location": {
-   "lat": 42.696944444444,
-   "lon": 44.518888888889
-  },
-  "attributes": {
-   "country": "country:RU",
-   "countries": [
-    "country:RU"
-   ],
-   "continent": "europe",
-   "elevation_m": 5033,
-   "sitelinks": 63,
-   "kind": "mountain",
-   "wikidata": "Q207680"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q207680",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1847,10 +1846,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q3388",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q207680",
+  "type": "mountain",
+  "names": {
+   "de": "Kasbek",
+   "en": "Mount Kazbek"
+  },
+  "aliases": [
+   "Mount Kazbek"
+  ],
+  "location": {
+   "lat": 42.696944444444,
+   "lon": 44.518888888889
+  },
+  "attributes": {
+   "country": "country:RU",
+   "countries": [
+    "country:RU"
+   ],
+   "continent": "europe",
+   "elevation_m": 5033,
+   "sitelinks": 63,
+   "kind": "mountain",
+   "wikidata": "Q207680"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q207680",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1880,10 +1912,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q76309",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1911,10 +1943,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q184975",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q207917",
+  "type": "mountain",
+  "names": {
+   "de": "Nemrut Dağı",
+   "en": "Mount Nemrut"
+  },
+  "aliases": [
+   "Mount Nemrut"
+  ],
+  "location": {
+   "lat": 37.980738888889,
+   "lon": 38.740830555556
+  },
+  "attributes": {
+   "country": "country:TR",
+   "countries": [
+    "country:TR"
+   ],
+   "continent": "asia",
+   "elevation_m": 2150,
+   "sitelinks": 62,
+   "kind": "mountain",
+   "wikidata": "Q207917"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q207917",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -1944,43 +2009,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q210252",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q207917",
+  "id": "mountain:Q235539",
   "type": "mountain",
   "names": {
-   "de": "Nemrut Dağı",
-   "en": "Mount Nemrut"
+   "de": "Mount Whitney",
+   "en": "Mount Whitney"
   },
-  "aliases": [
-   "Mount Nemrut"
-  ],
+  "aliases": [],
   "location": {
-   "lat": 37.980738888889,
-   "lon": 38.740830555556
+   "lat": 36.578611111111,
+   "lon": -118.29194444444
   },
   "attributes": {
-   "country": "country:TR",
+   "country": "country:US",
    "countries": [
-    "country:TR"
+    "country:US"
    ],
-   "continent": "asia",
-   "elevation_m": 2150,
-   "sitelinks": 61,
+   "continent": "north-america",
+   "elevation_m": 4421,
+   "sitelinks": 62,
    "kind": "mountain",
-   "wikidata": "Q207917"
+   "wikidata": "Q235539"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q207917",
+   "imported_at": "2026-12-01",
+   "source_id": "Q235539",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2010,41 +2073,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q216894",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q235539",
-  "type": "mountain",
-  "names": {
-   "de": "Mount Whitney",
-   "en": "Mount Whitney"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 36.578611111111,
-   "lon": -118.29194444444
-  },
-  "attributes": {
-   "country": "country:US",
-   "countries": [
-    "country:US"
-   ],
-   "continent": "north-america",
-   "elevation_m": 4421,
-   "sitelinks": 61,
-   "kind": "mountain",
-   "wikidata": "Q235539"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q235539",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2074,10 +2106,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q190562",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2105,107 +2137,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q213262",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q207132",
-  "type": "mountain",
-  "names": {
-   "de": "Tirich Mir",
-   "en": "Terich Mir"
-  },
-  "aliases": [
-   "Terich Mir"
-  ],
-  "location": {
-   "lat": 36.245833333333,
-   "lon": 71.843888888889
-  },
-  "attributes": {
-   "country": "country:PK",
-   "countries": [
-    "country:PK"
-   ],
-   "continent": "asia",
-   "elevation_m": 7708,
-   "sitelinks": 59,
-   "kind": "mountain",
-   "wikidata": "Q207132"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q207132",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q207323",
-  "type": "mountain",
-  "names": {
-   "de": "Vulcano",
-   "en": "Vulcano"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 38.4042,
-   "lon": 14.9658
-  },
-  "attributes": {
-   "country": "country:IT",
-   "countries": [
-    "country:IT"
-   ],
-   "continent": "europe",
-   "elevation_m": 500,
-   "sitelinks": 59,
-   "kind": "mountain",
-   "wikidata": "Q207323"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q207323",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q627508",
-  "type": "mountain",
-  "names": {
-   "de": "Howerla",
-   "en": "Hoverla"
-  },
-  "aliases": [
-   "Hoverla"
-  ],
-  "location": {
-   "lat": 48.160277777778,
-   "lon": 24.5
-  },
-  "attributes": {
-   "country": "country:UA",
-   "countries": [
-    "country:UA"
-   ],
-   "continent": "europe",
-   "elevation_m": 2061,
-   "sitelinks": 59,
-   "kind": "mountain",
-   "wikidata": "Q627508"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q627508",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2236,10 +2171,204 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q4777",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q193785",
+  "type": "mountain",
+  "names": {
+   "de": "Berg Tabor",
+   "en": "Mount Tabor"
+  },
+  "aliases": [
+   "Mount Tabor"
+  ],
+  "location": {
+   "lat": 32.68625,
+   "lon": 35.392916666667
+  },
+  "attributes": {
+   "country": "country:IL",
+   "countries": [
+    "country:IL"
+   ],
+   "continent": "asia",
+   "elevation_m": 530,
+   "sitelinks": 59,
+   "kind": "mountain",
+   "wikidata": "Q193785"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q193785",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q207132",
+  "type": "mountain",
+  "names": {
+   "de": "Tirich Mir",
+   "en": "Terich Mir"
+  },
+  "aliases": [
+   "Terich Mir"
+  ],
+  "location": {
+   "lat": 36.245833333333,
+   "lon": 71.843888888889
+  },
+  "attributes": {
+   "country": "country:PK",
+   "countries": [
+    "country:PK"
+   ],
+   "continent": "asia",
+   "elevation_m": 7708,
+   "sitelinks": 59,
+   "kind": "mountain",
+   "wikidata": "Q207132"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q207132",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q207323",
+  "type": "mountain",
+  "names": {
+   "de": "Vulcano",
+   "en": "Vulcano"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 38.4042,
+   "lon": 14.9658
+  },
+  "attributes": {
+   "country": "country:IT",
+   "countries": [
+    "country:IT"
+   ],
+   "continent": "europe",
+   "elevation_m": 500,
+   "sitelinks": 59,
+   "kind": "mountain",
+   "wikidata": "Q207323"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q207323",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q627508",
+  "type": "mountain",
+  "names": {
+   "de": "Howerla",
+   "en": "Hoverla"
+  },
+  "aliases": [
+   "Hoverla"
+  ],
+  "location": {
+   "lat": 48.160277777778,
+   "lon": 24.5
+  },
+  "attributes": {
+   "country": "country:UA",
+   "countries": [
+    "country:UA"
+   ],
+   "continent": "europe",
+   "elevation_m": 2061,
+   "sitelinks": 59,
+   "kind": "mountain",
+   "wikidata": "Q627508"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q627508",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q214696",
+  "type": "mountain",
+  "names": {
+   "de": "Nyiragongo",
+   "en": "Mount Nyiragongo"
+  },
+  "aliases": [
+   "Mount Nyiragongo"
+  ],
+  "location": {
+   "lat": -1.5166666666667,
+   "lon": 29.25
+  },
+  "attributes": {
+   "country": "country:CD",
+   "countries": [
+    "country:CD"
+   ],
+   "continent": "africa",
+   "elevation_m": 3470,
+   "sitelinks": 58,
+   "kind": "volcano",
+   "wikidata": "Q214696"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q214696",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q4425",
+  "type": "mountain",
+  "names": {
+   "de": "Eiger",
+   "en": "Eiger"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.577607529,
+   "lon": 8.005286822
+  },
+  "attributes": {
+   "country": "country:CH",
+   "countries": [
+    "country:CH"
+   ],
+   "continent": "europe",
+   "elevation_m": 3967,
+   "sitelinks": 58,
+   "kind": "mountain",
+   "wikidata": "Q4425"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q4425",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2269,74 +2398,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q158470",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q4425",
-  "type": "mountain",
-  "names": {
-   "de": "Eiger",
-   "en": "Eiger"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 46.577607529,
-   "lon": 8.005286822
-  },
-  "attributes": {
-   "country": "country:CH",
-   "countries": [
-    "country:CH"
-   ],
-   "continent": "europe",
-   "elevation_m": 3967,
-   "sitelinks": 58,
-   "kind": "mountain",
-   "wikidata": "Q4425"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q4425",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q193785",
-  "type": "mountain",
-  "names": {
-   "de": "Berg Tabor",
-   "en": "Mount Tabor"
-  },
-  "aliases": [
-   "Mount Tabor"
-  ],
-  "location": {
-   "lat": 32.68625,
-   "lon": 35.392916666667
-  },
-  "attributes": {
-   "country": "country:IL",
-   "countries": [
-    "country:IL"
-   ],
-   "continent": "asia",
-   "elevation_m": 530,
-   "sitelinks": 58,
-   "kind": "mountain",
-   "wikidata": "Q193785"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q193785",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2366,10 +2431,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q617511",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2399,43 +2464,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q210722",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q214696",
-  "type": "mountain",
-  "names": {
-   "de": "Nyiragongo",
-   "en": "Mount Nyiragongo"
-  },
-  "aliases": [
-   "Mount Nyiragongo"
-  ],
-  "location": {
-   "lat": -1.5166666666667,
-   "lon": 29.25
-  },
-  "attributes": {
-   "country": "country:CD",
-   "countries": [
-    "country:CD"
-   ],
-   "continent": "africa",
-   "elevation_m": 3470,
-   "sitelinks": 57,
-   "kind": "volcano",
-   "wikidata": "Q214696"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q214696",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2465,10 +2497,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q231620",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2498,10 +2530,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q271700",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q455963",
+  "type": "mountain",
+  "names": {
+   "de": "Apo",
+   "en": "Mount Apo"
+  },
+  "aliases": [
+   "Mount Apo"
+  ],
+  "location": {
+   "lat": 6.9875,
+   "lon": 125.27083333333
+  },
+  "attributes": {
+   "country": "country:PH",
+   "countries": [
+    "country:PH"
+   ],
+   "continent": "asia",
+   "elevation_m": 2954,
+   "sitelinks": 57,
+   "kind": "mountain",
+   "wikidata": "Q455963"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q455963",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2529,10 +2594,74 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q672936",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q15312",
+  "type": "mountain",
+  "names": {
+   "de": "Jungfrau",
+   "en": "Jungfrau"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.536944444444,
+   "lon": 7.9625
+  },
+  "attributes": {
+   "country": "country:CH",
+   "countries": [
+    "country:CH"
+   ],
+   "continent": "europe",
+   "elevation_m": 4167,
+   "sitelinks": 56,
+   "kind": "mountain",
+   "wikidata": "Q15312"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q15312",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q41413",
+  "type": "mountain",
+  "names": {
+   "de": "Pik Kommunisma",
+   "en": "Ismoil Somoni Peak"
+  },
+  "aliases": [
+   "Ismoil Somoni Peak"
+  ],
+  "location": {
+   "lat": 38.942732,
+   "lon": 72.015347
+  },
+  "attributes": {
+   "country": "country:TJ",
+   "countries": [
+    "country:TJ"
+   ],
+   "continent": "asia",
+   "elevation_m": 7495,
+   "sitelinks": 56,
+   "kind": "mountain",
+   "wikidata": "Q41413"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q41413",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2562,10 +2691,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q81213",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2577,8 +2706,8 @@
   },
   "aliases": [],
   "location": {
-   "lat": 67.883333333333,
-   "lon": 18.55
+   "lat": 67.904638888889,
+   "lon": 18.528361111111
   },
   "attributes": {
    "country": "country:SE",
@@ -2593,10 +2722,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q214011",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2624,41 +2753,76 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q214916",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q15312",
+  "id": "mountain:Q332762",
   "type": "mountain",
   "names": {
-   "de": "Jungfrau",
-   "en": "Jungfrau"
+   "de": "Pik Pobedy",
+   "en": "Jengish Chokusu"
   },
-  "aliases": [],
+  "aliases": [
+   "Jengish Chokusu"
+  ],
   "location": {
-   "lat": 46.536944444444,
-   "lon": 7.9625
+   "lat": 42.034662,
+   "lon": 80.128713
   },
   "attributes": {
-   "country": "country:CH",
    "countries": [
-    "country:CH"
+    "country:CN",
+    "country:KG"
    ],
-   "continent": "europe",
-   "elevation_m": 4167,
+   "continent": "asia",
+   "elevation_m": 7439,
    "sitelinks": 56,
    "kind": "mountain",
-   "wikidata": "Q15312"
+   "wikidata": "Q332762"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q15312",
+   "imported_at": "2026-12-01",
+   "source_id": "Q332762",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q134927",
+  "type": "mountain",
+  "names": {
+   "de": "Emei Shan",
+   "en": "Mount Emei"
+  },
+  "aliases": [
+   "Mount Emei"
+  ],
+  "location": {
+   "lat": 29.519722222222,
+   "lon": 103.3325
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 3099,
+   "sitelinks": 55,
+   "kind": "mountain",
+   "wikidata": "Q134927"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q134927",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2688,10 +2852,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q204821",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2719,109 +2883,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q209341",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q332762",
-  "type": "mountain",
-  "names": {
-   "de": "Pik Pobedy",
-   "en": "Jengish Chokusu"
-  },
-  "aliases": [
-   "Jengish Chokusu"
-  ],
-  "location": {
-   "lat": 42.034662,
-   "lon": 80.128713
-  },
-  "attributes": {
-   "countries": [
-    "country:CN",
-    "country:KG"
-   ],
-   "continent": "asia",
-   "elevation_m": 7439,
-   "sitelinks": 55,
-   "kind": "mountain",
-   "wikidata": "Q332762"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q332762",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q455963",
-  "type": "mountain",
-  "names": {
-   "de": "Apo",
-   "en": "Mount Apo"
-  },
-  "aliases": [
-   "Mount Apo"
-  ],
-  "location": {
-   "lat": 6.9875,
-   "lon": 125.27083333333
-  },
-  "attributes": {
-   "country": "country:PH",
-   "countries": [
-    "country:PH"
-   ],
-   "continent": "asia",
-   "elevation_m": 2954,
-   "sitelinks": 55,
-   "kind": "mountain",
-   "wikidata": "Q455963"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q455963",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q41413",
-  "type": "mountain",
-  "names": {
-   "de": "Pik Kommunisma",
-   "en": "Ismoil Somoni Peak"
-  },
-  "aliases": [
-   "Ismoil Somoni Peak"
-  ],
-  "location": {
-   "lat": 38.942732,
-   "lon": 72.015347
-  },
-  "attributes": {
-   "country": "country:TJ",
-   "countries": [
-    "country:TJ"
-   ],
-   "continent": "asia",
-   "elevation_m": 7495,
-   "sitelinks": 55,
-   "kind": "mountain",
-   "wikidata": "Q41413"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q41413",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2851,43 +2916,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q60789",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q134927",
-  "type": "mountain",
-  "names": {
-   "de": "Emei Shan",
-   "en": "Mount Emei"
-  },
-  "aliases": [
-   "Mount Emei"
-  ],
-  "location": {
-   "lat": 29.519722222222,
-   "lon": 103.3325
-  },
-  "attributes": {
-   "country": "country:CN",
-   "countries": [
-    "country:CN"
-   ],
-   "continent": "asia",
-   "elevation_m": 3099,
-   "sitelinks": 54,
-   "kind": "mountain",
-   "wikidata": "Q134927"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q134927",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2917,10 +2949,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q217457",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q233351",
+  "type": "mountain",
+  "names": {
+   "de": "Nevado del Ruiz",
+   "en": "Nevado del Ruiz"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 4.8952777777778,
+   "lon": -75.3225
+  },
+  "attributes": {
+   "country": "country:CO",
+   "countries": [
+    "country:CO"
+   ],
+   "continent": "south-america",
+   "elevation_m": 5389,
+   "sitelinks": 54,
+   "kind": "volcano",
+   "wikidata": "Q233351"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q233351",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2950,10 +3013,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q695221",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -2983,41 +3046,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q158526",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q233351",
-  "type": "mountain",
-  "names": {
-   "de": "Nevado del Ruiz",
-   "en": "Nevado del Ruiz"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 4.8952777777778,
-   "lon": -75.3225
-  },
-  "attributes": {
-   "country": "country:CO",
-   "countries": [
-    "country:CO"
-   ],
-   "continent": "south-america",
-   "elevation_m": 5389,
-   "sitelinks": 53,
-   "kind": "volcano",
-   "wikidata": "Q233351"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q233351",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3047,10 +3079,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q503433",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q724367",
+  "type": "mountain",
+  "names": {
+   "de": "Belucha",
+   "en": "Belukha Mountain"
+  },
+  "aliases": [
+   "Belukha Mountain"
+  ],
+  "location": {
+   "lat": 49.806944444444,
+   "lon": 86.589722222222
+  },
+  "attributes": {
+   "country": "country:RU",
+   "countries": [
+    "country:RU"
+   ],
+   "continent": "europe",
+   "elevation_m": 4506,
+   "sitelinks": 53,
+   "kind": "mountain",
+   "wikidata": "Q724367"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q724367",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3078,10 +3143,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q203942",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3111,10 +3176,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q207284",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3142,10 +3207,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q208081",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3173,10 +3238,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q209528",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3206,43 +3271,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q500275",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q724367",
-  "type": "mountain",
-  "names": {
-   "de": "Belucha",
-   "en": "Belukha Mountain"
-  },
-  "aliases": [
-   "Belukha Mountain"
-  ],
-  "location": {
-   "lat": 49.806944444444,
-   "lon": 86.589722222222
-  },
-  "attributes": {
-   "country": "country:RU",
-   "countries": [
-    "country:RU"
-   ],
-   "continent": "europe",
-   "elevation_m": 4506,
-   "sitelinks": 52,
-   "kind": "mountain",
-   "wikidata": "Q724367"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q724367",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3272,10 +3304,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q818475",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3303,10 +3335,74 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q306201",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q3403",
+  "type": "mountain",
+  "names": {
+   "de": "Dufourspitze",
+   "en": "Dufourspitze"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 45.9369238,
+   "lon": 7.866757
+  },
+  "attributes": {
+   "country": "country:CH",
+   "countries": [
+    "country:CH"
+   ],
+   "continent": "europe",
+   "elevation_m": 4634,
+   "sitelinks": 51,
+   "kind": "mountain",
+   "wikidata": "Q3403"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q3403",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q126804",
+  "type": "mountain",
+  "names": {
+   "de": "Berg Erciyes",
+   "en": "Mount Erciyes"
+  },
+  "aliases": [
+   "Mount Erciyes"
+  ],
+  "location": {
+   "lat": 38.531666666667,
+   "lon": 35.45
+  },
+  "attributes": {
+   "country": "country:TR",
+   "countries": [
+    "country:TR"
+   ],
+   "continent": "asia",
+   "elevation_m": 3916,
+   "sitelinks": 50,
+   "kind": "mountain",
+   "wikidata": "Q126804"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q126804",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3334,10 +3430,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q182913",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3365,10 +3461,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q209064",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3396,41 +3492,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q217142",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q3403",
+  "id": "mountain:Q272593",
   "type": "mountain",
   "names": {
-   "de": "Dufourspitze",
-   "en": "Dufourspitze"
+   "de": "Sajama",
+   "en": "Nevado Sajama"
   },
-  "aliases": [],
+  "aliases": [
+   "Nevado Sajama"
+  ],
   "location": {
-   "lat": 45.9369238,
-   "lon": 7.866757
+   "lat": -18.108055555556,
+   "lon": -68.883055555556
   },
   "attributes": {
-   "country": "country:CH",
+   "country": "country:BO",
    "countries": [
-    "country:CH"
+    "country:BO"
    ],
-   "continent": "europe",
-   "elevation_m": 4634,
+   "continent": "south-america",
+   "elevation_m": 6542,
    "sitelinks": 50,
    "kind": "mountain",
-   "wikidata": "Q3403"
+   "wikidata": "Q272593"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q3403",
+   "imported_at": "2026-12-01",
+   "source_id": "Q272593",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3460,43 +3558,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q120314",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q126804",
-  "type": "mountain",
-  "names": {
-   "de": "Berg Erciyes",
-   "en": "Mount Erciyes"
-  },
-  "aliases": [
-   "Mount Erciyes"
-  ],
-  "location": {
-   "lat": 38.531666666667,
-   "lon": 35.45
-  },
-  "attributes": {
-   "country": "country:TR",
-   "countries": [
-    "country:TR"
-   ],
-   "continent": "asia",
-   "elevation_m": 3916,
-   "sitelinks": 49,
-   "kind": "mountain",
-   "wikidata": "Q126804"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q126804",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3524,10 +3589,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q200935",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3557,43 +3622,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q206161",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q272593",
-  "type": "mountain",
-  "names": {
-   "de": "Sajama",
-   "en": "Nevado Sajama"
-  },
-  "aliases": [
-   "Nevado Sajama"
-  ],
-  "location": {
-   "lat": -18.108055555556,
-   "lon": -68.883055555556
-  },
-  "attributes": {
-   "country": "country:BO",
-   "countries": [
-    "country:BO"
-   ],
-   "continent": "south-america",
-   "elevation_m": 6542,
-   "sitelinks": 49,
-   "kind": "mountain",
-   "wikidata": "Q272593"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q272593",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3623,10 +3655,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q312818",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3656,10 +3688,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q476313",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3687,10 +3719,72 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q859376",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q4168",
+  "type": "mountain",
+  "names": {
+   "de": "Loreley",
+   "en": "Loreley"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 50.139286944444,
+   "lon": 7.72869
+  },
+  "attributes": {
+   "country": "country:DE",
+   "countries": [
+    "country:DE"
+   ],
+   "continent": "europe",
+   "elevation_m": 109,
+   "sitelinks": 48,
+   "kind": "mountain",
+   "wikidata": "Q4168"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q4168",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q16525",
+  "type": "mountain",
+  "names": {
+   "de": "Mönch",
+   "en": "Mönch"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 46.558333333333,
+   "lon": 7.9972222222222
+  },
+  "attributes": {
+   "country": "country:CH",
+   "countries": [
+    "country:CH"
+   ],
+   "continent": "europe",
+   "elevation_m": 4110,
+   "sitelinks": 48,
+   "kind": "mountain",
+   "wikidata": "Q16525"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q16525",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3718,10 +3812,76 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q201914",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q503368",
+  "type": "mountain",
+  "names": {
+   "de": "Carrantuohill",
+   "en": "Carrauntoohil"
+  },
+  "aliases": [
+   "Carrauntoohil"
+  ],
+  "location": {
+   "lat": 51.998888888889,
+   "lon": -9.7427777777778
+  },
+  "attributes": {
+   "country": "country:IE",
+   "countries": [
+    "country:IE"
+   ],
+   "continent": "europe",
+   "elevation_m": 1038.6,
+   "sitelinks": 48,
+   "kind": "mountain",
+   "wikidata": "Q503368"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q503368",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q622616",
+  "type": "mountain",
+  "names": {
+   "de": "Lu Shan",
+   "en": "Mount Lu"
+  },
+  "aliases": [
+   "Mount Lu"
+  ],
+  "location": {
+   "lat": 29.5725,
+   "lon": 115.97333333333
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 1474,
+   "sitelinks": 48,
+   "kind": "mountain",
+   "wikidata": "Q622616"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q622616",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3751,10 +3911,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q746524",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3782,23 +3942,23 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q912579",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q16525",
+  "id": "mountain:Q16648",
   "type": "mountain",
   "names": {
-   "de": "Mönch",
-   "en": "Mönch"
+   "de": "Monte San Giorgio",
+   "en": "Monte San Giorgio"
   },
   "aliases": [],
   "location": {
-   "lat": 46.558333333333,
-   "lon": 7.9972222222222
+   "lat": 45.916666666667,
+   "lon": 8.95
   },
   "attributes": {
    "country": "country:CH",
@@ -3806,17 +3966,17 @@
     "country:CH"
    ],
    "continent": "europe",
-   "elevation_m": 4110,
-   "sitelinks": 48,
+   "elevation_m": 1097,
+   "sitelinks": 47,
    "kind": "mountain",
-   "wikidata": "Q16525"
+   "wikidata": "Q16648"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q16525",
+   "imported_at": "2026-12-01",
+   "source_id": "Q16648",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3846,10 +4006,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q207421",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q213704",
+  "type": "mountain",
+  "names": {
+   "de": "Pico Bolívar",
+   "en": "Pico Bolívar"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 8.5408611111111,
+   "lon": -71.0465
+  },
+  "attributes": {
+   "country": "country:VE",
+   "countries": [
+    "country:VE"
+   ],
+   "continent": "south-america",
+   "elevation_m": 4978,
+   "sitelinks": 47,
+   "kind": "mountain",
+   "wikidata": "Q213704"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q213704",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3879,10 +4070,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q275435",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3912,43 +4103,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q499019",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q503368",
-  "type": "mountain",
-  "names": {
-   "de": "Carrantuohill",
-   "en": "Carrauntoohil"
-  },
-  "aliases": [
-   "Carrauntoohil"
-  ],
-  "location": {
-   "lat": 51.998888888889,
-   "lon": -9.7427777777778
-  },
-  "attributes": {
-   "country": "country:IE",
-   "countries": [
-    "country:IE"
-   ],
-   "continent": "europe",
-   "elevation_m": 1038.6,
-   "sitelinks": 47,
-   "kind": "mountain",
-   "wikidata": "Q503368"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q503368",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -3976,43 +4134,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q506938",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q622616",
+  "id": "mountain:Q679590",
   "type": "mountain",
   "names": {
-   "de": "Lu Shan",
-   "en": "Mount Lu"
+   "de": "Bromo",
+   "en": "Mount Bromo"
   },
   "aliases": [
-   "Mount Lu"
+   "Mount Bromo"
   ],
   "location": {
-   "lat": 29.5725,
-   "lon": 115.97333333333
+   "lat": -7.943055555,
+   "lon": 112.953888888
   },
   "attributes": {
-   "country": "country:CN",
+   "country": "country:ID",
    "countries": [
-    "country:CN"
+    "country:ID"
    ],
    "continent": "asia",
-   "elevation_m": 1474,
+   "elevation_m": 2329,
    "sitelinks": 47,
    "kind": "mountain",
-   "wikidata": "Q622616"
+   "wikidata": "Q679590"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q622616",
+   "imported_at": "2026-12-01",
+   "source_id": "Q679590",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4040,10 +4198,140 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q746787",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q791652",
+  "type": "mountain",
+  "names": {
+   "de": "Awatschinskaja Sopka",
+   "en": "Avachinsky"
+  },
+  "aliases": [
+   "Avachinsky"
+  ],
+  "location": {
+   "lat": 53.255555555556,
+   "lon": 158.83333333333
+  },
+  "attributes": {
+   "country": "country:RU",
+   "countries": [
+    "country:RU"
+   ],
+   "continent": "europe",
+   "elevation_m": 2741,
+   "sitelinks": 47,
+   "kind": "mountain",
+   "wikidata": "Q791652"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q791652",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q847323",
+  "type": "mountain",
+  "names": {
+   "de": "Rinjani",
+   "en": "Rinjani"
+  },
+  "aliases": [],
+  "location": {
+   "lat": -8.4166666666667,
+   "lon": 116.46666666667
+  },
+  "attributes": {
+   "country": "country:ID",
+   "countries": [
+    "country:ID"
+   ],
+   "continent": "asia",
+   "elevation_m": 3726,
+   "sitelinks": 47,
+   "kind": "mountain",
+   "wikidata": "Q847323"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q847323",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q873358",
+  "type": "mountain",
+  "names": {
+   "de": "Sanqing Shan",
+   "en": "Mount Sanqing"
+  },
+  "aliases": [
+   "Mount Sanqing"
+  ],
+  "location": {
+   "lat": 28.951944444444,
+   "lon": 118.05194444444
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 1817,
+   "sitelinks": 47,
+   "kind": "mountain",
+   "wikidata": "Q873358"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q873358",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q1010335",
+  "type": "mountain",
+  "names": {
+   "de": "Burchan Chaldun",
+   "en": "Burkhan Khaldun"
+  },
+  "aliases": [
+   "Burkhan Khaldun"
+  ],
+  "location": {
+   "lat": 48.783333333333,
+   "lon": 109.16666666667
+  },
+  "attributes": {
+   "country": "country:MN",
+   "countries": [
+    "country:MN"
+   ],
+   "continent": "asia",
+   "elevation_m": 2450,
+   "sitelinks": 47,
+   "kind": "mountain",
+   "wikidata": "Q1010335"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1010335",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4071,10 +4359,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1315012",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4104,136 +4392,72 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1514176",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q4168",
+  "id": "mountain:Q123782",
   "type": "mountain",
   "names": {
-   "de": "Loreley",
-   "en": "Loreley"
+   "de": "Fansipan",
+   "en": "Fansipan"
   },
   "aliases": [],
   "location": {
-   "lat": 50.139444444444,
-   "lon": 7.7288888888889
+   "lat": 22.3033319,
+   "lon": 103.7753148
   },
   "attributes": {
-   "country": "country:DE",
+   "country": "country:VN",
    "countries": [
-    "country:DE"
-   ],
-   "continent": "europe",
-   "elevation_m": 109,
-   "sitelinks": 47,
-   "kind": "mountain",
-   "wikidata": "Q4168"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q4168",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q16648",
-  "type": "mountain",
-  "names": {
-   "de": "Monte San Giorgio",
-   "en": "Monte San Giorgio"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 45.916666666667,
-   "lon": 8.95
-  },
-  "attributes": {
-   "country": "country:CH",
-   "countries": [
-    "country:CH"
-   ],
-   "continent": "europe",
-   "elevation_m": 1097,
-   "sitelinks": 47,
-   "kind": "mountain",
-   "wikidata": "Q16648"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q16648",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q213704",
-  "type": "mountain",
-  "names": {
-   "de": "Pico Bolívar",
-   "en": "Pico Bolívar"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 8.5408611111111,
-   "lon": -71.0465
-  },
-  "attributes": {
-   "country": "country:VE",
-   "countries": [
-    "country:VE"
-   ],
-   "continent": "south-america",
-   "elevation_m": 4978,
-   "sitelinks": 46,
-   "kind": "mountain",
-   "wikidata": "Q213704"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q213704",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q679590",
-  "type": "mountain",
-  "names": {
-   "de": "Bromo",
-   "en": "Mount Bromo"
-  },
-  "aliases": [
-   "Mount Bromo"
-  ],
-  "location": {
-   "lat": -7.943055555,
-   "lon": 112.953888888
-  },
-  "attributes": {
-   "country": "country:ID",
-   "countries": [
-    "country:ID"
+    "country:VN"
    ],
    "continent": "asia",
-   "elevation_m": 2329,
+   "elevation_m": 3147.3,
    "sitelinks": 46,
    "kind": "mountain",
-   "wikidata": "Q679590"
+   "wikidata": "Q123782"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q679590",
+   "imported_at": "2026-12-01",
+   "source_id": "Q123782",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q235062",
+  "type": "mountain",
+  "names": {
+   "de": "Galeras",
+   "en": "Galeras"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 1.2166666666667,
+   "lon": -77.366666666667
+  },
+  "attributes": {
+   "country": "country:CO",
+   "countries": [
+    "country:CO"
+   ],
+   "continent": "south-america",
+   "elevation_m": 4276,
+   "sitelinks": 46,
+   "kind": "mountain",
+   "wikidata": "Q235062"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q235062",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4261,10 +4485,74 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q732115",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q750190",
+  "type": "mountain",
+  "names": {
+   "de": "Suleiman-Too",
+   "en": "Sulaiman-Too"
+  },
+  "aliases": [
+   "Sulaiman-Too"
+  ],
+  "location": {
+   "lat": 40.529444444444,
+   "lon": 72.783333333333
+  },
+  "attributes": {
+   "country": "country:KG",
+   "countries": [
+    "country:KG"
+   ],
+   "continent": "asia",
+   "elevation_m": 1110,
+   "sitelinks": 46,
+   "kind": "mountain",
+   "wikidata": "Q750190"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q750190",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q825347",
+  "type": "mountain",
+  "names": {
+   "de": "Colima",
+   "en": "Colima"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 19.511388888889,
+   "lon": -103.61805555556
+  },
+  "attributes": {
+   "country": "country:MX",
+   "countries": [
+    "country:MX"
+   ],
+   "continent": "north-america",
+   "elevation_m": 3850,
+   "sitelinks": 46,
+   "kind": "mountain",
+   "wikidata": "Q825347"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q825347",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4294,266 +4582,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q838587",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q847323",
-  "type": "mountain",
-  "names": {
-   "de": "Rinjani",
-   "en": "Rinjani"
-  },
-  "aliases": [],
-  "location": {
-   "lat": -8.4166666666667,
-   "lon": 116.46666666667
-  },
-  "attributes": {
-   "country": "country:ID",
-   "countries": [
-    "country:ID"
-   ],
-   "continent": "asia",
-   "elevation_m": 3726,
-   "sitelinks": 46,
-   "kind": "mountain",
-   "wikidata": "Q847323"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q847323",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q873358",
-  "type": "mountain",
-  "names": {
-   "de": "Sanqing Shan",
-   "en": "Mount Sanqing"
-  },
-  "aliases": [
-   "Mount Sanqing"
-  ],
-  "location": {
-   "lat": 28.951944444444,
-   "lon": 118.05194444444
-  },
-  "attributes": {
-   "country": "country:CN",
-   "countries": [
-    "country:CN"
-   ],
-   "continent": "asia",
-   "elevation_m": 1817,
-   "sitelinks": 46,
-   "kind": "mountain",
-   "wikidata": "Q873358"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q873358",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q235062",
-  "type": "mountain",
-  "names": {
-   "de": "Galeras",
-   "en": "Galeras"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 1.2166666666667,
-   "lon": -77.366666666667
-  },
-  "attributes": {
-   "country": "country:CO",
-   "countries": [
-    "country:CO"
-   ],
-   "continent": "south-america",
-   "elevation_m": 4276,
-   "sitelinks": 45,
-   "kind": "mountain",
-   "wikidata": "Q235062"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q235062",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q750190",
-  "type": "mountain",
-  "names": {
-   "de": "Suleiman-Too",
-   "en": "Sulaiman-Too"
-  },
-  "aliases": [
-   "Sulaiman-Too"
-  ],
-  "location": {
-   "lat": 40.529444444444,
-   "lon": 72.783333333333
-  },
-  "attributes": {
-   "country": "country:KG",
-   "countries": [
-    "country:KG"
-   ],
-   "continent": "asia",
-   "elevation_m": 1110,
-   "sitelinks": 45,
-   "kind": "mountain",
-   "wikidata": "Q750190"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q750190",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q791652",
-  "type": "mountain",
-  "names": {
-   "de": "Awatschinskaja Sopka",
-   "en": "Avachinsky"
-  },
-  "aliases": [
-   "Avachinsky"
-  ],
-  "location": {
-   "lat": 53.255555555556,
-   "lon": 158.83333333333
-  },
-  "attributes": {
-   "country": "country:RU",
-   "countries": [
-    "country:RU"
-   ],
-   "continent": "europe",
-   "elevation_m": 2741,
-   "sitelinks": 45,
-   "kind": "mountain",
-   "wikidata": "Q791652"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q791652",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q814113",
-  "type": "mountain",
-  "names": {
-   "de": "Beerenberg",
-   "en": "Beerenberg"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 71.079666666667,
-   "lon": -8.1558805555556
-  },
-  "attributes": {
-   "country": "country:NO",
-   "countries": [
-    "country:NO"
-   ],
-   "continent": "europe",
-   "elevation_m": 2277,
-   "sitelinks": 45,
-   "kind": "volcano",
-   "wikidata": "Q814113"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q814113",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q825347",
-  "type": "mountain",
-  "names": {
-   "de": "Colima",
-   "en": "Colima"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 19.511388888889,
-   "lon": -103.61805555556
-  },
-  "attributes": {
-   "country": "country:MX",
-   "countries": [
-    "country:MX"
-   ],
-   "continent": "north-america",
-   "elevation_m": 3850,
-   "sitelinks": 45,
-   "kind": "mountain",
-   "wikidata": "Q825347"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q825347",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q1010335",
-  "type": "mountain",
-  "names": {
-   "de": "Burchan Chaldun",
-   "en": "Burkhan Khaldun"
-  },
-  "aliases": [
-   "Burkhan Khaldun"
-  ],
-  "location": {
-   "lat": 48.783333333333,
-   "lon": 109.16666666667
-  },
-  "attributes": {
-   "country": "country:MN",
-   "countries": [
-    "country:MN"
-   ],
-   "continent": "asia",
-   "elevation_m": 2450,
-   "sitelinks": 45,
-   "kind": "mountain",
-   "wikidata": "Q1010335"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q1010335",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4583,72 +4615,72 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q15265",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q695846",
+  "id": "mountain:Q814113",
   "type": "mountain",
   "names": {
-   "de": "Nyamuragira",
-   "en": "Nyamuragira"
+   "de": "Beerenberg",
+   "en": "Beerenberg"
   },
   "aliases": [],
   "location": {
-   "lat": -1.4083333333333,
-   "lon": 29.2
+   "lat": 71.079666666667,
+   "lon": -8.1558805555556
   },
   "attributes": {
-   "country": "country:CD",
+   "country": "country:NO",
    "countries": [
-    "country:CD"
+    "country:NO"
+   ],
+   "continent": "europe",
+   "elevation_m": 2277,
+   "sitelinks": 45,
+   "kind": "volcano",
+   "wikidata": "Q814113"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q814113",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q309098",
+  "type": "mountain",
+  "names": {
+   "de": "Mount Meru",
+   "en": "Mount Meru"
+  },
+  "aliases": [],
+  "location": {
+   "lat": -3.2467805555556,
+   "lon": 36.76025
+  },
+  "attributes": {
+   "country": "country:TZ",
+   "countries": [
+    "country:TZ"
    ],
    "continent": "africa",
-   "elevation_m": 3058,
-   "sitelinks": 44,
-   "kind": "volcano",
-   "wikidata": "Q695846"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q695846",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q123782",
-  "type": "mountain",
-  "names": {
-   "de": "Fansipan",
-   "en": "Fansipan"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 22.3033319,
-   "lon": 103.7753148
-  },
-  "attributes": {
-   "country": "country:VN",
-   "countries": [
-    "country:VN"
-   ],
-   "continent": "asia",
-   "elevation_m": 3147.3,
-   "sitelinks": 44,
+   "elevation_m": 4562.1,
+   "sitelinks": 45,
    "kind": "mountain",
-   "wikidata": "Q123782"
+   "wikidata": "Q309098"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q123782",
+   "imported_at": "2026-12-01",
+   "source_id": "Q309098",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4678,41 +4710,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q215138",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q309098",
-  "type": "mountain",
-  "names": {
-   "de": "Mount Meru",
-   "en": "Mount Meru"
-  },
-  "aliases": [],
-  "location": {
-   "lat": -3.2467805555556,
-   "lon": 36.76025
-  },
-  "attributes": {
-   "country": "country:TZ",
-   "countries": [
-    "country:TZ"
-   ],
-   "continent": "africa",
-   "elevation_m": 4562.1,
-   "sitelinks": 44,
-   "kind": "mountain",
-   "wikidata": "Q309098"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q309098",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4742,10 +4743,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q378943",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q630579",
+  "type": "mountain",
+  "names": {
+   "de": "Muztagata",
+   "en": "Muztagh Ata"
+  },
+  "aliases": [
+   "Muztagh Ata"
+  ],
+  "location": {
+   "lat": 38.278333333333,
+   "lon": 75.115833333333
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 7546,
+   "sitelinks": 44,
+   "kind": "mountain",
+   "wikidata": "Q630579"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q630579",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4775,10 +4809,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q686841",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4806,10 +4840,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q732838",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q770496",
+  "type": "mountain",
+  "names": {
+   "de": "Mount Saint Elias",
+   "en": "Mount Saint Elias"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 60.292222222222,
+   "lon": -140.93138888889
+  },
+  "attributes": {
+   "countries": [
+    "country:CA",
+    "country:US"
+   ],
+   "continent": "north-america",
+   "elevation_m": 5500,
+   "sitelinks": 44,
+   "kind": "mountain",
+   "wikidata": "Q770496"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q770496",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4821,8 +4886,8 @@
   },
   "aliases": [],
   "location": {
-   "lat": 46.094444444444,
-   "lon": 7.8566666666667
+   "lat": 46.09391,
+   "lon": 7.85886
   },
   "attributes": {
    "country": "country:CH",
@@ -4837,17 +4902,17 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q15117",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
   "id": "mountain:Q154372",
   "type": "mountain",
   "names": {
-   "de": "Montecassino (Berg)",
+   "de": "Montecassino",
    "en": "Monte Cassino"
   },
   "aliases": [
@@ -4870,10 +4935,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q154372",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4901,10 +4966,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q215662",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4934,10 +4999,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q239485",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q255010",
+  "type": "mountain",
+  "names": {
+   "de": "Parinacota",
+   "en": "Parinacota"
+  },
+  "aliases": [],
+  "location": {
+   "lat": -18.165752777778,
+   "lon": -69.141611111111
+  },
+  "attributes": {
+   "countries": [
+    "country:CL",
+    "country:BO"
+   ],
+   "continent": "south-america",
+   "elevation_m": 6348,
+   "sitelinks": 43,
+   "kind": "mountain",
+   "wikidata": "Q255010"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q255010",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4965,10 +5061,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q275662",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -4996,10 +5092,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q312930",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5029,10 +5125,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q680161",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5060,10 +5156,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q739484",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5091,41 +5187,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q748355",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q770496",
-  "type": "mountain",
-  "names": {
-   "de": "Mount Saint Elias",
-   "en": "Mount Saint Elias"
-  },
-  "aliases": [],
-  "location": {
-   "lat": 60.292222222222,
-   "lon": -140.93138888889
-  },
-  "attributes": {
-   "countries": [
-    "country:CA",
-    "country:US"
-   ],
-   "continent": "north-america",
-   "elevation_m": 5500,
-   "sitelinks": 43,
-   "kind": "mountain",
-   "wikidata": "Q770496"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q770496",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5155,10 +5220,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q819979",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q839630",
+  "type": "mountain",
+  "names": {
+   "de": "Korjakskaja Sopka",
+   "en": "Koryaksky"
+  },
+  "aliases": [
+   "Koryaksky"
+  ],
+  "location": {
+   "lat": 53.316666666667,
+   "lon": 158.68333333333
+  },
+  "attributes": {
+   "country": "country:RU",
+   "countries": [
+    "country:RU"
+   ],
+   "continent": "europe",
+   "elevation_m": 3456,
+   "sitelinks": 43,
+   "kind": "volcano",
+   "wikidata": "Q839630"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q839630",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5186,10 +5284,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1137644",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5219,10 +5317,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1142817",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5252,10 +5350,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1288751",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5283,10 +5381,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1372",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q155721",
+  "type": "mountain",
+  "names": {
+   "de": "Brocken",
+   "en": "Brocken"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 51.7991251,
+   "lon": 10.6156365
+  },
+  "attributes": {
+   "country": "country:DE",
+   "countries": [
+    "country:DE"
+   ],
+   "continent": "europe",
+   "elevation_m": 1142.1,
+   "sitelinks": 42,
+   "kind": "mountain",
+   "wikidata": "Q155721"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q155721",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5316,41 +5445,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q215516",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q255010",
+  "id": "mountain:Q277441",
   "type": "mountain",
   "names": {
-   "de": "Parinacota",
-   "en": "Parinacota"
+   "de": "Mount Wilhelm",
+   "en": "Mount Wilhelm"
   },
   "aliases": [],
   "location": {
-   "lat": -18.165752777778,
-   "lon": -69.141611111111
+   "lat": -5.7799986,
+   "lon": 145.0295844
   },
   "attributes": {
+   "country": "country:PG",
    "countries": [
-    "country:CL",
-    "country:BO"
+    "country:PG"
    ],
-   "continent": "south-america",
-   "elevation_m": 6348,
+   "continent": "oceania",
+   "elevation_m": 4509,
    "sitelinks": 42,
    "kind": "mountain",
-   "wikidata": "Q255010"
+   "wikidata": "Q277441"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q255010",
+   "imported_at": "2026-12-01",
+   "source_id": "Q277441",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5378,10 +5507,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q404728",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q540520",
+  "type": "mountain",
+  "names": {
+   "de": "Har Meron",
+   "en": "Meron"
+  },
+  "aliases": [
+   "Meron"
+  ],
+  "location": {
+   "lat": 32.997777777778,
+   "lon": 35.413611111111
+  },
+  "attributes": {
+   "country": "country:IL",
+   "countries": [
+    "country:IL"
+   ],
+   "continent": "asia",
+   "elevation_m": 1208,
+   "sitelinks": 42,
+   "kind": "mountain",
+   "wikidata": "Q540520"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q540520",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5409,43 +5571,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q582128",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q630579",
-  "type": "mountain",
-  "names": {
-   "de": "Muztagata",
-   "en": "Muztagh Ata"
-  },
-  "aliases": [
-   "Muztagh Ata"
-  ],
-  "location": {
-   "lat": 38.278333333333,
-   "lon": 75.115833333333
-  },
-  "attributes": {
-   "country": "country:CN",
-   "countries": [
-    "country:CN"
-   ],
-   "continent": "asia",
-   "elevation_m": 7546,
-   "sitelinks": 42,
-   "kind": "mountain",
-   "wikidata": "Q630579"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q630579",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5475,10 +5604,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q641588",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5508,43 +5637,74 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q737859",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q839630",
+  "id": "mountain:Q822326",
   "type": "mountain",
   "names": {
-   "de": "Korjakskaja Sopka",
-   "en": "Koryaksky"
+   "de": "Tahat",
+   "en": "Mount Tahat"
   },
   "aliases": [
-   "Koryaksky"
+   "Mount Tahat"
   ],
   "location": {
-   "lat": 53.316666666667,
-   "lon": 158.68333333333
+   "lat": 23.288888888889,
+   "lon": 5.5336111111111
   },
   "attributes": {
-   "country": "country:RU",
+   "country": "country:DZ",
    "countries": [
-    "country:RU"
+    "country:DZ"
    ],
-   "continent": "europe",
-   "elevation_m": 3456,
+   "continent": "africa",
+   "elevation_m": 3003,
    "sitelinks": 42,
-   "kind": "volcano",
-   "wikidata": "Q839630"
+   "kind": "mountain",
+   "wikidata": "Q822326"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q839630",
+   "imported_at": "2026-12-01",
+   "source_id": "Q822326",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q870063",
+  "type": "mountain",
+  "names": {
+   "de": "Hkakabo Razi",
+   "en": "Hkakabo Razi"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 28.333055555556,
+   "lon": 97.466666666667
+  },
+  "attributes": {
+   "country": "country:MM",
+   "countries": [
+    "country:MM"
+   ],
+   "continent": "asia",
+   "elevation_m": 5881,
+   "sitelinks": 42,
+   "kind": "mountain",
+   "wikidata": "Q870063"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q870063",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5574,10 +5734,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q928681",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5607,10 +5767,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1032440",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5624,8 +5784,8 @@
    "Mount Ontake"
   ],
   "location": {
-   "lat": 35.892777777778,
-   "lon": 137.48027777778
+   "lat": 35.893055555556,
+   "lon": 137.48055555556
   },
   "attributes": {
    "country": "country:JP",
@@ -5640,10 +5800,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1754806",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5671,10 +5831,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q15127",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5702,10 +5862,76 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q15132",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q48877",
+  "type": "mountain",
+  "names": {
+   "de": "Schiwelutsch",
+   "en": "Shiveluch"
+  },
+  "aliases": [
+   "Shiveluch"
+  ],
+  "location": {
+   "lat": 56.653633333333,
+   "lon": 161.36296666667
+  },
+  "attributes": {
+   "country": "country:RU",
+   "countries": [
+    "country:RU"
+   ],
+   "continent": "europe",
+   "elevation_m": 3283,
+   "sitelinks": 42,
+   "kind": "mountain",
+   "wikidata": "Q48877"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q48877",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q62467",
+  "type": "mountain",
+  "names": {
+   "de": "Comapedrosa",
+   "en": "Coma Pedrosa"
+  },
+  "aliases": [
+   "Coma Pedrosa"
+  ],
+  "location": {
+   "lat": 42.5918057015,
+   "lon": 1.44365450486
+  },
+  "attributes": {
+   "country": "country:AD",
+   "countries": [
+    "country:AD"
+   ],
+   "continent": "europe",
+   "elevation_m": 2942,
+   "sitelinks": 42,
+   "kind": "mountain",
+   "wikidata": "Q62467"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q62467",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5735,10 +5961,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q83659",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5766,72 +5992,43 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q148521",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q155721",
+  "id": "mountain:Q322824",
   "type": "mountain",
   "names": {
-   "de": "Brocken",
-   "en": "Brocken"
+   "de": "Botrange",
+   "en": "Signal de Botrange"
   },
-  "aliases": [],
+  "aliases": [
+   "Signal de Botrange"
+  ],
   "location": {
-   "lat": 51.7991251,
-   "lon": 10.6156365
+   "lat": 50.501667,
+   "lon": 6.093056
   },
   "attributes": {
-   "country": "country:DE",
+   "country": "country:BE",
    "countries": [
-    "country:DE"
+    "country:BE"
    ],
    "continent": "europe",
-   "elevation_m": 1142.1,
+   "elevation_m": 694.2,
    "sitelinks": 41,
    "kind": "mountain",
-   "wikidata": "Q155721"
+   "wikidata": "Q322824"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q155721",
+   "imported_at": "2026-12-01",
+   "source_id": "Q322824",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q277441",
-  "type": "mountain",
-  "names": {
-   "de": "Mount Wilhelm",
-   "en": "Mount Wilhelm"
-  },
-  "aliases": [],
-  "location": {
-   "lat": -5.7799986,
-   "lon": 145.0295844
-  },
-  "attributes": {
-   "country": "country:PG",
-   "countries": [
-    "country:PG"
-   ],
-   "continent": "oceania",
-   "elevation_m": 4509,
-   "sitelinks": 41,
-   "kind": "mountain",
-   "wikidata": "Q277441"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q277441",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5859,10 +6056,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q451697",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5892,43 +6089,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q495501",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q540520",
-  "type": "mountain",
-  "names": {
-   "de": "Har Meron",
-   "en": "Meron"
-  },
-  "aliases": [
-   "Meron"
-  ],
-  "location": {
-   "lat": 32.997777777778,
-   "lon": 35.413611111111
-  },
-  "attributes": {
-   "country": "country:IL",
-   "countries": [
-    "country:IL"
-   ],
-   "continent": "asia",
-   "elevation_m": 1208,
-   "sitelinks": 41,
-   "kind": "mountain",
-   "wikidata": "Q540520"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q540520",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5956,10 +6120,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q578862",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -5989,140 +6153,105 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q646398",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q822326",
+  "id": "mountain:Q854295",
   "type": "mountain",
   "names": {
-   "de": "Tahat",
-   "en": "Mount Tahat"
-  },
-  "aliases": [
-   "Mount Tahat"
-  ],
-  "location": {
-   "lat": 23.288888888889,
-   "lon": 5.5336111111111
-  },
-  "attributes": {
-   "country": "country:DZ",
-   "countries": [
-    "country:DZ"
-   ],
-   "continent": "africa",
-   "elevation_m": 2908,
-   "sitelinks": 41,
-   "kind": "mountain",
-   "wikidata": "Q822326"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q822326",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q870063",
-  "type": "mountain",
-  "names": {
-   "de": "Hkakabo Razi",
-   "en": "Hkakabo Razi"
+   "de": "Masherbrum",
+   "en": "Masherbrum"
   },
   "aliases": [],
   "location": {
-   "lat": 28.333055555556,
-   "lon": 97.466666666667
+   "lat": 35.6425,
+   "lon": 76.310833333333
   },
   "attributes": {
-   "country": "country:MM",
+   "country": "country:PK",
    "countries": [
-    "country:MM"
+    "country:PK"
    ],
    "continent": "asia",
-   "elevation_m": 5881,
+   "elevation_m": 7821,
    "sitelinks": 41,
    "kind": "mountain",
-   "wikidata": "Q870063"
+   "wikidata": "Q854295"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q870063",
+   "imported_at": "2026-12-01",
+   "source_id": "Q854295",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q48877",
+  "id": "mountain:Q1139538",
   "type": "mountain",
   "names": {
-   "de": "Schiwelutsch",
-   "en": "Shiveluch"
+   "de": "Nuptse",
+   "en": "Nuptse"
   },
-  "aliases": [
-   "Shiveluch"
-  ],
+  "aliases": [],
   "location": {
-   "lat": 56.653633333333,
-   "lon": 161.36296666667
+   "lat": 27.966388888889,
+   "lon": 86.89
   },
   "attributes": {
-   "country": "country:RU",
+   "country": "country:NP",
    "countries": [
-    "country:RU"
+    "country:NP"
    ],
-   "continent": "europe",
-   "elevation_m": 3283,
+   "continent": "asia",
+   "elevation_m": 7861,
    "sitelinks": 41,
    "kind": "mountain",
-   "wikidata": "Q48877"
+   "wikidata": "Q1139538"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q48877",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1139538",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q62467",
+  "id": "mountain:Q14052",
   "type": "mountain",
   "names": {
-   "de": "Comapedrosa",
-   "en": "Coma Pedrosa"
+   "de": "Sangay",
+   "en": "Sangay volcano"
   },
   "aliases": [
-   "Coma Pedrosa"
+   "Sangay volcano"
   ],
   "location": {
-   "lat": 42.5918057015,
-   "lon": 1.44365450486
+   "lat": -2.0025,
+   "lon": -78.340833333333
   },
   "attributes": {
-   "country": "country:AD",
+   "country": "country:EC",
    "countries": [
-    "country:AD"
+    "country:EC"
    ],
-   "continent": "europe",
-   "elevation_m": 2942,
+   "continent": "south-america",
+   "elevation_m": 5230,
    "sitelinks": 41,
    "kind": "mountain",
-   "wikidata": "Q62467"
+   "wikidata": "Q14052"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q62467",
+   "imported_at": "2026-12-01",
+   "source_id": "Q14052",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6150,43 +6279,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q211665",
    "license": "CC0",
-   "last_updated": "2026-09-18"
-  }
- },
- {
-  "id": "mountain:Q322824",
-  "type": "mountain",
-  "names": {
-   "de": "Botrange",
-   "en": "Signal de Botrange"
-  },
-  "aliases": [
-   "Signal de Botrange"
-  ],
-  "location": {
-   "lat": 50.501667,
-   "lon": 6.093056
-  },
-  "attributes": {
-   "country": "country:BE",
-   "countries": [
-    "country:BE"
-   ],
-   "continent": "europe",
-   "elevation_m": 694.2,
-   "sitelinks": 40,
-   "kind": "mountain",
-   "wikidata": "Q322824"
-  },
-  "provenance": {
-   "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q322824",
-   "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6214,10 +6310,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q586212",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6245,10 +6341,41 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q594387",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q648551",
+  "type": "mountain",
+  "names": {
+   "de": "Nevado del Huila",
+   "en": "Nevado del Huila"
+  },
+  "aliases": [],
+  "location": {
+   "lat": 2.9333333333333,
+   "lon": -76.033333333333
+  },
+  "attributes": {
+   "country": "country:CO",
+   "countries": [
+    "country:CO"
+   ],
+   "continent": "south-america",
+   "elevation_m": 5364,
+   "sitelinks": 40,
+   "kind": "mountain",
+   "wikidata": "Q648551"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q648551",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6276,10 +6403,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q692922",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6309,10 +6436,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q825709",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6340,10 +6467,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q933778",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6371,43 +6498,76 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q1018862",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  },
  {
-  "id": "mountain:Q14052",
+  "id": "mountain:Q1050238",
   "type": "mountain",
   "names": {
-   "de": "Sangay",
-   "en": "Sangay volcano"
+   "de": "Namjagbarwa",
+   "en": "Namcha Barwa"
   },
   "aliases": [
-   "Sangay volcano"
+   "Namcha Barwa"
   ],
   "location": {
-   "lat": -2.0025,
-   "lon": -78.340833333333
+   "lat": 29.630555555556,
+   "lon": 95.055277777778
   },
   "attributes": {
-   "country": "country:EC",
+   "country": "country:CN",
    "countries": [
-    "country:EC"
+    "country:CN"
    ],
-   "continent": "south-america",
-   "elevation_m": 5230,
+   "continent": "asia",
+   "elevation_m": 7782,
    "sitelinks": 40,
    "kind": "mountain",
-   "wikidata": "Q14052"
+   "wikidata": "Q1050238"
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
-   "source_id": "Q14052",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1050238",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
+  }
+ },
+ {
+  "id": "mountain:Q1140980",
+  "type": "mountain",
+  "names": {
+   "de": "Song Shan",
+   "en": "Mount Song"
+  },
+  "aliases": [
+   "Mount Song"
+  ],
+  "location": {
+   "lat": 34.484722222222,
+   "lon": 112.96027777778
+  },
+  "attributes": {
+   "country": "country:CN",
+   "countries": [
+    "country:CN"
+   ],
+   "continent": "asia",
+   "elevation_m": 1516,
+   "sitelinks": 40,
+   "kind": "mountain",
+   "wikidata": "Q1140980"
+  },
+  "provenance": {
+   "source": "wikidata",
+   "imported_at": "2026-12-01",
+   "source_id": "Q1140980",
+   "license": "CC0",
+   "last_updated": "2026-12-01"
   }
  },
  {
@@ -6435,10 +6595,10 @@
   },
   "provenance": {
    "source": "wikidata",
-   "imported_at": "2026-09-18",
+   "imported_at": "2026-12-01",
    "source_id": "Q15122",
    "license": "CC0",
-   "last_updated": "2026-09-18"
+   "last_updated": "2026-12-01"
   }
  }
 ]

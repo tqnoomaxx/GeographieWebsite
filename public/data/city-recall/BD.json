@@ -694,6 +694,19 @@
    "geonameId": "1185155"
   },
   {
+   "id": "city:geonames-1207337",
+   "name": "Chāndpur",
+   "aliases": [
+    "Chandpur",
+    "Chadpur",
+    "Чандпур"
+   ],
+   "lat": 23.22714,
+   "lon": 90.65433,
+   "population": 212203,
+   "geonameId": "1207337"
+  },
+  {
    "id": "city:geonames-1212405",
    "name": "Ashuganj City",
    "aliases": [
@@ -733,19 +746,6 @@
    "lon": 92.23472,
    "population": 203697,
    "geonameId": "8299875"
-  },
-  {
-   "id": "city:geonames-1207337",
-   "name": "Chāndpur",
-   "aliases": [
-    "Chandpur",
-    "Chadpur",
-    "Чандпур"
-   ],
-   "lat": 23.22714,
-   "lon": 90.65433,
-   "population": 203000,
-   "geonameId": "1207337"
   },
   {
    "id": "city:geonames-13589478",
@@ -913,6 +913,17 @@
    "lon": 88.83431,
    "population": 159406,
    "geonameId": "7483743"
+  },
+  {
+   "id": "city:geonames-1198237",
+   "name": "Kāsipur",
+   "aliases": [
+    "Kasipur"
+   ],
+   "lat": 23.61222,
+   "lon": 90.48268,
+   "population": 142191,
+   "geonameId": "1198237"
   },
   {
    "id": "city:geonames-1185191",
@@ -1929,6 +1940,18 @@
    "geonameId": "1185108"
   },
   {
+   "id": "city:geonames-1190284",
+   "name": "Rājāsan",
+   "aliases": [
+    "Rajasan",
+    "Rajason"
+   ],
+   "lat": 23.84522,
+   "lon": 90.27363,
+   "population": 35201,
+   "geonameId": "1190284"
+  },
+  {
    "id": "city:geonames-1337239",
    "name": "Pīrgaaj",
    "aliases": [
@@ -2096,6 +2119,24 @@
    "geonameId": "1208011"
   },
   {
+   "id": "city:geonames-1202702",
+   "name": "Genda",
+   "aliases": [],
+   "lat": 23.82837,
+   "lon": 90.26316,
+   "population": 26905,
+   "geonameId": "1202702"
+  },
+  {
+   "id": "city:geonames-13731988",
+   "name": "Bank Colony",
+   "aliases": [],
+   "lat": 23.84406,
+   "lon": 90.25299,
+   "population": 26142,
+   "geonameId": "13731988"
+  },
+  {
    "id": "city:geonames-1189638",
    "name": "Raojān",
    "aliases": [
@@ -2164,6 +2205,15 @@
    "geonameId": "6415294"
   },
   {
+   "id": "city:geonames-1190723",
+   "name": "Purba Narsinghapur",
+   "aliases": [],
+   "lat": 23.94183,
+   "lon": 90.30937,
+   "population": 20451,
+   "geonameId": "1190723"
+  },
+  {
    "id": "city:geonames-1212221",
    "name": "Ayla Patakata",
    "aliases": [],
@@ -2202,6 +2252,28 @@
    "lon": 90.42598,
    "population": 18122,
    "geonameId": "1207144"
+  },
+  {
+   "id": "city:geonames-1199862",
+   "name": "Jirāba",
+   "aliases": [
+    "Jiraba"
+   ],
+   "lat": 23.91072,
+   "lon": 90.32154,
+   "population": 17168,
+   "geonameId": "1199862"
+  },
+  {
+   "id": "city:geonames-1198385",
+   "name": "Karnapāra",
+   "aliases": [
+    "Karnapara"
+   ],
+   "lat": 23.8267,
+   "lon": 90.25513,
+   "population": 15884,
+   "geonameId": "1198385"
   }
  ]
 }

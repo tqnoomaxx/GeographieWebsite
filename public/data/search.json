@@ -3234,20 +3234,11 @@
   "c": "country:AL"
  },
  {
-  "id": "city:AM-jerewan",
-  "t": "city",
-  "n": "Jerewan",
-  "a": [
-   "Yerevan",
-   "Yerevan"
-  ],
-  "c": "country:AM"
- },
- {
   "id": "city:AM-yerevan",
   "t": "city",
   "n": "Jerewan",
   "a": [
+   "Yerevan",
    "Yerevan"
   ],
   "c": "country:AM"
@@ -3413,20 +3404,20 @@
   "c": "country:AR"
  },
  {
+  "id": "city:AR-corrientes",
+  "t": "city",
+  "n": "Corrientes",
+  "a": [
+   "Corrientes"
+  ],
+  "c": "country:AR"
+ },
+ {
   "id": "city:AR-formosa",
   "t": "city",
   "n": "Formosa",
   "a": [
    "Formosa"
-  ],
-  "c": "country:AR"
- },
- {
-  "id": "city:AR-gonzalez-catan",
-  "t": "city",
-  "n": "González Catán",
-  "a": [
-   "González Catán"
   ],
   "c": "country:AR"
  },
@@ -3670,10 +3661,11 @@
   "c": "country:AU"
  },
  {
-  "id": "city:AU-ipswich",
+  "id": "city:AU-ipswich-queensland",
   "t": "city",
-  "n": "Ipswich",
+  "n": "Ipswich (Queensland)",
   "a": [
+   "Ipswich",
    "Ipswich"
   ],
   "c": "country:AU"
@@ -3750,7 +3742,9 @@
   "id": "city:AZ-baku",
   "t": "city",
   "n": "Baku",
-  "a": [],
+  "a": [
+   "Baku"
+  ],
   "c": "country:AZ"
  },
  {
@@ -4226,20 +4220,20 @@
   "c": "country:BR"
  },
  {
+  "id": "city:BR-campo-grande",
+  "t": "city",
+  "n": "Campo Grande",
+  "a": [
+   "Campo Grande"
+  ],
+  "c": "country:BR"
+ },
+ {
   "id": "city:BR-curitiba",
   "t": "city",
   "n": "Curitiba",
   "a": [
    "Curitiba"
-  ],
-  "c": "country:BR"
- },
- {
-  "id": "city:BR-fortaleza",
-  "t": "city",
-  "n": "Fortaleza",
-  "a": [
-   "Fortaleza"
   ],
   "c": "country:BR"
  },
@@ -4687,6 +4681,15 @@
   "n": "Lubumbashi",
   "a": [
    "Lubumbashi"
+  ],
+  "c": "country:CD"
+ },
+ {
+  "id": "city:CD-uvira",
+  "t": "city",
+  "n": "Uvira",
+  "a": [
+   "Uvira"
   ],
   "c": "country:CD"
  },
@@ -5398,6 +5401,15 @@
   "c": "country:CN"
  },
  {
+  "id": "city:CO-armenia",
+  "t": "city",
+  "n": "Armenia",
+  "a": [
+   "Armenia"
+  ],
+  "c": "country:CO"
+ },
+ {
   "id": "city:CO-barranquilla",
   "t": "city",
   "n": "Barranquilla",
@@ -5439,15 +5451,6 @@
   "n": "Cartagena",
   "a": [
    "Cartagena"
-  ],
-  "c": "country:CO"
- },
- {
-  "id": "city:CO-cucuta",
-  "t": "city",
-  "n": "Cúcuta",
-  "a": [
-   "Cúcuta"
   ],
   "c": "country:CO"
  },
@@ -5928,15 +5931,6 @@
   "t": "city",
   "n": "Dschibuti",
   "a": [
-   "Djibouti"
-  ],
-  "c": "country:DJ"
- },
- {
-  "id": "city:DJ-dschibuti",
-  "t": "city",
-  "n": "Dschibuti",
-  "a": [
    "Djibouti",
    "Djibouti"
   ],
@@ -6024,20 +6018,11 @@
   "c": "country:DO"
  },
  {
-  "id": "city:DZ-algier",
-  "t": "city",
-  "n": "Algier",
-  "a": [
-   "Algiers",
-   "Algiers"
-  ],
-  "c": "country:DZ"
- },
- {
   "id": "city:DZ-algiers",
   "t": "city",
   "n": "Algier",
   "a": [
+   "Algiers",
    "Algiers"
   ],
   "c": "country:DZ"
@@ -6093,7 +6078,8 @@
   "t": "city",
   "n": "Bordj Bou Arreridj",
   "a": [
-   "Bordj Bou Arreridj"
+   "Bordj Bou Arréridj",
+   "Bordj Bou Arréridj"
   ],
   "c": "country:DZ"
  },
@@ -7253,15 +7239,6 @@
  },
  {
   "id": "city:GE-tbilisi",
-  "t": "city",
-  "n": "Tiflis",
-  "a": [
-   "Tbilisi"
-  ],
-  "c": "country:GE"
- },
- {
-  "id": "city:GE-tiflis",
   "t": "city",
   "n": "Tiflis",
   "a": [
@@ -9729,6 +9706,15 @@
   "c": "country:CN"
  },
  {
+  "id": "city:geonames-1562798",
+  "t": "city",
+  "n": "Vinh",
+  "a": [
+   "Vinh"
+  ],
+  "c": "country:VN"
+ },
+ {
   "id": "city:geonames-1562820",
   "t": "city",
   "n": "Việt Trì",
@@ -10314,15 +10300,6 @@
   "n": "Tarlac City",
   "a": [
    "Tarlac City"
-  ],
-  "c": "country:PH"
- },
- {
-  "id": "city:geonames-1684308",
-  "t": "city",
-  "n": "Taguig",
-  "a": [
-   "Taguig"
   ],
   "c": "country:PH"
  },
@@ -14484,15 +14461,6 @@
   "c": "country:CN"
  },
  {
-  "id": "city:geonames-204405",
-  "t": "city",
-  "n": "Uvira",
-  "a": [
-   "Uvira"
-  ],
-  "c": "country:CD"
- },
- {
   "id": "city:geonames-204953",
   "t": "city",
   "n": "Tshikapa",
@@ -14612,11 +14580,11 @@
   "c": "country:AO"
  },
  {
-  "id": "city:geonames-2240449",
+  "id": "city:geonames-2239888",
   "t": "city",
-  "n": "Luanda",
+  "n": "Maianga",
   "a": [
-   "Luanda"
+   "Maianga"
   ],
   "c": "country:AO"
  },
@@ -15173,6 +15141,15 @@
   "c": "country:GB"
  },
  {
+  "id": "city:geonames-2747891",
+  "t": "city",
+  "n": "Rotterdam",
+  "a": [
+   "Rotterdam"
+  ],
+  "c": "country:NL"
+ },
+ {
   "id": "city:geonames-2803138",
   "t": "city",
   "n": "Antwerp",
@@ -15546,6 +15523,15 @@
   "c": "country:BR"
  },
  {
+  "id": "city:geonames-3399415",
+  "t": "city",
+  "n": "Fortaleza",
+  "a": [
+   "Fortaleza"
+  ],
+  "c": "country:BR"
+ },
+ {
   "id": "city:geonames-3402429",
   "t": "city",
   "n": "Caucaia",
@@ -15580,15 +15566,6 @@
    "Ananindeua"
   ],
   "c": "country:BR"
- },
- {
-  "id": "city:geonames-3435217",
-  "t": "city",
-  "n": "Corrientes",
-  "a": [
-   "Corrientes"
-  ],
-  "c": "country:AR"
  },
  {
   "id": "city:geonames-3444914",
@@ -16040,15 +16017,6 @@
   "n": "Campos dos Goytacazes",
   "a": [
    "Campos dos Goytacazes"
-  ],
-  "c": "country:BR"
- },
- {
-  "id": "city:geonames-3467747",
-  "t": "city",
-  "n": "Campo Grande",
-  "a": [
-   "Campo Grande"
   ],
   "c": "country:BR"
  },
@@ -16668,6 +16636,16 @@
   "c": "country:CO"
  },
  {
+  "id": "city:geonames-3685533",
+  "t": "city",
+  "n": "Cúcuta",
+  "a": [
+   "Cucuta",
+   "Cucuta"
+  ],
+  "c": "country:CO"
+ },
+ {
   "id": "city:geonames-3688452",
   "t": "city",
   "n": "Buenaventura",
@@ -16682,15 +16660,6 @@
   "n": "Bello",
   "a": [
    "Bello"
-  ],
-  "c": "country:CO"
- },
- {
-  "id": "city:geonames-3689560",
-  "t": "city",
-  "n": "Armenia",
-  "a": [
-   "Armenia"
   ],
   "c": "country:CO"
  },
@@ -16884,15 +16853,6 @@
   "c": "country:MX"
  },
  {
-  "id": "city:geonames-3996069",
-  "t": "city",
-  "n": "Mexicali",
-  "a": [
-   "Mexicali"
-  ],
-  "c": "country:MX"
- },
- {
   "id": "city:geonames-3996322",
   "t": "city",
   "n": "Mazatlán",
@@ -16918,6 +16878,15 @@
   "n": "Irapuato",
   "a": [
    "Irapuato"
+  ],
+  "c": "country:MX"
+ },
+ {
+  "id": "city:geonames-4004898",
+  "t": "city",
+  "n": "Hermosillo",
+  "a": [
+   "Hermosillo"
   ],
   "c": "country:MX"
  },
@@ -16994,15 +16963,6 @@
    "Ciudad Apodaca"
   ],
   "c": "country:MX"
- },
- {
-  "id": "city:geonames-4160021",
-  "t": "city",
-  "n": "Jacksonville",
-  "a": [
-   "Jacksonville"
-  ],
-  "c": "country:US"
  },
  {
   "id": "city:geonames-4164138",
@@ -17174,6 +17134,15 @@
    "Vologda"
   ],
   "c": "country:RU"
+ },
+ {
+  "id": "city:geonames-4726206",
+  "t": "city",
+  "n": "San Antonio",
+  "a": [
+   "San Antonio"
+  ],
+  "c": "country:US"
  },
  {
   "id": "city:geonames-473247",
@@ -17849,24 +17818,6 @@
   "c": "country:CN"
  },
  {
-  "id": "city:geonames-693805",
-  "t": "city",
-  "n": "Simferopol",
-  "a": [
-   "Simferopol"
-  ],
-  "c": "country:UA"
- },
- {
-  "id": "city:geonames-694423",
-  "t": "city",
-  "n": "Sevastopol",
-  "a": [
-   "Sevastopol"
-  ],
-  "c": "country:UA"
- },
- {
   "id": "city:geonames-6947637",
   "t": "city",
   "n": "Ataşehir",
@@ -17938,15 +17889,6 @@
   "n": "Makiyivka",
   "a": [
    "Makiyivka"
-  ],
-  "c": "country:UA"
- },
- {
-  "id": "city:geonames-702550",
-  "t": "city",
-  "n": "Lviv",
-  "a": [
-   "Lviv"
   ],
   "c": "country:UA"
  },
@@ -18650,16 +18592,6 @@
   "c": "country:VN"
  },
  {
-  "id": "city:geonames-99100",
-  "t": "city",
-  "n": "Al Maḩmūdīyah",
-  "a": [
-   "Al Mahmudiyah",
-   "Al Mahmudiyah"
-  ],
-  "c": "country:IQ"
- },
- {
   "id": "city:geonames-9931406",
   "t": "city",
   "n": "Jianshui",
@@ -18894,15 +18826,6 @@
  },
  {
   "id": "city:GT-guatemala-city",
-  "t": "city",
-  "n": "Guatemala-Stadt",
-  "a": [
-   "Guatemala City"
-  ],
-  "c": "country:GT"
- },
- {
-  "id": "city:GT-guatemala-stadt",
   "t": "city",
   "n": "Guatemala-Stadt",
   "a": [
@@ -19416,20 +19339,11 @@
   "c": "country:IQ"
  },
  {
-  "id": "city:IQ-bagdad",
-  "t": "city",
-  "n": "Bagdad",
-  "a": [
-   "Baghdad",
-   "Baghdad"
-  ],
-  "c": "country:IQ"
- },
- {
   "id": "city:IQ-baghdad",
   "t": "city",
   "n": "Bagdad",
   "a": [
+   "Baghdad",
    "Baghdad"
   ],
   "c": "country:IQ"
@@ -19734,9 +19648,7 @@
   "id": "city:IT-bari",
   "t": "city",
   "n": "Bari",
-  "a": [
-   "Bari"
-  ],
+  "a": [],
   "c": "country:IT"
  },
  {
@@ -19867,6 +19779,15 @@
   "t": "city",
   "n": "Potenza",
   "a": [],
+  "c": "country:IT"
+ },
+ {
+  "id": "city:IT-prato",
+  "t": "city",
+  "n": "Prato",
+  "a": [
+   "Prato"
+  ],
   "c": "country:IT"
  },
  {
@@ -20193,20 +20114,11 @@
   "c": "country:KE"
  },
  {
-  "id": "city:KG-bischkek",
-  "t": "city",
-  "n": "Bischkek",
-  "a": [
-   "Bishkek",
-   "Bishkek"
-  ],
-  "c": "country:KG"
- },
- {
   "id": "city:KG-bishkek",
   "t": "city",
   "n": "Bischkek",
   "a": [
+   "Bishkek",
    "Bishkek"
   ],
   "c": "country:KG"
@@ -20329,20 +20241,11 @@
   "c": "country:KP"
  },
  {
-  "id": "city:KP-pjongjang",
-  "t": "city",
-  "n": "Pjöngjang",
-  "a": [
-   "Pyongyang",
-   "Pyongyang"
-  ],
-  "c": "country:KP"
- },
- {
   "id": "city:KP-pyongyang",
   "t": "city",
   "n": "Pjöngjang",
   "a": [
+   "Pyongyang",
    "Pyongyang"
   ],
   "c": "country:KP"
@@ -20368,9 +20271,9 @@
   "c": "country:KP"
  },
  {
-  "id": "city:KP-sunch-on-nordkorea",
+  "id": "city:KP-sunch-on",
   "t": "city",
-  "n": "Sunch’ŏn (Nordkorea)",
+  "n": "Sunch’ŏn",
   "a": [
    "Sunchon",
    "Sunchon"
@@ -20719,7 +20622,9 @@
   "id": "city:LA-vientiane",
   "t": "city",
   "n": "Vientiane",
-  "a": [],
+  "a": [
+   "Vientiane"
+  ],
   "c": "country:LA"
  },
  {
@@ -20891,22 +20796,12 @@
   "t": "city",
   "n": "Misrata",
   "a": [
-   "البيضاء",
-   "البيضاء"
+   "Misrata"
   ],
   "c": "country:LY"
  },
  {
   "id": "city:LY-tripoli",
-  "t": "city",
-  "n": "Tripolis",
-  "a": [
-   "Tripoli"
-  ],
-  "c": "country:LY"
- },
- {
-  "id": "city:LY-tripolis",
   "t": "city",
   "n": "Tripolis",
   "a": [
@@ -21413,15 +21308,6 @@
   "c": "country:MX"
  },
  {
-  "id": "city:MX-hermosillo",
-  "t": "city",
-  "n": "Hermosillo",
-  "a": [
-   "Hermosillo"
-  ],
-  "c": "country:MX"
- },
- {
   "id": "city:MX-leon",
   "t": "city",
   "n": "León",
@@ -21437,6 +21323,15 @@
   "n": "Mérida",
   "a": [
    "Mérida"
+  ],
+  "c": "country:MX"
+ },
+ {
+  "id": "city:MX-mexicali",
+  "t": "city",
+  "n": "Mexicali",
+  "a": [
+   "Mexicali"
   ],
   "c": "country:MX"
  },
@@ -21922,49 +21817,17 @@
   "c": "country:NG"
  },
  {
-  "id": "city:NI-leon",
-  "t": "city",
-  "n": "León",
-  "a": [
-   "León"
-  ],
-  "c": "country:NI"
- },
- {
   "id": "city:NI-managua",
   "t": "city",
   "n": "Managua",
-  "a": [
-   "Managua"
-  ],
+  "a": [],
   "c": "country:NI"
- },
- {
-  "id": "city:NL-almere",
-  "t": "city",
-  "n": "Almere",
-  "a": [
-   "Almere"
-  ],
-  "c": "country:NL"
  },
  {
   "id": "city:NL-amsterdam",
   "t": "city",
   "n": "Amsterdam",
-  "a": [
-   "Amsterdam"
-  ],
-  "c": "country:NL"
- },
- {
-  "id": "city:NL-arnheim",
-  "t": "city",
-  "n": "Arnheim",
-  "a": [
-   "Arnhem",
-   "Arnhem"
-  ],
+  "a": [],
   "c": "country:NL"
  },
  {
@@ -21982,40 +21845,12 @@
   "c": "country:NL"
  },
  {
-  "id": "city:NL-breda",
-  "t": "city",
-  "n": "Breda",
-  "a": [
-   "Breda"
-  ],
-  "c": "country:NL"
- },
- {
   "id": "city:NL-den-haag",
   "t": "city",
   "n": "Den Haag",
   "a": [
    "The Hague",
-   "The Hague",
    "'s-Gravenhage"
-  ],
-  "c": "country:NL"
- },
- {
-  "id": "city:NL-eindhoven",
-  "t": "city",
-  "n": "Eindhoven",
-  "a": [
-   "Eindhoven"
-  ],
-  "c": "country:NL"
- },
- {
-  "id": "city:NL-enschede",
-  "t": "city",
-  "n": "Enschede",
-  "a": [
-   "Enschede"
   ],
   "c": "country:NL"
  },
@@ -22023,24 +21858,13 @@
   "id": "city:NL-groningen",
   "t": "city",
   "n": "Groningen",
-  "a": [
-   "Groningen"
-  ],
+  "a": [],
   "c": "country:NL"
  },
  {
   "id": "city:NL-haarlem",
   "t": "city",
   "n": "Haarlem",
-  "a": [
-   "Haarlem"
-  ],
-  "c": "country:NL"
- },
- {
-  "id": "city:NL-herzogenbusch",
-  "t": "city",
-  "n": "Herzogenbusch",
   "a": [],
   "c": "country:NL"
  },
@@ -22073,15 +21897,6 @@
   "c": "country:NL"
  },
  {
-  "id": "city:NL-rotterdam",
-  "t": "city",
-  "n": "Rotterdam",
-  "a": [
-   "Rotterdam"
-  ],
-  "c": "country:NL"
- },
- {
   "id": "city:NL-s-hertogenbosch",
   "t": "city",
   "n": "'s-Hertogenbosch",
@@ -22089,21 +21904,10 @@
   "c": "country:NL"
  },
  {
-  "id": "city:NL-tilburg",
-  "t": "city",
-  "n": "Tilburg",
-  "a": [
-   "Tilburg"
-  ],
-  "c": "country:NL"
- },
- {
   "id": "city:NL-utrecht",
   "t": "city",
   "n": "Utrecht",
-  "a": [
-   "Utrecht"
-  ],
+  "a": [],
   "c": "country:NL"
  },
  {
@@ -22126,9 +21930,7 @@
   "id": "city:NO-oslo",
   "t": "city",
   "n": "Oslo",
-  "a": [
-   "Oslo"
-  ],
+  "a": [],
   "c": "country:NO"
  },
  {
@@ -22254,16 +22056,6 @@
   "c": "country:NZ"
  },
  {
-  "id": "city:OM-maskat",
-  "t": "city",
-  "n": "Maskat",
-  "a": [
-   "Muscat",
-   "Muscat"
-  ],
-  "c": "country:OM"
- },
- {
   "id": "city:OM-matrah",
   "t": "city",
   "n": "Matrah",
@@ -22278,6 +22070,7 @@
   "t": "city",
   "n": "Maskat",
   "a": [
+   "Muscat",
    "Muscat"
   ],
   "c": "country:OM"
@@ -22499,6 +22292,15 @@
   "n": "Manila",
   "a": [
    "Manila"
+  ],
+  "c": "country:PH"
+ },
+ {
+  "id": "city:PH-taguig",
+  "t": "city",
+  "n": "Taguig",
+  "a": [
+   "Taguig"
   ],
   "c": "country:PH"
  },
@@ -23030,6 +22832,15 @@
   "c": "country:RO"
  },
  {
+  "id": "city:RO-craiova",
+  "t": "city",
+  "n": "Craiova",
+  "a": [
+   "Craiova"
+  ],
+  "c": "country:RO"
+ },
+ {
   "id": "city:RO-galati",
   "t": "city",
   "n": "Galați",
@@ -23044,16 +22855,6 @@
   "n": "Iași",
   "a": [
    "Iași"
-  ],
-  "c": "country:RO"
- },
- {
-  "id": "city:RO-krajowa",
-  "t": "city",
-  "n": "Krajowa",
-  "a": [
-   "Craiova",
-   "Craiova"
   ],
   "c": "country:RO"
  },
@@ -23095,15 +22896,6 @@
   "c": "country:RS"
  },
  {
-  "id": "city:RS-ferizaj",
-  "t": "city",
-  "n": "Ferizaj",
-  "a": [
-   "Ferizaj"
-  ],
-  "c": "country:RS"
- },
- {
   "id": "city:RS-kragujevac",
   "t": "city",
   "n": "Kragujevac",
@@ -23127,24 +22919,6 @@
   "n": "Novi Sad",
   "a": [
    "Novi Sad"
-  ],
-  "c": "country:RS"
- },
- {
-  "id": "city:RS-pristina",
-  "t": "city",
-  "n": "Pristina",
-  "a": [
-   "Pristina"
-  ],
-  "c": "country:RS"
- },
- {
-  "id": "city:RS-prizren",
-  "t": "city",
-  "n": "Prizren",
-  "a": [
-   "Prizren"
   ],
   "c": "country:RS"
  },
@@ -23856,20 +23630,11 @@
   "c": "country:SO"
  },
  {
-  "id": "city:SO-mogadischu",
-  "t": "city",
-  "n": "Mogadischu",
-  "a": [
-   "Mogadishu",
-   "Mogadishu"
-  ],
-  "c": "country:SO"
- },
- {
   "id": "city:SO-mogadishu",
   "t": "city",
   "n": "Mogadischu",
   "a": [
+   "Mogadishu",
    "Mogadishu"
   ],
   "c": "country:SO"
@@ -23972,15 +23737,6 @@
  },
  {
   "id": "city:SY-damascus",
-  "t": "city",
-  "n": "Damaskus",
-  "a": [
-   "Damascus"
-  ],
-  "c": "country:SY"
- },
- {
-  "id": "city:SY-damaskus",
   "t": "city",
   "n": "Damaskus",
   "a": [
@@ -24181,20 +23937,11 @@
   "c": "country:TJ"
  },
  {
-  "id": "city:TJ-duschanbe",
-  "t": "city",
-  "n": "Duschanbe",
-  "a": [
-   "Dushanbe",
-   "Dushanbe"
-  ],
-  "c": "country:TJ"
- },
- {
   "id": "city:TJ-dushanbe",
   "t": "city",
   "n": "Duschanbe",
   "a": [
+   "Dushanbe",
    "Dushanbe"
   ],
   "c": "country:TJ"
@@ -24216,20 +23963,11 @@
   "c": "country:TL"
  },
  {
-  "id": "city:TM-asgabat",
-  "t": "city",
-  "n": "Aşgabat",
-  "a": [
-   "Ashgabat",
-   "Ashgabat"
-  ],
-  "c": "country:TM"
- },
- {
   "id": "city:TM-ashgabat",
   "t": "city",
   "n": "Aşgabat",
   "a": [
+   "Ashgabat",
    "Ashgabat"
   ],
   "c": "country:TM"
@@ -24696,12 +24434,50 @@
   "c": "country:UA"
  },
  {
+  "id": "city:UA-lwiw",
+  "t": "city",
+  "n": "Lwiw",
+  "a": [
+   "Lviv",
+   "Lviv"
+  ],
+  "c": "country:UA"
+ },
+ {
   "id": "city:UA-saporischschja",
   "t": "city",
   "n": "Saporischschja",
   "a": [
    "Zaporizhzhia",
    "Zaporizhzhia"
+  ],
+  "c": "country:UA"
+ },
+ {
+  "id": "city:UA-sewastopol",
+  "t": "city",
+  "n": "Sewastopol",
+  "a": [
+   "Sevastopol",
+   "Sevastopol"
+  ],
+  "c": "country:UA"
+ },
+ {
+  "id": "city:UA-simferopol",
+  "t": "city",
+  "n": "Simferopol",
+  "a": [
+   "Simferopol"
+  ],
+  "c": "country:UA"
+ },
+ {
+  "id": "city:UA-ternopil",
+  "t": "city",
+  "n": "Ternopil",
+  "a": [
+   "Ternopil"
   ],
   "c": "country:UA"
  },
@@ -25017,6 +24793,13 @@
   "c": "country:US"
  },
  {
+  "id": "city:US-jacksonville",
+  "t": "city",
+  "n": "Jacksonville",
+  "a": [],
+  "c": "country:US"
+ },
+ {
   "id": "city:US-jefferson-city",
   "t": "city",
   "n": "Jefferson City",
@@ -25172,15 +24955,6 @@
   "t": "city",
   "n": "Salt Lake City",
   "a": [],
-  "c": "country:US"
- },
- {
-  "id": "city:US-san-antonio",
-  "t": "city",
-  "n": "San Antonio",
-  "a": [
-   "San Antonio"
-  ],
   "c": "country:US"
  },
  {
@@ -25379,20 +25153,11 @@
   "c": "country:UZ"
  },
  {
-  "id": "city:UZ-taschkent",
-  "t": "city",
-  "n": "Taschkent",
-  "a": [
-   "Tashkent",
-   "Tashkent"
-  ],
-  "c": "country:UZ"
- },
- {
   "id": "city:UZ-tashkent",
   "t": "city",
   "n": "Taschkent",
   "a": [
+   "Tashkent",
    "Tashkent"
   ],
   "c": "country:UZ"
@@ -25684,20 +25449,20 @@
   "c": "country:VN"
  },
  {
+  "id": "city:VN-phan-thiet",
+  "t": "city",
+  "n": "Phan Thiết",
+  "a": [
+   "Phan Thiết"
+  ],
+  "c": "country:VN"
+ },
+ {
   "id": "city:VN-tuy-hoa",
   "t": "city",
   "n": "Tuy Hòa",
   "a": [
    "Tuy Hòa"
-  ],
-  "c": "country:VN"
- },
- {
-  "id": "city:VN-vinh",
-  "t": "city",
-  "n": "Vinh",
-  "a": [
-   "Vinh"
   ],
   "c": "country:VN"
  },
@@ -25732,10 +25497,30 @@
   "c": "country:WS"
  },
  {
+  "id": "city:XK-ferizaj",
+  "t": "city",
+  "n": "Ferizaj",
+  "a": [
+   "Ferizaj"
+  ],
+  "c": "country:XK"
+ },
+ {
   "id": "city:XK-pristina",
   "t": "city",
   "n": "Pristina",
-  "a": [],
+  "a": [
+   "Pristina"
+  ],
+  "c": "country:XK"
+ },
+ {
+  "id": "city:XK-prizren",
+  "t": "city",
+  "n": "Prizren",
+  "a": [
+   "Prizren"
+  ],
   "c": "country:XK"
  },
  {
@@ -25762,8 +25547,7 @@
   "t": "city",
   "n": "Dhamar",
   "a": [
-   "MHwit",
-   "MHwit"
+   "Dhamar"
   ],
   "c": "country:YE"
  },
@@ -25781,16 +25565,8 @@
   "t": "city",
   "n": "Sanaa",
   "a": [
+   "Sanaa",
    "Sana'a"
-  ],
-  "c": "country:YE"
- },
- {
-  "id": "city:YE-sanaa",
-  "t": "city",
-  "n": "Sanaa",
-  "a": [
-   "Sanaa"
   ],
   "c": "country:YE"
  },
@@ -28396,8 +28172,8 @@
   "t": "river",
   "n": "Amazonas",
   "a": [
-   "Amazon",
-   "Amazon"
+   "Amazon River",
+   "Amazon River"
   ]
  },
  {
@@ -28429,6 +28205,15 @@
   "c": "country:RU"
  },
  {
+  "id": "river:Q5089",
+  "t": "river",
+  "n": "Ganges",
+  "a": [
+   "Ganges"
+  ],
+  "c": "country:IN"
+ },
+ {
   "id": "river:Q1497",
   "t": "river",
   "n": "Mississippi",
@@ -28439,21 +28224,12 @@
   "c": "country:US"
  },
  {
-  "id": "river:Q5089",
-  "t": "river",
-  "n": "Ganges",
-  "a": [
-   "Ganges"
-  ],
-  "c": "country:IN"
- },
- {
   "id": "river:Q3503",
   "t": "river",
   "n": "Kongo",
   "a": [
-   "River Congo",
-   "River Congo"
+   "Congo River",
+   "Congo River"
   ]
  },
  {
@@ -28504,6 +28280,16 @@
   ]
  },
  {
+  "id": "river:Q19686",
+  "t": "river",
+  "n": "Themse",
+  "a": [
+   "River Thames",
+   "River Thames"
+  ],
+  "c": "country:GB"
+ },
+ {
   "id": "river:Q1471",
   "t": "river",
   "n": "Seine",
@@ -28519,16 +28305,6 @@
   "a": [
    "Tigris"
   ]
- },
- {
-  "id": "river:Q19686",
-  "t": "river",
-  "n": "Themse",
-  "a": [
-   "River Thames",
-   "River Thames"
-  ],
-  "c": "country:GB"
  },
  {
   "id": "river:Q40855",
@@ -28557,15 +28333,6 @@
   ]
  },
  {
-  "id": "river:Q41179",
-  "t": "river",
-  "n": "Mekong",
-  "a": [
-   "Mekong River",
-   "Mekong River"
-  ]
- },
- {
   "id": "river:Q548",
   "t": "river",
   "n": "Weichsel",
@@ -28574,6 +28341,15 @@
    "Vistula"
   ],
   "c": "country:PL"
+ },
+ {
+  "id": "river:Q41179",
+  "t": "river",
+  "n": "Mekong",
+  "a": [
+   "Mekong River",
+   "Mekong River"
+  ]
  },
  {
   "id": "river:Q6862",
@@ -28594,16 +28370,6 @@
   ]
  },
  {
-  "id": "river:Q46841",
-  "t": "river",
-  "n": "Lena",
-  "a": [
-   "Lena River",
-   "Lena River"
-  ],
-  "c": "country:RU"
- },
- {
   "id": "river:Q973",
   "t": "river",
   "n": "Ob",
@@ -28617,9 +28383,18 @@
   "t": "river",
   "n": "Ural",
   "a": [
-   "Ural River",
-   "Ural River"
+   "Ural"
   ]
+ },
+ {
+  "id": "river:Q46841",
+  "t": "river",
+  "n": "Lena",
+  "a": [
+   "Lena River",
+   "Lena River"
+  ],
+  "c": "country:RU"
  },
  {
   "id": "river:Q1229",
@@ -28641,15 +28416,6 @@
   "c": "country:US"
  },
  {
-  "id": "river:Q1469",
-  "t": "river",
-  "n": "Loire",
-  "a": [
-   "Loire"
-  ],
-  "c": "country:FR"
- },
- {
   "id": "river:Q643",
   "t": "river",
   "n": "Po",
@@ -28657,6 +28423,15 @@
    "Po"
   ],
   "c": "country:IT"
+ },
+ {
+  "id": "river:Q1469",
+  "t": "river",
+  "n": "Loire",
+  "a": [
+   "Loire"
+  ],
+  "c": "country:FR"
  },
  {
   "id": "river:Q552",
@@ -28704,15 +28479,6 @@
   ]
  },
  {
-  "id": "river:Q13712",
-  "t": "river",
-  "n": "Tiber",
-  "a": [
-   "Tiber"
-  ],
-  "c": "country:IT"
- },
- {
   "id": "river:Q8493",
   "t": "river",
   "n": "Amudarja",
@@ -28722,21 +28488,30 @@
   ]
  },
  {
-  "id": "river:Q131792",
+  "id": "river:Q13712",
   "t": "river",
-  "n": "Orinoco",
+  "n": "Tiber",
   "a": [
-   "Orinoco River",
-   "Orinoco River"
-  ]
+   "Tiber"
+  ],
+  "c": "country:IT"
  },
  {
   "id": "river:Q14294",
   "t": "river",
   "n": "Tajo",
   "a": [
-   "Tagus River",
-   "Tagus River"
+   "Tagus",
+   "Tagus"
+  ]
+ },
+ {
+  "id": "river:Q131792",
+  "t": "river",
+  "n": "Orinoco",
+  "a": [
+   "Orinoco River",
+   "Orinoco River"
   ]
  },
  {
@@ -28785,24 +28560,6 @@
   ]
  },
  {
-  "id": "river:Q41986",
-  "t": "river",
-  "n": "Maas",
-  "a": [
-   "Meuse",
-   "Meuse"
-  ]
- },
- {
-  "id": "river:Q8197",
-  "t": "river",
-  "n": "Düna",
-  "a": [
-   "Daugava",
-   "Daugava"
-  ]
- },
- {
   "id": "river:Q483159",
   "t": "river",
   "n": "Syrdarja",
@@ -28817,6 +28574,24 @@
   "n": "Yukon River",
   "a": [
    "Yukon River"
+  ]
+ },
+ {
+  "id": "river:Q8197",
+  "t": "river",
+  "n": "Düna",
+  "a": [
+   "Daugava",
+   "Daugava"
+  ]
+ },
+ {
+  "id": "river:Q41986",
+  "t": "river",
+  "n": "Maas",
+  "a": [
+   "Meuse",
+   "Meuse"
   ]
  },
  {
@@ -28837,13 +28612,13 @@
   ]
  },
  {
-  "id": "river:Q1670",
+  "id": "river:Q10965",
   "t": "river",
-  "n": "Main",
+  "n": "Ebro",
   "a": [
-   "Main"
+   "Ebro"
   ],
-  "c": "country:DE"
+  "c": "country:ES"
  },
  {
   "id": "river:Q2251",
@@ -28851,6 +28626,15 @@
   "n": "Columbia River",
   "a": [
    "Columbia River"
+  ]
+ },
+ {
+  "id": "river:Q127892",
+  "t": "river",
+  "n": "Rio Paraná",
+  "a": [
+   "Paraná River",
+   "Paraná River"
   ]
  },
  {
@@ -28863,21 +28647,30 @@
   ]
  },
  {
-  "id": "river:Q10965",
+  "id": "river:Q1670",
   "t": "river",
-  "n": "Ebro",
+  "n": "Main",
   "a": [
-   "Ebro"
+   "Main"
   ],
-  "c": "country:ES"
+  "c": "country:DE"
  },
  {
-  "id": "river:Q127892",
+  "id": "river:Q181475",
   "t": "river",
-  "n": "Rio Paraná",
+  "n": "Oranje",
   "a": [
-   "Paraná River",
-   "Paraná River"
+   "Orange River",
+   "Orange River"
+  ]
+ },
+ {
+  "id": "river:Q4814791",
+  "t": "river",
+  "n": "Weißer Nil",
+  "a": [
+   "White Nile",
+   "White Nile"
   ]
  },
  {
@@ -28890,39 +28683,11 @@
   "c": "country:US"
  },
  {
-  "id": "river:Q4814791",
-  "t": "river",
-  "n": "Weißer Nil",
-  "a": [
-   "White Nile",
-   "White Nile"
-  ]
- },
- {
-  "id": "river:Q1667",
-  "t": "river",
-  "n": "Mosel",
-  "a": [
-   "Moselle",
-   "Moselle"
-  ]
- },
- {
   "id": "river:Q14299",
   "t": "river",
   "n": "Douro",
   "a": [
-   "Douro River",
-   "Douro River"
-  ]
- },
- {
-  "id": "river:Q181475",
-  "t": "river",
-  "n": "Oranje",
-  "a": [
-   "Orange River",
-   "Orange River"
+   "Douro"
   ]
  },
  {
@@ -28935,22 +28700,21 @@
   "c": "country:AU"
  },
  {
-  "id": "river:Q131574",
-  "t": "river",
-  "n": "Moldau",
-  "a": [
-   "Vltava",
-   "Vltava"
-  ],
-  "c": "country:CZ"
- },
- {
   "id": "river:Q134350",
   "t": "river",
   "n": "Theiß",
   "a": [
    "Tisza",
    "Tisza"
+  ]
+ },
+ {
+  "id": "river:Q1667",
+  "t": "river",
+  "n": "Mosel",
+  "a": [
+   "Moselle",
+   "Moselle"
   ]
  },
  {
@@ -28972,6 +28736,26 @@
   "c": "country:IN"
  },
  {
+  "id": "river:Q131574",
+  "t": "river",
+  "n": "Moldau",
+  "a": [
+   "Vltava",
+   "Vltava"
+  ],
+  "c": "country:CZ"
+ },
+ {
+  "id": "river:Q26076",
+  "t": "river",
+  "n": "Irrawaddy",
+  "a": [
+   "Irrawaddy River",
+   "Irrawaddy River"
+  ],
+  "c": "country:MM"
+ },
+ {
   "id": "river:Q175117",
   "t": "river",
   "n": "Moskwa",
@@ -28991,14 +28775,13 @@
   ]
  },
  {
-  "id": "river:Q26076",
+  "id": "river:Q18278",
   "t": "river",
-  "n": "Irrawaddy",
+  "n": "Río Uruguay",
   "a": [
-   "Irrawaddy River",
-   "Irrawaddy River"
-  ],
-  "c": "country:MM"
+   "Uruguay River",
+   "Uruguay River"
+  ]
  },
  {
   "id": "river:Q162737",
@@ -29008,15 +28791,6 @@
    "Angara"
   ],
   "c": "country:RU"
- },
- {
-  "id": "river:Q18278",
-  "t": "river",
-  "n": "Río Uruguay",
-  "a": [
-   "Uruguay River",
-   "Uruguay River"
-  ]
  },
  {
   "id": "river:Q79082",
@@ -29054,23 +28828,6 @@
   ]
  },
  {
-  "id": "river:Q118771",
-  "t": "river",
-  "n": "Rio Negro",
-  "a": [
-   "Rio Negro"
-  ]
- },
- {
-  "id": "river:Q172089",
-  "t": "river",
-  "n": "Oka",
-  "a": [
-   "Oka"
-  ],
-  "c": "country:RU"
- },
- {
   "id": "river:Q179396",
   "t": "river",
   "n": "Río Paraguay",
@@ -29090,22 +28847,11 @@
   "c": "country:IN"
  },
  {
-  "id": "river:Q8168",
+  "id": "river:Q118771",
   "t": "river",
-  "n": "Petschora",
+  "n": "Rio Negro",
   "a": [
-   "Pechora",
-   "Pechora"
-  ],
-  "c": "country:RU"
- },
- {
-  "id": "river:Q179751",
-  "t": "river",
-  "n": "Aras",
-  "a": [
-   "Aras River",
-   "Aras River"
+   "Rio Negro"
   ]
  },
  {
@@ -29118,6 +28864,15 @@
   ]
  },
  {
+  "id": "river:Q172089",
+  "t": "river",
+  "n": "Oka",
+  "a": [
+   "Oka"
+  ],
+  "c": "country:RU"
+ },
+ {
   "id": "river:Q3411",
   "t": "river",
   "n": "Mackenzie River",
@@ -29125,6 +28880,43 @@
    "Mackenzie River"
   ],
   "c": "country:CA"
+ },
+ {
+  "id": "river:Q118251",
+  "t": "river",
+  "n": "Rio Madeira",
+  "a": [
+   "Madeira River",
+   "Madeira River"
+  ]
+ },
+ {
+  "id": "river:Q179751",
+  "t": "river",
+  "n": "Aras",
+  "a": [
+   "Aras River",
+   "Aras River"
+  ]
+ },
+ {
+  "id": "river:Q8168",
+  "t": "river",
+  "n": "Petschora",
+  "a": [
+   "Pechora",
+   "Pechora"
+  ],
+  "c": "country:RU"
+ },
+ {
+  "id": "river:Q188773",
+  "t": "river",
+  "n": "Okavango",
+  "a": [
+   "Okavango River",
+   "Okavango River"
+  ]
  },
  {
   "id": "river:Q5622",
@@ -29153,15 +28945,6 @@
   ]
  },
  {
-  "id": "river:Q37620",
-  "t": "river",
-  "n": "Schelde",
-  "a": [
-   "Scheldt",
-   "Scheldt"
-  ]
- },
- {
   "id": "river:Q78879",
   "t": "river",
   "n": "Kolyma",
@@ -29171,21 +28954,12 @@
   "c": "country:RU"
  },
  {
-  "id": "river:Q118251",
+  "id": "river:Q166966",
   "t": "river",
-  "n": "Rio Madeira",
+  "n": "Schatt al-Arab",
   "a": [
-   "Madeira River",
-   "Madeira River"
-  ]
- },
- {
-  "id": "river:Q188773",
-  "t": "river",
-  "n": "Okavango",
-  "a": [
-   "Okavango River",
-   "Okavango River"
+   "Shatt al-Arab",
+   "Shatt al-Arab"
   ]
  },
  {
@@ -29197,6 +28971,24 @@
    "Magdalena River"
   ],
   "c": "country:CO"
+ },
+ {
+  "id": "river:Q192415",
+  "t": "river",
+  "n": "Volta",
+  "a": [
+   "Volta River",
+   "Volta River"
+  ]
+ },
+ {
+  "id": "river:Q37620",
+  "t": "river",
+  "n": "Schelde",
+  "a": [
+   "Scheldt",
+   "Scheldt"
+  ]
  },
  {
   "id": "river:Q1673",
@@ -29218,21 +29010,22 @@
   "c": "country:IT"
  },
  {
-  "id": "river:Q166966",
+  "id": "river:Q118850",
   "t": "river",
-  "n": "Schatt al-Arab",
+  "n": "Mae Nam Chao Phraya",
   "a": [
-   "Shatt al-Arab",
-   "Shatt al-Arab"
-  ]
+   "Chao Phraya River",
+   "Chao Phraya River"
+  ],
+  "c": "country:TH"
  },
  {
-  "id": "river:Q192415",
+  "id": "river:Q171649",
   "t": "river",
-  "n": "Volta",
+  "n": "Ubangi",
   "a": [
-   "Volta River",
-   "Volta River"
+   "Ubangi River",
+   "Ubangi River"
   ]
  },
  {
@@ -29246,32 +29039,13 @@
   "c": "country:RU"
  },
  {
-  "id": "river:Q171649",
+  "id": "river:Q171009",
   "t": "river",
-  "n": "Ubangi",
+  "n": "Drau",
   "a": [
-   "Ubangi River",
-   "Ubangi River"
+   "Drava",
+   "Drava"
   ]
- },
- {
-  "id": "river:Q216875",
-  "t": "river",
-  "n": "Chanab",
-  "a": [
-   "Chenab River",
-   "Chenab River"
-  ]
- },
- {
-  "id": "river:Q118850",
-  "t": "river",
-  "n": "Mae Nam Chao Phraya",
-  "a": [
-   "Chao Phraya River",
-   "Chao Phraya River"
-  ],
-  "c": "country:TH"
  },
  {
   "id": "river:Q179444",
@@ -29283,13 +29057,23 @@
   "c": "country:US"
  },
  {
-  "id": "river:Q1675",
+  "id": "river:Q201463",
   "t": "river",
-  "n": "Aare",
+  "n": "Perlfluss",
   "a": [
-   "Aare"
+   "Pearl River",
+   "Pearl River"
   ],
-  "c": "country:CH"
+  "c": "country:CN"
+ },
+ {
+  "id": "river:Q216875",
+  "t": "river",
+  "n": "Chanab",
+  "a": [
+   "Chenab River",
+   "Chenab River"
+  ]
  },
  {
   "id": "river:Q1684",
@@ -29310,16 +29094,6 @@
   ]
  },
  {
-  "id": "river:Q93360",
-  "t": "river",
-  "n": "Río Bío Bío",
-  "a": [
-   "Bío Bío River",
-   "Bío Bío River"
-  ],
-  "c": "country:CL"
- },
- {
   "id": "river:Q142148",
   "t": "river",
   "n": "Rio São Francisco",
@@ -29330,32 +29104,13 @@
   "c": "country:BR"
  },
  {
-  "id": "river:Q171009",
+  "id": "river:Q1675",
   "t": "river",
-  "n": "Drau",
+  "n": "Aare",
   "a": [
-   "Drava",
-   "Drava"
-  ]
- },
- {
-  "id": "river:Q201463",
-  "t": "river",
-  "n": "Perlfluss",
-  "a": [
-   "Pearl River",
-   "Pearl River"
+   "Aare"
   ],
-  "c": "country:CN"
- },
- {
-  "id": "river:Q8319",
-  "t": "river",
-  "n": "Arkansas River",
-  "a": [
-   "Arkansas River"
-  ],
-  "c": "country:US"
+  "c": "country:CH"
  },
  {
   "id": "river:Q82776",
@@ -29364,6 +29119,16 @@
   "a": [
    "Terek"
   ]
+ },
+ {
+  "id": "river:Q93360",
+  "t": "river",
+  "n": "Río Bío Bío",
+  "a": [
+   "Bío Bío River",
+   "Bío Bío River"
+  ],
+  "c": "country:CL"
  },
  {
   "id": "river:Q181482",
@@ -29375,21 +29140,38 @@
   "c": "country:AU"
  },
  {
-  "id": "river:Q182445",
-  "t": "river",
-  "n": "Pruth",
-  "a": [
-   "Prut",
-   "Prut"
-  ]
- },
- {
   "id": "river:Q186541",
   "t": "river",
   "n": "Kasai",
   "a": [
    "Kasai River",
    "Kasai River"
+  ]
+ },
+ {
+  "id": "river:Q8319",
+  "t": "river",
+  "n": "Arkansas River",
+  "a": [
+   "Arkansas River"
+  ],
+  "c": "country:US"
+ },
+ {
+  "id": "river:Q106588",
+  "t": "river",
+  "n": "Isar",
+  "a": [
+   "Isar"
+  ]
+ },
+ {
+  "id": "river:Q182445",
+  "t": "river",
+  "n": "Pruth",
+  "a": [
+   "Prut",
+   "Prut"
   ]
  },
  {
@@ -29402,21 +29184,13 @@
   "c": "country:DE"
  },
  {
-  "id": "river:Q19682",
+  "id": "river:Q82207",
   "t": "river",
-  "n": "River Severn",
+  "n": "Indigirka",
   "a": [
-   "River Severn"
+   "Indigirka"
   ],
-  "c": "country:GB"
- },
- {
-  "id": "river:Q106588",
-  "t": "river",
-  "n": "Isar",
-  "a": [
-   "Isar"
-  ]
+  "c": "country:RU"
  },
  {
   "id": "river:Q156054",
@@ -29457,13 +29231,13 @@
   ]
  },
  {
-  "id": "river:Q82207",
+  "id": "river:Q19682",
   "t": "river",
-  "n": "Indigirka",
+  "n": "River Severn",
   "a": [
-   "Indigirka"
+   "River Severn"
   ],
-  "c": "country:RU"
+  "c": "country:GB"
  },
  {
   "id": "river:Q82308",
@@ -29484,23 +29258,13 @@
   ]
  },
  {
-  "id": "river:Q55498",
+  "id": "river:Q143762",
   "t": "river",
-  "n": "Yalu",
+  "n": "Delaware River",
   "a": [
-   "Yalu River",
-   "Yalu River"
-  ]
- },
- {
-  "id": "river:Q257785",
-  "t": "river",
-  "n": "Kızılırmak",
-  "a": [
-   "Kızılırmak River",
-   "Kızılırmak River"
+   "Delaware River"
   ],
-  "c": "country:TR"
+  "c": "country:US"
  },
  {
   "id": "river:Q172572",
@@ -29513,6 +29277,25 @@
   "c": "country:IT"
  },
  {
+  "id": "river:Q257785",
+  "t": "river",
+  "n": "Kızılırmak",
+  "a": [
+   "Kızılırmak River",
+   "Kızılırmak River"
+  ],
+  "c": "country:TR"
+ },
+ {
+  "id": "river:Q55498",
+  "t": "river",
+  "n": "Yalu",
+  "a": [
+   "Yalu River",
+   "Yalu River"
+  ]
+ },
+ {
   "id": "river:Q103148",
   "t": "river",
   "n": "Lahn",
@@ -29520,15 +29303,6 @@
    "Lahn"
   ],
   "c": "country:DE"
- },
- {
-  "id": "river:Q143762",
-  "t": "river",
-  "n": "Delaware River",
-  "a": [
-   "Delaware River"
-  ],
-  "c": "country:US"
  },
  {
   "id": "river:Q156237",
@@ -29540,6 +29314,15 @@
   ]
  },
  {
+  "id": "river:Q187834",
+  "t": "river",
+  "n": "Saône",
+  "a": [
+   "Saône"
+  ],
+  "c": "country:FR"
+ },
+ {
   "id": "river:Q193737",
   "t": "river",
   "n": "Tennessee River",
@@ -29547,33 +29330,6 @@
    "Tennessee River"
   ],
   "c": "country:US"
- },
- {
-  "id": "river:Q214874",
-  "t": "river",
-  "n": "Jhelam",
-  "a": [
-   "Jhelum River",
-   "Jhelum River"
-  ]
- },
- {
-  "id": "river:Q1664",
-  "t": "river",
-  "n": "Ruhr",
-  "a": [
-   "Ruhr"
-  ],
-  "c": "country:DE"
- },
- {
-  "id": "river:Q1682",
-  "t": "river",
-  "n": "Havel",
-  "a": [
-   "Havel"
-  ],
-  "c": "country:DE"
  },
  {
   "id": "river:Q14305",
@@ -29593,21 +29349,30 @@
   ]
  },
  {
+  "id": "river:Q179251",
+  "t": "river",
+  "n": "March",
+  "a": [
+   "Morava",
+   "Morava"
+  ]
+ },
+ {
+  "id": "river:Q55500",
+  "t": "river",
+  "n": "Hangang",
+  "a": [
+   "Han River",
+   "Han River"
+  ]
+ },
+ {
   "id": "river:Q182343",
   "t": "river",
   "n": "Niagara River",
   "a": [
    "Niagara River"
   ]
- },
- {
-  "id": "river:Q187834",
-  "t": "river",
-  "n": "Saône",
-  "a": [
-   "Saône"
-  ],
-  "c": "country:FR"
  },
  {
   "id": "river:Q188940",
@@ -29657,12 +29422,55 @@
   "c": "country:GE"
  },
  {
-  "id": "river:Q55500",
+  "id": "river:Q214874",
   "t": "river",
-  "n": "Hangang",
+  "n": "Jhelam",
   "a": [
-   "Han River",
-   "Han River"
+   "Jhelum River",
+   "Jhelum River"
+  ]
+ },
+ {
+  "id": "river:Q1664",
+  "t": "river",
+  "n": "Ruhr",
+  "a": [
+   "Ruhr"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "river:Q1682",
+  "t": "river",
+  "n": "Havel",
+  "a": [
+   "Havel"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "river:Q8510",
+  "t": "river",
+  "n": "Hilmend",
+  "a": [
+   "Helmand River",
+   "Helmand River"
+  ]
+ },
+ {
+  "id": "river:Q75745",
+  "t": "river",
+  "n": "Selenga",
+  "a": [
+   "Selenga"
+  ]
+ },
+ {
+  "id": "river:Q186901",
+  "t": "river",
+  "n": "Drina",
+  "a": [
+   "Drina"
   ]
  },
  {
@@ -29675,55 +29483,12 @@
   "c": "country:IN"
  },
  {
-  "id": "river:Q8510",
-  "t": "river",
-  "n": "Hilmend",
-  "a": [
-   "Helmand River",
-   "Helmand River"
-  ]
- },
- {
   "id": "river:Q26439",
   "t": "river",
   "n": "Argun",
   "a": [
    "Argun River",
    "Argun River"
-  ]
- },
- {
-  "id": "river:Q75745",
-  "t": "river",
-  "n": "Selenga",
-  "a": [
-   "Selenga"
-  ]
- },
- {
-  "id": "river:Q179251",
-  "t": "river",
-  "n": "March",
-  "a": [
-   "Morava",
-   "Morava"
-  ]
- },
- {
-  "id": "river:Q186901",
-  "t": "river",
-  "n": "Drina",
-  "a": [
-   "Drina"
-  ]
- },
- {
-  "id": "river:Q2750140",
-  "t": "river",
-  "n": "Kagera-Nil",
-  "a": [
-   "Kagera River",
-   "Kagera River"
   ]
  },
  {
@@ -29743,13 +29508,13 @@
   ]
  },
  {
-  "id": "river:Q41983",
+  "id": "river:Q2750140",
   "t": "river",
-  "n": "Marne",
+  "n": "Kagera-Nil",
   "a": [
-   "Marne"
-  ],
-  "c": "country:FR"
+   "Kagera River",
+   "Kagera River"
+  ]
  },
  {
   "id": "river:Q135477",
@@ -29761,22 +29526,32 @@
   ]
  },
  {
-  "id": "river:Q8515",
+  "id": "river:Q210326",
   "t": "river",
-  "n": "Kabul",
+  "n": "Songhua Jiang",
   "a": [
-   "Kabul River",
-   "Kabul River"
+   "Songhua River",
+   "Songhua River"
+  ],
+  "c": "country:CN"
+ },
+ {
+  "id": "river:Q317899",
+  "t": "river",
+  "n": "Ravi",
+  "a": [
+   "Ravi River",
+   "Ravi River"
   ]
  },
  {
-  "id": "river:Q14366",
+  "id": "river:Q41983",
   "t": "river",
-  "n": "Tessin",
+  "n": "Marne",
   "a": [
-   "Ticino",
-   "Ticino"
-  ]
+   "Marne"
+  ],
+  "c": "country:FR"
  },
  {
   "id": "river:Q192157",
@@ -29798,6 +29573,33 @@
   ]
  },
  {
+  "id": "river:Q1678",
+  "t": "river",
+  "n": "Saale",
+  "a": [
+   "Saale"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "river:Q8515",
+  "t": "river",
+  "n": "Kabul",
+  "a": [
+   "Kabul River",
+   "Kabul River"
+  ]
+ },
+ {
+  "id": "river:Q14366",
+  "t": "river",
+  "n": "Tessin",
+  "a": [
+   "Ticino",
+   "Ticino"
+  ]
+ },
+ {
   "id": "river:Q209031",
   "t": "river",
   "n": "Narva",
@@ -29813,25 +29615,6 @@
    "Sura"
   ],
   "c": "country:RU"
- },
- {
-  "id": "river:Q210326",
-  "t": "river",
-  "n": "Songhua Jiang",
-  "a": [
-   "Songhua River",
-   "Songhua River"
-  ],
-  "c": "country:CN"
- },
- {
-  "id": "river:Q317899",
-  "t": "river",
-  "n": "Ravi",
-  "a": [
-   "Ravi River",
-   "Ravi River"
-  ]
  },
  {
   "id": "river:Q559661",
@@ -29890,15 +29673,6 @@
   "c": "country:FR"
  },
  {
-  "id": "river:Q1678",
-  "t": "river",
-  "n": "Saale",
-  "a": [
-   "Saale"
-  ],
-  "c": "country:DE"
- },
- {
   "id": "river:Q19721",
   "t": "river",
   "n": "Clyde",
@@ -29919,32 +29693,6 @@
   "c": "country:PE"
  },
  {
-  "id": "river:Q124653",
-  "t": "river",
-  "n": "Tobol",
-  "a": [
-   "Tobol"
-  ]
- },
- {
-  "id": "river:Q185405",
-  "t": "river",
-  "n": "Amstel",
-  "a": [
-   "Amstel"
-  ],
-  "c": "country:NL"
- },
- {
-  "id": "river:Q188871",
-  "t": "river",
-  "n": "Orontes",
-  "a": [
-   "Orontes River",
-   "Orontes River"
-  ]
- },
- {
   "id": "river:Q63109",
   "t": "river",
   "n": "Adda",
@@ -29952,15 +29700,6 @@
    "Adda"
   ],
   "c": "country:IT"
- },
- {
-  "id": "river:Q272074",
-  "t": "river",
-  "n": "Snake River",
-  "a": [
-   "Snake River"
-  ],
-  "c": "country:US"
  },
  {
   "id": "river:Q273456",
@@ -29973,11 +29712,47 @@
   "c": "country:ET"
  },
  {
+  "id": "river:Q124653",
+  "t": "river",
+  "n": "Tobol",
+  "a": [
+   "Tobol"
+  ]
+ },
+ {
+  "id": "river:Q188871",
+  "t": "river",
+  "n": "Orontes",
+  "a": [
+   "Orontes River",
+   "Orontes River"
+  ]
+ },
+ {
+  "id": "river:Q272074",
+  "t": "river",
+  "n": "Snake River",
+  "a": [
+   "Snake River"
+  ],
+  "c": "country:US"
+ },
+ {
   "id": "river:Q1648",
   "t": "river",
   "n": "Ems",
   "a": [
    "Ems"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "river:Q206694",
+  "t": "river",
+  "n": "Onon",
+  "a": [
+   "Onon River",
+   "Onon River"
   ]
  },
  {
@@ -29989,6 +29764,15 @@
    "Vaal River"
   ],
   "c": "country:ZA"
+ },
+ {
+  "id": "river:Q320649",
+  "t": "river",
+  "n": "Kunene",
+  "a": [
+   "Cunene River",
+   "Cunene River"
+  ]
  },
  {
   "id": "river:Q461557",
@@ -30029,24 +29813,6 @@
   "c": "country:RU"
  },
  {
-  "id": "river:Q206694",
-  "t": "river",
-  "n": "Onon",
-  "a": [
-   "Onon River",
-   "Onon River"
-  ]
- },
- {
-  "id": "river:Q26390",
-  "t": "river",
-  "n": "Anadyr",
-  "a": [
-   "Anadyr"
-  ],
-  "c": "country:RU"
- },
- {
   "id": "river:Q26428",
   "t": "river",
   "n": "Untere Tunguska",
@@ -30067,12 +29833,12 @@
   "c": "country:RU"
  },
  {
-  "id": "river:Q320649",
+  "id": "river:Q849494",
   "t": "river",
-  "n": "Kunene",
+  "n": "Kali Gandaki",
   "a": [
-   "Cunene River",
-   "Cunene River"
+   "Gandaki River",
+   "Gandaki River"
   ]
  },
  {
@@ -30083,6 +29849,24 @@
    "Lusatian Nysa",
    "Lusatian Nysa"
   ]
+ },
+ {
+  "id": "river:Q8542",
+  "t": "river",
+  "n": "Pandsch",
+  "a": [
+   "Panj River",
+   "Panj River"
+  ]
+ },
+ {
+  "id": "river:Q26390",
+  "t": "river",
+  "n": "Anadyr",
+  "a": [
+   "Anadyr"
+  ],
+  "c": "country:RU"
  },
  {
   "id": "river:Q200231",
@@ -30137,6 +29921,16 @@
   "c": "country:IN"
  },
  {
+  "id": "river:Q782845",
+  "t": "river",
+  "n": "Awash",
+  "a": [
+   "Awash River",
+   "Awash River"
+  ],
+  "c": "country:ET"
+ },
+ {
   "id": "river:Q841359",
   "t": "river",
   "n": "Kapuas",
@@ -30147,13 +29941,23 @@
   "c": "country:ID"
  },
  {
-  "id": "river:Q8542",
+  "id": "river:Q126822",
   "t": "river",
-  "n": "Pandsch",
+  "n": "Olt",
   "a": [
-   "Panj River",
-   "Panj River"
-  ]
+   "Olt River",
+   "Olt River"
+  ],
+  "c": "country:RO"
+ },
+ {
+  "id": "river:Q208367",
+  "t": "river",
+  "n": "Bosna",
+  "a": [
+   "Bosna"
+  ],
+  "c": "country:BA"
  },
  {
   "id": "river:Q210870",
@@ -30174,25 +29978,6 @@
   ]
  },
  {
-  "id": "river:Q782845",
-  "t": "river",
-  "n": "Awash",
-  "a": [
-   "Awash River",
-   "Awash River"
-  ],
-  "c": "country:ET"
- },
- {
-  "id": "river:Q849494",
-  "t": "river",
-  "n": "Kali Gandaki",
-  "a": [
-   "Gandaki River",
-   "Gandaki River"
-  ]
- },
- {
   "id": "river:Q934455",
   "t": "river",
   "n": "Ebola",
@@ -30201,16 +29986,6 @@
    "Ebola River"
   ],
   "c": "country:CD"
- },
- {
-  "id": "river:Q4534",
-  "t": "river",
-  "n": "Río Andalién",
-  "a": [
-   "Andalien River",
-   "Andalien River"
-  ],
-  "c": "country:CL"
  },
  {
   "id": "river:Q14554",
@@ -30232,14 +30007,14 @@
   "c": "country:BR"
  },
  {
-  "id": "river:Q126822",
+  "id": "river:Q115456",
   "t": "river",
-  "n": "Olt",
+  "n": "Schilka",
   "a": [
-   "Olt River",
-   "Olt River"
+   "Shilka",
+   "Shilka"
   ],
-  "c": "country:RO"
+  "c": "country:RU"
  },
  {
   "id": "river:Q171840",
@@ -30260,6 +30035,16 @@
   "c": "country:GR"
  },
  {
+  "id": "river:Q202598",
+  "t": "river",
+  "n": "Waag",
+  "a": [
+   "Váh",
+   "Váh"
+  ],
+  "c": "country:SK"
+ },
+ {
   "id": "river:Q207366",
   "t": "river",
   "n": "Adour",
@@ -30278,22 +30063,24 @@
   "c": "country:IE"
  },
  {
-  "id": "river:Q208367",
+  "id": "river:Q208302",
   "t": "river",
-  "n": "Bosna",
+  "n": "Sereth",
   "a": [
-   "Bosna"
+   "Siret River",
+   "Siret River"
   ],
-  "c": "country:BA"
+  "c": "country:RO"
  },
  {
-  "id": "river:Q216171",
+  "id": "river:Q60974",
   "t": "river",
-  "n": "Waal",
+  "n": "Ottawa",
   "a": [
-   "Waal"
+   "Ottawa River",
+   "Ottawa River"
   ],
-  "c": "country:NL"
+  "c": "country:CA"
  },
  {
   "id": "river:Q237901",
@@ -30333,6 +30120,16 @@
   "c": "country:BD"
  },
  {
+  "id": "river:Q4534",
+  "t": "river",
+  "n": "Río Andalién",
+  "a": [
+   "Andalien River",
+   "Andalien River"
+  ],
+  "c": "country:CL"
+ },
+ {
   "id": "river:Q78861",
   "t": "river",
   "n": "Jana",
@@ -30343,14 +30140,13 @@
   "c": "country:RU"
  },
  {
-  "id": "river:Q115456",
+  "id": "river:Q159467",
   "t": "river",
-  "n": "Schilka",
+  "n": "Iller",
   "a": [
-   "Shilka",
-   "Shilka"
+   "Iller"
   ],
-  "c": "country:RU"
+  "c": "country:DE"
  },
  {
   "id": "river:Q201341",
@@ -30360,26 +30156,6 @@
    "Isère"
   ],
   "c": "country:FR"
- },
- {
-  "id": "river:Q202598",
-  "t": "river",
-  "n": "Waag",
-  "a": [
-   "Váh",
-   "Váh"
-  ],
-  "c": "country:SK"
- },
- {
-  "id": "river:Q208302",
-  "t": "river",
-  "n": "Sereth",
-  "a": [
-   "Siret River",
-   "Siret River"
-  ],
-  "c": "country:RO"
  },
  {
   "id": "river:Q27538",
@@ -30455,6 +30231,15 @@
   ]
  },
  {
+  "id": "lake:Q5532",
+  "t": "lake",
+  "n": "Malawisee",
+  "a": [
+   "Lake Malawi",
+   "Lake Malawi"
+  ]
+ },
+ {
   "id": "lake:Q1169",
   "t": "lake",
   "n": "Michigansee",
@@ -30463,15 +30248,6 @@
    "Lake Michigan"
   ],
   "c": "country:US"
- },
- {
-  "id": "lake:Q5532",
-  "t": "lake",
-  "n": "Malawisee",
-  "a": [
-   "Lake Malawi",
-   "Lake Malawi"
-  ]
  },
  {
   "id": "lake:Q125309",
@@ -30521,6 +30297,15 @@
   "c": "country:HU"
  },
  {
+  "id": "lake:Q125888",
+  "t": "lake",
+  "n": "Albertsee",
+  "a": [
+   "Lake Albert",
+   "Lake Albert"
+  ]
+ },
+ {
   "id": "lake:Q134485",
   "t": "lake",
   "n": "Balchaschsee",
@@ -30531,25 +30316,6 @@
   "c": "country:KZ"
  },
  {
-  "id": "lake:Q42191",
-  "t": "lake",
-  "n": "Yssykköl",
-  "a": [
-   "Issyk-Kul",
-   "Issyk-Kul"
-  ],
-  "c": "country:KG"
- },
- {
-  "id": "lake:Q125888",
-  "t": "lake",
-  "n": "Albertsee",
-  "a": [
-   "Lake Albert",
-   "Lake Albert"
-  ]
- },
- {
   "id": "lake:Q6414",
   "t": "lake",
   "n": "Gardasee",
@@ -30558,6 +30324,16 @@
    "Lake Garda"
   ],
   "c": "country:IT"
+ },
+ {
+  "id": "lake:Q42191",
+  "t": "lake",
+  "n": "Yssykköl",
+  "a": [
+   "Issyk-Kul",
+   "Issyk-Kul"
+  ],
+  "c": "country:KG"
  },
  {
   "id": "lake:Q166162",
@@ -30588,15 +30364,6 @@
   ]
  },
  {
-  "id": "lake:Q173596",
-  "t": "lake",
-  "n": "Vänern",
-  "a": [
-   "Vänern"
-  ],
-  "c": "country:SE"
- },
- {
   "id": "lake:Q49650",
   "t": "lake",
   "n": "Loch Ness",
@@ -30604,6 +30371,15 @@
    "Loch Ness"
   ],
   "c": "country:GB"
+ },
+ {
+  "id": "lake:Q173596",
+  "t": "lake",
+  "n": "Vänern",
+  "a": [
+   "Vänern"
+  ],
+  "c": "country:SE"
  },
  {
   "id": "lake:Q173862",
@@ -30758,6 +30534,15 @@
   "c": "country:SE"
  },
  {
+  "id": "lake:Q199938",
+  "t": "lake",
+  "n": "Tonle Sap",
+  "a": [
+   "Tonle Sap"
+  ],
+  "c": "country:KH"
+ },
+ {
   "id": "lake:Q14407",
   "t": "lake",
   "n": "Zürichsee",
@@ -30775,15 +30560,6 @@
    "Lake Ohrid",
    "Lake Ohrid"
   ]
- },
- {
-  "id": "lake:Q199938",
-  "t": "lake",
-  "n": "Tonle Sap",
-  "a": [
-   "Tonle Sap"
-  ],
-  "c": "country:KH"
  },
  {
   "id": "lake:Q233627",
@@ -30921,6 +30697,15 @@
   "c": "country:CN"
  },
  {
+  "id": "lake:Q329266",
+  "t": "lake",
+  "n": "Crater Lake",
+  "a": [
+   "Crater Lake"
+  ],
+  "c": "country:US"
+ },
+ {
   "id": "lake:Q464945",
   "t": "lake",
   "n": "Poopó-See",
@@ -30929,6 +30714,16 @@
    "Poopó Lake"
   ],
   "c": "country:BO"
+ },
+ {
+  "id": "lake:Q140712",
+  "t": "lake",
+  "n": "Tai Hu",
+  "a": [
+   "Lake Tai",
+   "Lake Tai"
+  ],
+  "c": "country:CN"
  },
  {
   "id": "lake:Q203462",
@@ -30950,15 +30745,6 @@
   "c": "country:GB"
  },
  {
-  "id": "lake:Q329266",
-  "t": "lake",
-  "n": "Crater Lake",
-  "a": [
-   "Crater Lake"
-  ],
-  "c": "country:US"
- },
- {
   "id": "lake:Q15648",
   "t": "lake",
   "n": "Iseosee",
@@ -30967,16 +30753,6 @@
    "Lake Iseo"
   ],
   "c": "country:IT"
- },
- {
-  "id": "lake:Q140712",
-  "t": "lake",
-  "n": "Tai Hu",
-  "a": [
-   "Lake Tai",
-   "Lake Tai"
-  ],
-  "c": "country:CN"
  },
  {
   "id": "lake:Q211516",
@@ -31008,14 +30784,12 @@
   "c": "country:CM"
  },
  {
-  "id": "lake:Q651294",
+  "id": "lake:Q68467",
   "t": "lake",
-  "n": "Nam Co",
+  "n": "Lake Champlain",
   "a": [
-   "Namtso",
-   "Namtso"
-  ],
-  "c": "country:CN"
+   "Lake Champlain"
+  ]
  },
  {
   "id": "lake:Q131615",
@@ -31028,6 +30802,16 @@
   "c": "country:DE"
  },
  {
+  "id": "lake:Q651294",
+  "t": "lake",
+  "n": "Nam Co",
+  "a": [
+   "Namtso",
+   "Namtso"
+  ],
+  "c": "country:CN"
+ },
+ {
   "id": "lake:Q156715",
   "t": "lake",
   "n": "Königssee",
@@ -31035,14 +30819,6 @@
    "Königssee"
   ],
   "c": "country:DE"
- },
- {
-  "id": "lake:Q68467",
-  "t": "lake",
-  "n": "Lake Champlain",
-  "a": [
-   "Lake Champlain"
-  ]
  },
  {
   "id": "lake:Q216621",
@@ -31053,6 +30829,15 @@
    "Lake Zaysan"
   ],
   "c": "country:KZ"
+ },
+ {
+  "id": "lake:Q257416",
+  "t": "lake",
+  "n": "Sarykamyschsee",
+  "a": [
+   "Sarygamysh Lake",
+   "Sarygamysh Lake"
+  ]
  },
  {
   "id": "lake:Q334761",
@@ -31079,8 +30864,8 @@
   "t": "lake",
   "n": "Riza-See",
   "a": [
-   "Lake Ritsa",
-   "Lake Ritsa"
+   "Ritsa",
+   "Ritsa"
   ],
   "c": "country:GE"
  },
@@ -31106,29 +30891,20 @@
   "t": "lake",
   "n": "Telezker See",
   "a": [
-   "Teletskoe",
-   "Teletskoe"
+   "Teletskoye",
+   "Teletskoye"
   ],
   "c": "country:RU"
  },
  {
-  "id": "lake:Q257416",
+  "id": "lake:Q673169",
   "t": "lake",
-  "n": "Sarykamyschsee",
+  "n": "Bangweulusee",
   "a": [
-   "Sarygamysh Lake",
-   "Sarygamysh Lake"
-  ]
- },
- {
-  "id": "lake:Q14429",
-  "t": "lake",
-  "n": "Bielersee",
-  "a": [
-   "Lake Biel",
-   "Lake Biel"
+   "Lake Bangweulu",
+   "Lake Bangweulu"
   ],
-  "c": "country:CH"
+  "c": "country:ZM"
  },
  {
   "id": "lake:Q212209",
@@ -31156,6 +30932,16 @@
    "Śniardwy"
   ],
   "c": "country:PL"
+ },
+ {
+  "id": "lake:Q14429",
+  "t": "lake",
+  "n": "Bielersee",
+  "a": [
+   "Lake Biel",
+   "Lake Biel"
+  ],
+  "c": "country:CH"
  },
  {
   "id": "lake:Q158077",
@@ -31186,16 +30972,6 @@
   "c": "country:IN"
  },
  {
-  "id": "lake:Q673169",
-  "t": "lake",
-  "n": "Bangweulusee",
-  "a": [
-   "Lake Bangweulu",
-   "Lake Bangweulu"
-  ],
-  "c": "country:ZM"
- },
- {
   "id": "lake:Q750025",
   "t": "lake",
   "n": "Pool Malebo",
@@ -31212,6 +30988,15 @@
    "Argentino Lake"
   ],
   "c": "country:AR"
+ },
+ {
+  "id": "lake:Q3369",
+  "t": "lake",
+  "n": "Müritz",
+  "a": [
+   "Müritz"
+  ],
+  "c": "country:DE"
  },
  {
   "id": "lake:Q14426",
@@ -31233,15 +31018,6 @@
   "c": "country:SE"
  },
  {
-  "id": "lake:Q714023",
-  "t": "lake",
-  "n": "Himmelssee",
-  "a": [
-   "Heaven Lake",
-   "Heaven Lake"
-  ]
- },
- {
   "id": "lake:Q736707",
   "t": "lake",
   "n": "Lake St. Clair",
@@ -31259,15 +31035,6 @@
    "Lake Chilwa"
   ],
   "c": "country:MW"
- },
- {
-  "id": "lake:Q3369",
-  "t": "lake",
-  "n": "Müritz",
-  "a": [
-   "Müritz"
-  ],
-  "c": "country:DE"
  },
  {
   "id": "lake:Q14442",
@@ -31290,6 +31057,26 @@
   "c": "country:CN"
  },
  {
+  "id": "lake:Q611206",
+  "t": "lake",
+  "n": "Bosten-See",
+  "a": [
+   "Bosten Lake",
+   "Bosten Lake"
+  ],
+  "c": "country:CN"
+ },
+ {
+  "id": "lake:Q645901",
+  "t": "lake",
+  "n": "Manitobasee",
+  "a": [
+   "Lake Manitoba",
+   "Lake Manitoba"
+  ],
+  "c": "country:CA"
+ },
+ {
   "id": "lake:Q720015",
   "t": "lake",
   "n": "Karakul",
@@ -31297,6 +31084,16 @@
    "Karakul"
   ],
   "c": "country:TJ"
+ },
+ {
+  "id": "lake:Q831903",
+  "t": "lake",
+  "n": "Wocheiner See",
+  "a": [
+   "Lake Bohinj",
+   "Lake Bohinj"
+  ],
+  "c": "country:SI"
  },
  {
   "id": "lake:Q886946",
@@ -31307,6 +31104,15 @@
    "Blue Lagoon"
   ],
   "c": "country:IS"
+ },
+ {
+  "id": "lake:Q265336",
+  "t": "lake",
+  "n": "Ammersee",
+  "a": [
+   "Ammersee"
+  ],
+  "c": "country:DE"
  },
  {
   "id": "lake:Q335432",
@@ -31337,24 +31143,14 @@
   "c": "country:MG"
  },
  {
-  "id": "lake:Q611206",
+  "id": "lake:Q683100",
   "t": "lake",
-  "n": "Bosten-See",
+  "n": "Mai-Ndombe-See",
   "a": [
-   "Bosten Lake",
-   "Bosten Lake"
+   "Lake Mai-Ndombe",
+   "Lake Mai-Ndombe"
   ],
-  "c": "country:CN"
- },
- {
-  "id": "lake:Q645901",
-  "t": "lake",
-  "n": "Manitobasee",
-  "a": [
-   "Lake Manitoba",
-   "Lake Manitoba"
-  ],
-  "c": "country:CA"
+  "c": "country:CD"
  },
  {
   "id": "lake:Q790453",
@@ -31365,16 +31161,6 @@
    "Lake Baringo"
   ],
   "c": "country:KE"
- },
- {
-  "id": "lake:Q831903",
-  "t": "lake",
-  "n": "Wocheiner See",
-  "a": [
-   "Lake Bohinj",
-   "Lake Bohinj"
-  ],
-  "c": "country:SI"
  },
  {
   "id": "lake:Q1365115",
@@ -31391,8 +31177,8 @@
   "t": "lake",
   "n": "Texcoco-See",
   "a": [
-   "Lake Texcoco",
-   "Lake Texcoco"
+   "Lake Texcocan",
+   "Lake Texcocan"
   ],
   "c": "country:MX"
  },
@@ -31417,13 +31203,13 @@
   "c": "country:US"
  },
  {
-  "id": "lake:Q265336",
+  "id": "lake:Q226748",
   "t": "lake",
-  "n": "Ammersee",
+  "n": "Zorkulsee",
   "a": [
-   "Ammersee"
-  ],
-  "c": "country:DE"
+   "Zorkul",
+   "Zorkul"
+  ]
  },
  {
   "id": "lake:Q498671",
@@ -31435,14 +31221,12 @@
   "c": "country:AU"
  },
  {
-  "id": "lake:Q683100",
+  "id": "lake:Q845876",
   "t": "lake",
-  "n": "Mai-Ndombe-See",
+  "n": "Lake of the Woods",
   "a": [
-   "Lake Mai-Ndombe",
-   "Lake Mai-Ndombe"
-  ],
-  "c": "country:CD"
+   "Lake of the Woods"
+  ]
  },
  {
   "id": "lake:Q14436",
@@ -31520,15 +31304,6 @@
   "c": "country:RU"
  },
  {
-  "id": "mountain:Q43512",
-  "t": "mountain",
-  "n": "K2",
-  "a": [
-   "K2"
-  ],
-  "c": "country:PK"
- },
- {
   "id": "mountain:Q72303",
   "t": "mountain",
   "n": "Ararat",
@@ -31537,6 +31312,15 @@
    "Mount Ararat"
   ],
   "c": "country:TR"
+ },
+ {
+  "id": "mountain:Q43512",
+  "t": "mountain",
+  "n": "K2",
+  "a": [
+   "K2"
+  ],
+  "c": "country:PK"
  },
  {
   "id": "mountain:Q80344",
@@ -31579,7 +31363,9 @@
   "id": "mountain:Q130018",
   "t": "mountain",
   "n": "Denali",
-  "a": [],
+  "a": [
+   "Denali"
+  ],
   "c": "country:US"
  },
  {
@@ -31628,6 +31414,16 @@
   "c": "country:NP"
  },
  {
+  "id": "mountain:Q377485",
+  "t": "mountain",
+  "n": "Sinai",
+  "a": [
+   "Mount Sinai",
+   "Mount Sinai"
+  ],
+  "c": "country:EG"
+ },
+ {
   "id": "mountain:Q169986",
   "t": "mountain",
   "n": "Makalu",
@@ -31665,16 +31461,6 @@
   "c": "country:US"
  },
  {
-  "id": "mountain:Q377485",
-  "t": "mountain",
-  "n": "Sinai",
-  "a": [
-   "Mount Sinai",
-   "Mount Sinai"
-  ],
-  "c": "country:EG"
- },
- {
   "id": "mountain:Q168702",
   "t": "mountain",
   "n": "Lhotse",
@@ -31692,6 +31478,15 @@
   "c": "country:AU"
  },
  {
+  "id": "mountain:Q14081",
+  "t": "mountain",
+  "n": "Chimborazo",
+  "a": [
+   "Chimborazo"
+  ],
+  "c": "country:EC"
+ },
+ {
   "id": "mountain:Q170089",
   "t": "mountain",
   "n": "Cho Oyu",
@@ -31700,13 +31495,13 @@
   ]
  },
  {
-  "id": "mountain:Q14081",
+  "id": "mountain:Q4675",
   "t": "mountain",
-  "n": "Chimborazo",
+  "n": "Mount St. Helens",
   "a": [
-   "Chimborazo"
+   "Mount St. Helens"
   ],
-  "c": "country:EC"
+  "c": "country:US"
  },
  {
   "id": "mountain:Q170070",
@@ -31772,6 +31567,14 @@
   "c": "country:ID"
  },
  {
+  "id": "mountain:Q3375",
+  "t": "mountain",
+  "n": "Zugspitze",
+  "a": [
+   "Zugspitze"
+  ]
+ },
+ {
   "id": "mountain:Q120306",
   "t": "mountain",
   "n": "Mount Logan",
@@ -31779,14 +31582,6 @@
    "Mount Logan"
   ],
   "c": "country:CA"
- },
- {
-  "id": "mountain:Q3375",
-  "t": "mountain",
-  "n": "Zugspitze",
-  "a": [
-   "Zugspitze"
-  ]
  },
  {
   "id": "mountain:Q168714",
@@ -31808,6 +31603,16 @@
   "c": "country:ZA"
  },
  {
+  "id": "mountain:Q216059",
+  "t": "mountain",
+  "n": "Tai Shan",
+  "a": [
+   "Mount Tai",
+   "Mount Tai"
+  ],
+  "c": "country:CN"
+ },
+ {
   "id": "mountain:Q233836",
   "t": "mountain",
   "n": "Nevado Ojos del Salado",
@@ -31817,31 +31622,14 @@
   ]
  },
  {
-  "id": "mountain:Q187138",
+  "id": "mountain:Q1484",
   "t": "mountain",
-  "n": "Hidden Peak",
+  "n": "Mayon",
   "a": [
-   "Gasherbrum",
-   "Gasherbrum"
-  ]
- },
- {
-  "id": "mountain:Q186853",
-  "t": "mountain",
-  "n": "Gasherbrum II",
-  "a": [
-   "Gasherbrum II"
-  ]
- },
- {
-  "id": "mountain:Q216059",
-  "t": "mountain",
-  "n": "Tai Shan",
-  "a": [
-   "Mount Tai",
-   "Mount Tai"
+   "Mayon Volcano",
+   "Mayon Volcano"
   ],
-  "c": "country:CN"
+  "c": "country:PH"
  },
  {
   "id": "mountain:Q60967",
@@ -31854,13 +31642,13 @@
   "c": "country:MY"
  },
  {
-  "id": "mountain:Q194057",
+  "id": "mountain:Q187138",
   "t": "mountain",
-  "n": "Mount Rainier",
+  "n": "Hidden Peak",
   "a": [
-   "Mount Rainier"
-  ],
-  "c": "country:US"
+   "Gasherbrum",
+   "Gasherbrum"
+  ]
  },
  {
   "id": "mountain:Q1451",
@@ -31870,6 +31658,14 @@
    "Pinatubo"
   ],
   "c": "country:PH"
+ },
+ {
+  "id": "mountain:Q186853",
+  "t": "mountain",
+  "n": "Gasherbrum II",
+  "a": [
+   "Gasherbrum II"
+  ]
  },
  {
   "id": "mountain:Q5059",
@@ -31882,6 +31678,15 @@
   "c": "country:NZ"
  },
  {
+  "id": "mountain:Q194057",
+  "t": "mountain",
+  "n": "Mount Rainier",
+  "a": [
+   "Mount Rainier"
+  ],
+  "c": "country:US"
+ },
+ {
   "id": "mountain:Q203568",
   "t": "mountain",
   "n": "Aragaz",
@@ -31890,16 +31695,6 @@
    "Mount Aragats"
   ],
   "c": "country:AM"
- },
- {
-  "id": "mountain:Q1484",
-  "t": "mountain",
-  "n": "Mayon",
-  "a": [
-   "Mayon Volcano",
-   "Mayon Volcano"
-  ],
-  "c": "country:PH"
  },
  {
   "id": "mountain:Q205976",
@@ -31922,16 +31717,6 @@
   "c": "country:GR"
  },
  {
-  "id": "mountain:Q181476",
-  "t": "mountain",
-  "n": "Cotopaxi",
-  "a": [
-   "Cotopaxi volcano",
-   "Cotopaxi volcano"
-  ],
-  "c": "country:EC"
- },
- {
   "id": "mountain:Q238147",
   "t": "mountain",
   "n": "Citlaltépetl",
@@ -31951,6 +31736,26 @@
   "c": "country:SI"
  },
  {
+  "id": "mountain:Q181476",
+  "t": "mountain",
+  "n": "Cotopaxi",
+  "a": [
+   "Cotopaxi volcano",
+   "Cotopaxi volcano"
+  ],
+  "c": "country:EC"
+ },
+ {
+  "id": "mountain:Q194215",
+  "t": "mountain",
+  "n": "Amsterdam-Insel",
+  "a": [
+   "Île Amsterdam",
+   "Île Amsterdam"
+  ],
+  "c": "country:FR"
+ },
+ {
   "id": "mountain:Q211529",
   "t": "mountain",
   "n": "Khan Tengri",
@@ -31968,14 +31773,14 @@
   "c": "country:BT"
  },
  {
-  "id": "mountain:Q194215",
+  "id": "mountain:Q3388",
   "t": "mountain",
-  "n": "Amsterdam-Insel",
+  "n": "Großglockner",
   "a": [
-   "Île Amsterdam",
-   "Île Amsterdam"
+   "Grossglockner",
+   "Grossglockner"
   ],
-  "c": "country:FR"
+  "c": "country:AT"
  },
  {
   "id": "mountain:Q207680",
@@ -31986,16 +31791,6 @@
    "Mount Kazbek"
   ],
   "c": "country:RU"
- },
- {
-  "id": "mountain:Q3388",
-  "t": "mountain",
-  "n": "Großglockner",
-  "a": [
-   "Grossglockner",
-   "Grossglockner"
-  ],
-  "c": "country:AT"
  },
  {
   "id": "mountain:Q76309",
@@ -32017,16 +31812,6 @@
   "c": "country:IS"
  },
  {
-  "id": "mountain:Q210252",
-  "t": "mountain",
-  "n": "Kljutschewskaja Sopka",
-  "a": [
-   "Klyuchevskaya Sopka",
-   "Klyuchevskaya Sopka"
-  ],
-  "c": "country:RU"
- },
- {
   "id": "mountain:Q207917",
   "t": "mountain",
   "n": "Nemrut Dağı",
@@ -32037,14 +31822,14 @@
   "c": "country:TR"
  },
  {
-  "id": "mountain:Q216894",
+  "id": "mountain:Q210252",
   "t": "mountain",
-  "n": "Arafat",
+  "n": "Kljutschewskaja Sopka",
   "a": [
-   "Mount Arafat",
-   "Mount Arafat"
+   "Klyuchevskaya Sopka",
+   "Klyuchevskaya Sopka"
   ],
-  "c": "country:SA"
+  "c": "country:RU"
  },
  {
   "id": "mountain:Q235539",
@@ -32054,6 +31839,16 @@
    "Mount Whitney"
   ],
   "c": "country:US"
+ },
+ {
+  "id": "mountain:Q216894",
+  "t": "mountain",
+  "n": "Arafat",
+  "a": [
+   "Mount Arafat",
+   "Mount Arafat"
+  ],
+  "c": "country:SA"
  },
  {
   "id": "mountain:Q190562",
@@ -32073,6 +31868,25 @@
    "Nanda Devi"
   ],
   "c": "country:IN"
+ },
+ {
+  "id": "mountain:Q4777",
+  "t": "mountain",
+  "n": "Roraima-Tepui",
+  "a": [
+   "Mount Roraima",
+   "Mount Roraima"
+  ]
+ },
+ {
+  "id": "mountain:Q193785",
+  "t": "mountain",
+  "n": "Berg Tabor",
+  "a": [
+   "Mount Tabor",
+   "Mount Tabor"
+  ],
+  "c": "country:IL"
  },
  {
   "id": "mountain:Q207132",
@@ -32104,23 +31918,14 @@
   "c": "country:UA"
  },
  {
-  "id": "mountain:Q4777",
+  "id": "mountain:Q214696",
   "t": "mountain",
-  "n": "Roraima-Tepui",
+  "n": "Nyiragongo",
   "a": [
-   "Mount Roraima",
-   "Mount Roraima"
-  ]
- },
- {
-  "id": "mountain:Q158470",
-  "t": "mountain",
-  "n": "Agung",
-  "a": [
-   "Mount Agung",
-   "Mount Agung"
+   "Mount Nyiragongo",
+   "Mount Nyiragongo"
   ],
-  "c": "country:ID"
+  "c": "country:CD"
  },
  {
   "id": "mountain:Q4425",
@@ -32132,14 +31937,14 @@
   "c": "country:CH"
  },
  {
-  "id": "mountain:Q193785",
+  "id": "mountain:Q158470",
   "t": "mountain",
-  "n": "Berg Tabor",
+  "n": "Agung",
   "a": [
-   "Mount Tabor",
-   "Mount Tabor"
+   "Mount Agung",
+   "Mount Agung"
   ],
-  "c": "country:IL"
+  "c": "country:ID"
  },
  {
   "id": "mountain:Q617511",
@@ -32161,16 +31966,6 @@
   "c": "country:BR"
  },
  {
-  "id": "mountain:Q214696",
-  "t": "mountain",
-  "n": "Nyiragongo",
-  "a": [
-   "Mount Nyiragongo",
-   "Mount Nyiragongo"
-  ],
-  "c": "country:CD"
- },
- {
   "id": "mountain:Q231620",
   "t": "mountain",
   "n": "Paricutín",
@@ -32190,12 +31985,41 @@
   ]
  },
  {
+  "id": "mountain:Q455963",
+  "t": "mountain",
+  "n": "Apo",
+  "a": [
+   "Mount Apo",
+   "Mount Apo"
+  ],
+  "c": "country:PH"
+ },
+ {
   "id": "mountain:Q672936",
   "t": "mountain",
   "n": "Rysy",
   "a": [
    "Rysy"
   ]
+ },
+ {
+  "id": "mountain:Q15312",
+  "t": "mountain",
+  "n": "Jungfrau",
+  "a": [
+   "Jungfrau"
+  ],
+  "c": "country:CH"
+ },
+ {
+  "id": "mountain:Q41413",
+  "t": "mountain",
+  "n": "Pik Kommunisma",
+  "a": [
+   "Ismoil Somoni Peak",
+   "Ismoil Somoni Peak"
+  ],
+  "c": "country:TJ"
  },
  {
   "id": "mountain:Q81213",
@@ -32225,13 +32049,23 @@
   ]
  },
  {
-  "id": "mountain:Q15312",
+  "id": "mountain:Q332762",
   "t": "mountain",
-  "n": "Jungfrau",
+  "n": "Pik Pobedy",
   "a": [
-   "Jungfrau"
+   "Jengish Chokusu",
+   "Jengish Chokusu"
+  ]
+ },
+ {
+  "id": "mountain:Q134927",
+  "t": "mountain",
+  "n": "Emei Shan",
+  "a": [
+   "Mount Emei",
+   "Mount Emei"
   ],
-  "c": "country:CH"
+  "c": "country:CN"
  },
  {
   "id": "mountain:Q204821",
@@ -32253,35 +32087,6 @@
   "c": "country:BG"
  },
  {
-  "id": "mountain:Q332762",
-  "t": "mountain",
-  "n": "Pik Pobedy",
-  "a": [
-   "Jengish Chokusu",
-   "Jengish Chokusu"
-  ]
- },
- {
-  "id": "mountain:Q455963",
-  "t": "mountain",
-  "n": "Apo",
-  "a": [
-   "Mount Apo",
-   "Mount Apo"
-  ],
-  "c": "country:PH"
- },
- {
-  "id": "mountain:Q41413",
-  "t": "mountain",
-  "n": "Pik Kommunisma",
-  "a": [
-   "Ismoil Somoni Peak",
-   "Ismoil Somoni Peak"
-  ],
-  "c": "country:TJ"
- },
- {
   "id": "mountain:Q60789",
   "t": "mountain",
   "n": "Sri Pada",
@@ -32292,16 +32097,6 @@
   "c": "country:LK"
  },
  {
-  "id": "mountain:Q134927",
-  "t": "mountain",
-  "n": "Emei Shan",
-  "a": [
-   "Mount Emei",
-   "Mount Emei"
-  ],
-  "c": "country:CN"
- },
- {
   "id": "mountain:Q217457",
   "t": "mountain",
   "n": "Schchara",
@@ -32309,6 +32104,15 @@
    "Shkhara",
    "Shkhara"
   ]
+ },
+ {
+  "id": "mountain:Q233351",
+  "t": "mountain",
+  "n": "Nevado del Ruiz",
+  "a": [
+   "Nevado del Ruiz"
+  ],
+  "c": "country:CO"
  },
  {
   "id": "mountain:Q695221",
@@ -32331,15 +32135,6 @@
   "c": "country:SM"
  },
  {
-  "id": "mountain:Q233351",
-  "t": "mountain",
-  "n": "Nevado del Ruiz",
-  "a": [
-   "Nevado del Ruiz"
-  ],
-  "c": "country:CO"
- },
- {
   "id": "mountain:Q503433",
   "t": "mountain",
   "n": "Tubqal",
@@ -32348,6 +32143,16 @@
    "Jbel Toubkal"
   ],
   "c": "country:MA"
+ },
+ {
+  "id": "mountain:Q724367",
+  "t": "mountain",
+  "n": "Belucha",
+  "a": [
+   "Belukha Mountain",
+   "Belukha Mountain"
+  ],
+  "c": "country:RU"
  },
  {
   "id": "mountain:Q203942",
@@ -32397,16 +32202,6 @@
   "c": "country:TW"
  },
  {
-  "id": "mountain:Q724367",
-  "t": "mountain",
-  "n": "Belucha",
-  "a": [
-   "Belukha Mountain",
-   "Belukha Mountain"
-  ],
-  "c": "country:RU"
- },
- {
   "id": "mountain:Q818475",
   "t": "mountain",
   "n": "Taal",
@@ -32424,6 +32219,25 @@
    "Devils Tower"
   ],
   "c": "country:US"
+ },
+ {
+  "id": "mountain:Q3403",
+  "t": "mountain",
+  "n": "Dufourspitze",
+  "a": [
+   "Dufourspitze"
+  ],
+  "c": "country:CH"
+ },
+ {
+  "id": "mountain:Q126804",
+  "t": "mountain",
+  "n": "Berg Erciyes",
+  "a": [
+   "Mount Erciyes",
+   "Mount Erciyes"
+  ],
+  "c": "country:TR"
  },
  {
   "id": "mountain:Q182913",
@@ -32453,13 +32267,14 @@
   "c": "country:GB"
  },
  {
-  "id": "mountain:Q3403",
+  "id": "mountain:Q272593",
   "t": "mountain",
-  "n": "Dufourspitze",
+  "n": "Sajama",
   "a": [
-   "Dufourspitze"
+   "Nevado Sajama",
+   "Nevado Sajama"
   ],
-  "c": "country:CH"
+  "c": "country:BO"
  },
  {
   "id": "mountain:Q120314",
@@ -32470,16 +32285,6 @@
    "Mount Wutai"
   ],
   "c": "country:CN"
- },
- {
-  "id": "mountain:Q126804",
-  "t": "mountain",
-  "n": "Berg Erciyes",
-  "a": [
-   "Mount Erciyes",
-   "Mount Erciyes"
-  ],
-  "c": "country:TR"
  },
  {
   "id": "mountain:Q200935",
@@ -32499,16 +32304,6 @@
    "Mount Herzl"
   ],
   "c": "country:IL"
- },
- {
-  "id": "mountain:Q272593",
-  "t": "mountain",
-  "n": "Sajama",
-  "a": [
-   "Nevado Sajama",
-   "Nevado Sajama"
-  ],
-  "c": "country:BO"
  },
  {
   "id": "mountain:Q312818",
@@ -32539,6 +32334,24 @@
   "c": "country:GT"
  },
  {
+  "id": "mountain:Q4168",
+  "t": "mountain",
+  "n": "Loreley",
+  "a": [
+   "Loreley"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "mountain:Q16525",
+  "t": "mountain",
+  "n": "Mönch",
+  "a": [
+   "Mönch"
+  ],
+  "c": "country:CH"
+ },
+ {
   "id": "mountain:Q201914",
   "t": "mountain",
   "n": "Katla",
@@ -32546,6 +32359,26 @@
    "Katla"
   ],
   "c": "country:IS"
+ },
+ {
+  "id": "mountain:Q503368",
+  "t": "mountain",
+  "n": "Carrantuohill",
+  "a": [
+   "Carrauntoohil",
+   "Carrauntoohil"
+  ],
+  "c": "country:IE"
+ },
+ {
+  "id": "mountain:Q622616",
+  "t": "mountain",
+  "n": "Lu Shan",
+  "a": [
+   "Mount Lu",
+   "Mount Lu"
+  ],
+  "c": "country:CN"
  },
  {
   "id": "mountain:Q746524",
@@ -32566,11 +32399,11 @@
   ]
  },
  {
-  "id": "mountain:Q16525",
+  "id": "mountain:Q16648",
   "t": "mountain",
-  "n": "Mönch",
+  "n": "Monte San Giorgio",
   "a": [
-   "Mönch"
+   "Monte San Giorgio"
   ],
   "c": "country:CH"
  },
@@ -32583,6 +32416,15 @@
    "Tungurahua volcano"
   ],
   "c": "country:EC"
+ },
+ {
+  "id": "mountain:Q213704",
+  "t": "mountain",
+  "n": "Pico Bolívar",
+  "a": [
+   "Pico Bolívar"
+  ],
+  "c": "country:VE"
  },
  {
   "id": "mountain:Q275435",
@@ -32605,16 +32447,6 @@
   "c": "country:SD"
  },
  {
-  "id": "mountain:Q503368",
-  "t": "mountain",
-  "n": "Carrantuohill",
-  "a": [
-   "Carrauntoohil",
-   "Carrauntoohil"
-  ],
-  "c": "country:IE"
- },
- {
   "id": "mountain:Q506938",
   "t": "mountain",
   "n": "Corcovado",
@@ -32622,71 +32454,6 @@
    "Corcovado"
   ],
   "c": "country:BR"
- },
- {
-  "id": "mountain:Q622616",
-  "t": "mountain",
-  "n": "Lu Shan",
-  "a": [
-   "Mount Lu",
-   "Mount Lu"
-  ],
-  "c": "country:CN"
- },
- {
-  "id": "mountain:Q746787",
-  "t": "mountain",
-  "n": "Ol Doinyo Lengai",
-  "a": [
-   "Ol Doinyo Lengai"
-  ],
-  "c": "country:TZ"
- },
- {
-  "id": "mountain:Q1315012",
-  "t": "mountain",
-  "n": "Snæfellsjökull",
-  "a": [
-   "Snæfellsjökull"
-  ],
-  "c": "country:IS"
- },
- {
-  "id": "mountain:Q1514176",
-  "t": "mountain",
-  "n": "Jamantau",
-  "a": [
-   "Mount Yamantau",
-   "Mount Yamantau"
-  ],
-  "c": "country:RU"
- },
- {
-  "id": "mountain:Q4168",
-  "t": "mountain",
-  "n": "Loreley",
-  "a": [
-   "Loreley"
-  ],
-  "c": "country:DE"
- },
- {
-  "id": "mountain:Q16648",
-  "t": "mountain",
-  "n": "Monte San Giorgio",
-  "a": [
-   "Monte San Giorgio"
-  ],
-  "c": "country:CH"
- },
- {
-  "id": "mountain:Q213704",
-  "t": "mountain",
-  "n": "Pico Bolívar",
-  "a": [
-   "Pico Bolívar"
-  ],
-  "c": "country:VE"
  },
  {
   "id": "mountain:Q679590",
@@ -32699,22 +32466,23 @@
   "c": "country:ID"
  },
  {
-  "id": "mountain:Q732115",
+  "id": "mountain:Q746787",
   "t": "mountain",
-  "n": "Montserrat",
+  "n": "Ol Doinyo Lengai",
   "a": [
-   "Montserrat"
+   "Ol Doinyo Lengai"
   ],
-  "c": "country:ES"
+  "c": "country:TZ"
  },
  {
-  "id": "mountain:Q838587",
+  "id": "mountain:Q791652",
   "t": "mountain",
-  "n": "Pik Lenin",
+  "n": "Awatschinskaja Sopka",
   "a": [
-   "Lenin Peak",
-   "Lenin Peak"
-  ]
+   "Avachinsky",
+   "Avachinsky"
+  ],
+  "c": "country:RU"
  },
  {
   "id": "mountain:Q847323",
@@ -32736,6 +32504,44 @@
   "c": "country:CN"
  },
  {
+  "id": "mountain:Q1010335",
+  "t": "mountain",
+  "n": "Burchan Chaldun",
+  "a": [
+   "Burkhan Khaldun",
+   "Burkhan Khaldun"
+  ],
+  "c": "country:MN"
+ },
+ {
+  "id": "mountain:Q1315012",
+  "t": "mountain",
+  "n": "Snæfellsjökull",
+  "a": [
+   "Snæfellsjökull"
+  ],
+  "c": "country:IS"
+ },
+ {
+  "id": "mountain:Q1514176",
+  "t": "mountain",
+  "n": "Jamantau",
+  "a": [
+   "Mount Yamantau",
+   "Mount Yamantau"
+  ],
+  "c": "country:RU"
+ },
+ {
+  "id": "mountain:Q123782",
+  "t": "mountain",
+  "n": "Fansipan",
+  "a": [
+   "Fansipan"
+  ],
+  "c": "country:VN"
+ },
+ {
   "id": "mountain:Q235062",
   "t": "mountain",
   "n": "Galeras",
@@ -32743,6 +32549,15 @@
    "Galeras"
   ],
   "c": "country:CO"
+ },
+ {
+  "id": "mountain:Q732115",
+  "t": "mountain",
+  "n": "Montserrat",
+  "a": [
+   "Montserrat"
+  ],
+  "c": "country:ES"
  },
  {
   "id": "mountain:Q750190",
@@ -32755,25 +32570,6 @@
   "c": "country:KG"
  },
  {
-  "id": "mountain:Q791652",
-  "t": "mountain",
-  "n": "Awatschinskaja Sopka",
-  "a": [
-   "Avachinsky",
-   "Avachinsky"
-  ],
-  "c": "country:RU"
- },
- {
-  "id": "mountain:Q814113",
-  "t": "mountain",
-  "n": "Beerenberg",
-  "a": [
-   "Beerenberg"
-  ],
-  "c": "country:NO"
- },
- {
   "id": "mountain:Q825347",
   "t": "mountain",
   "n": "Colima",
@@ -32783,14 +32579,13 @@
   "c": "country:MX"
  },
  {
-  "id": "mountain:Q1010335",
+  "id": "mountain:Q838587",
   "t": "mountain",
-  "n": "Burchan Chaldun",
+  "n": "Pik Lenin",
   "a": [
-   "Burkhan Khaldun",
-   "Burkhan Khaldun"
-  ],
-  "c": "country:MN"
+   "Lenin Peak",
+   "Lenin Peak"
+  ]
  },
  {
   "id": "mountain:Q15265",
@@ -32803,31 +32598,13 @@
   "c": "country:CH"
  },
  {
-  "id": "mountain:Q695846",
+  "id": "mountain:Q814113",
   "t": "mountain",
-  "n": "Nyamuragira",
+  "n": "Beerenberg",
   "a": [
-   "Nyamuragira"
+   "Beerenberg"
   ],
-  "c": "country:CD"
- },
- {
-  "id": "mountain:Q123782",
-  "t": "mountain",
-  "n": "Fansipan",
-  "a": [
-   "Fansipan"
-  ],
-  "c": "country:VN"
- },
- {
-  "id": "mountain:Q215138",
-  "t": "mountain",
-  "n": "Fitz Roy",
-  "a": [
-   "Mount Fitz Roy",
-   "Mount Fitz Roy"
-  ]
+  "c": "country:NO"
  },
  {
   "id": "mountain:Q309098",
@@ -32839,6 +32616,15 @@
   "c": "country:TZ"
  },
  {
+  "id": "mountain:Q215138",
+  "t": "mountain",
+  "n": "Fitz Roy",
+  "a": [
+   "Mount Fitz Roy",
+   "Mount Fitz Roy"
+  ]
+ },
+ {
   "id": "mountain:Q378943",
   "t": "mountain",
   "n": "Witoscha",
@@ -32847,6 +32633,16 @@
    "Vitosha"
   ],
   "c": "country:BG"
+ },
+ {
+  "id": "mountain:Q630579",
+  "t": "mountain",
+  "n": "Muztagata",
+  "a": [
+   "Muztagh Ata",
+   "Muztagh Ata"
+  ],
+  "c": "country:CN"
  },
  {
   "id": "mountain:Q686841",
@@ -32867,6 +32663,14 @@
   ]
  },
  {
+  "id": "mountain:Q770496",
+  "t": "mountain",
+  "n": "Mount Saint Elias",
+  "a": [
+   "Mount Saint Elias"
+  ]
+ },
+ {
   "id": "mountain:Q15117",
   "t": "mountain",
   "n": "Dom",
@@ -32878,7 +32682,7 @@
  {
   "id": "mountain:Q154372",
   "t": "mountain",
-  "n": "Montecassino (Berg)",
+  "n": "Montecassino",
   "a": [
    "Monte Cassino",
    "Monte Cassino"
@@ -32903,6 +32707,14 @@
    "Phou Bia"
   ],
   "c": "country:LA"
+ },
+ {
+  "id": "mountain:Q255010",
+  "t": "mountain",
+  "n": "Parinacota",
+  "a": [
+   "Parinacota"
+  ]
  },
  {
   "id": "mountain:Q275662",
@@ -32949,14 +32761,6 @@
   "c": "country:US"
  },
  {
-  "id": "mountain:Q770496",
-  "t": "mountain",
-  "n": "Mount Saint Elias",
-  "a": [
-   "Mount Saint Elias"
-  ]
- },
- {
   "id": "mountain:Q819979",
   "t": "mountain",
   "n": "Olympos",
@@ -32965,6 +32769,16 @@
    "Mount Olympus"
   ],
   "c": "country:CY"
+ },
+ {
+  "id": "mountain:Q839630",
+  "t": "mountain",
+  "n": "Korjakskaja Sopka",
+  "a": [
+   "Koryaksky",
+   "Koryaksky"
+  ],
+  "c": "country:RU"
  },
  {
   "id": "mountain:Q1137644",
@@ -33004,6 +32818,15 @@
   "c": "country:IT"
  },
  {
+  "id": "mountain:Q155721",
+  "t": "mountain",
+  "n": "Brocken",
+  "a": [
+   "Brocken"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "mountain:Q215516",
   "t": "mountain",
   "n": "Helikon",
@@ -33014,12 +32837,13 @@
   "c": "country:GR"
  },
  {
-  "id": "mountain:Q255010",
+  "id": "mountain:Q277441",
   "t": "mountain",
-  "n": "Parinacota",
+  "n": "Mount Wilhelm",
   "a": [
-   "Parinacota"
-  ]
+   "Mount Wilhelm"
+  ],
+  "c": "country:PG"
  },
  {
   "id": "mountain:Q404728",
@@ -33031,22 +32855,22 @@
   "c": "country:FR"
  },
  {
+  "id": "mountain:Q540520",
+  "t": "mountain",
+  "n": "Har Meron",
+  "a": [
+   "Meron",
+   "Meron"
+  ],
+  "c": "country:IL"
+ },
+ {
   "id": "mountain:Q582128",
   "t": "mountain",
   "n": "Gyachung Kang",
   "a": [
    "Gyachung Kang"
   ]
- },
- {
-  "id": "mountain:Q630579",
-  "t": "mountain",
-  "n": "Muztagata",
-  "a": [
-   "Muztagh Ata",
-   "Muztagh Ata"
-  ],
-  "c": "country:CN"
  },
  {
   "id": "mountain:Q641588",
@@ -33068,14 +32892,23 @@
   ]
  },
  {
-  "id": "mountain:Q839630",
+  "id": "mountain:Q822326",
   "t": "mountain",
-  "n": "Korjakskaja Sopka",
+  "n": "Tahat",
   "a": [
-   "Koryaksky",
-   "Koryaksky"
+   "Mount Tahat",
+   "Mount Tahat"
   ],
-  "c": "country:RU"
+  "c": "country:DZ"
+ },
+ {
+  "id": "mountain:Q870063",
+  "t": "mountain",
+  "n": "Hkakabo Razi",
+  "a": [
+   "Hkakabo Razi"
+  ],
+  "c": "country:MM"
  },
  {
   "id": "mountain:Q928681",
@@ -33126,6 +32959,26 @@
   "c": "country:CH"
  },
  {
+  "id": "mountain:Q48877",
+  "t": "mountain",
+  "n": "Schiwelutsch",
+  "a": [
+   "Shiveluch",
+   "Shiveluch"
+  ],
+  "c": "country:RU"
+ },
+ {
+  "id": "mountain:Q62467",
+  "t": "mountain",
+  "n": "Comapedrosa",
+  "a": [
+   "Coma Pedrosa",
+   "Coma Pedrosa"
+  ],
+  "c": "country:AD"
+ },
+ {
   "id": "mountain:Q83659",
   "t": "mountain",
   "n": "Psiloritis",
@@ -33145,22 +32998,14 @@
   "c": "country:BO"
  },
  {
-  "id": "mountain:Q155721",
+  "id": "mountain:Q322824",
   "t": "mountain",
-  "n": "Brocken",
+  "n": "Botrange",
   "a": [
-   "Brocken"
+   "Signal de Botrange",
+   "Signal de Botrange"
   ],
-  "c": "country:DE"
- },
- {
-  "id": "mountain:Q277441",
-  "t": "mountain",
-  "n": "Mount Wilhelm",
-  "a": [
-   "Mount Wilhelm"
-  ],
-  "c": "country:PG"
+  "c": "country:BE"
  },
  {
   "id": "mountain:Q451697",
@@ -33182,16 +33027,6 @@
   "c": "country:KP"
  },
  {
-  "id": "mountain:Q540520",
-  "t": "mountain",
-  "n": "Har Meron",
-  "a": [
-   "Meron",
-   "Meron"
-  ],
-  "c": "country:IL"
- },
- {
   "id": "mountain:Q578862",
   "t": "mountain",
   "n": "Pico Cristóbal Colón",
@@ -33211,43 +33046,32 @@
   "c": "country:CN"
  },
  {
-  "id": "mountain:Q822326",
+  "id": "mountain:Q854295",
   "t": "mountain",
-  "n": "Tahat",
+  "n": "Masherbrum",
   "a": [
-   "Mount Tahat",
-   "Mount Tahat"
+   "Masherbrum"
   ],
-  "c": "country:DZ"
+  "c": "country:PK"
  },
  {
-  "id": "mountain:Q870063",
+  "id": "mountain:Q1139538",
   "t": "mountain",
-  "n": "Hkakabo Razi",
+  "n": "Nuptse",
   "a": [
-   "Hkakabo Razi"
+   "Nuptse"
   ],
-  "c": "country:MM"
+  "c": "country:NP"
  },
  {
-  "id": "mountain:Q48877",
+  "id": "mountain:Q14052",
   "t": "mountain",
-  "n": "Schiwelutsch",
+  "n": "Sangay",
   "a": [
-   "Shiveluch",
-   "Shiveluch"
+   "Sangay volcano",
+   "Sangay volcano"
   ],
-  "c": "country:RU"
- },
- {
-  "id": "mountain:Q62467",
-  "t": "mountain",
-  "n": "Comapedrosa",
-  "a": [
-   "Coma Pedrosa",
-   "Coma Pedrosa"
-  ],
-  "c": "country:AD"
+  "c": "country:EC"
  },
  {
   "id": "mountain:Q211665",
@@ -33257,16 +33081,6 @@
    "Askja"
   ],
   "c": "country:IS"
- },
- {
-  "id": "mountain:Q322824",
-  "t": "mountain",
-  "n": "Botrange",
-  "a": [
-   "Signal de Botrange",
-   "Signal de Botrange"
-  ],
-  "c": "country:BE"
  },
  {
   "id": "mountain:Q586212",
@@ -33285,6 +33099,15 @@
    "Mount Baker"
   ],
   "c": "country:US"
+ },
+ {
+  "id": "mountain:Q648551",
+  "t": "mountain",
+  "n": "Nevado del Huila",
+  "a": [
+   "Nevado del Huila"
+  ],
+  "c": "country:CO"
  },
  {
   "id": "mountain:Q692922",
@@ -33324,14 +33147,24 @@
   "c": "country:IS"
  },
  {
-  "id": "mountain:Q14052",
+  "id": "mountain:Q1050238",
   "t": "mountain",
-  "n": "Sangay",
+  "n": "Namjagbarwa",
   "a": [
-   "Sangay volcano",
-   "Sangay volcano"
+   "Namcha Barwa",
+   "Namcha Barwa"
   ],
-  "c": "country:EC"
+  "c": "country:CN"
+ },
+ {
+  "id": "mountain:Q1140980",
+  "t": "mountain",
+  "n": "Song Shan",
+  "a": [
+   "Mount Song",
+   "Mount Song"
+  ],
+  "c": "country:CN"
  },
  {
   "id": "mountain:Q15122",
@@ -33607,9 +33440,9 @@
   "t": "region",
   "n": "Provinz Tierra del Fuego",
   "a": [
-   "Tierra del Fuego, Antarctica and South Atlantic Islands Province",
+   "Tierra del Fuego Province",
    "Tierra del Fuego",
-   "Tierra del Fuego, Antarctica and South Atlantic Islands Province"
+   "Tierra del Fuego Province"
   ],
   "c": "country:AR"
  },
@@ -33645,11 +33478,11 @@
  {
   "id": "region:AR-Z",
   "t": "region",
-  "n": "Nationalpark Los Glaciares",
+  "n": "Provinz Santa Cruz",
   "a": [
-   "Los Glaciares National Park",
+   "Santa Cruz Province",
    "Santa Cruz",
-   "Los Glaciares National Park"
+   "Santa Cruz Province"
   ],
   "c": "country:AR"
  },
@@ -33823,11 +33656,9 @@
  {
   "id": "region:BE-VAN",
   "t": "region",
-  "n": "Provinz Antwerpen",
+  "n": "Antwerpen",
   "a": [
-   "Province of Antwerp",
-   "Antwerpen",
-   "Province of Antwerp"
+   "Antwerp"
   ],
   "c": "country:BE"
  },
@@ -33883,9 +33714,9 @@
   "t": "region",
   "n": "Wallonische Region",
   "a": [
-   "Walloon Region",
+   "Wallonia",
    "Wallonien",
-   "Walloon Region"
+   "Wallonia"
   ],
   "c": "country:BE"
  },
@@ -33912,11 +33743,9 @@
  {
   "id": "region:BE-WLG",
   "t": "region",
-  "n": "Provinz Lüttich",
+  "n": "Lüttich",
   "a": [
-   "Province of Liege",
-   "Lüttich",
-   "Province of Liege"
+   "Liege"
   ],
   "c": "country:BE"
  },
@@ -33925,20 +33754,18 @@
   "t": "region",
   "n": "Provinz Luxemburg",
   "a": [
-   "province of Luxembourg",
+   "Luxembourg Province",
    "Luxemburg",
-   "province of Luxembourg"
+   "Luxembourg Province"
   ],
   "c": "country:BE"
  },
  {
   "id": "region:BE-WNA",
   "t": "region",
-  "n": "Provinz Namur",
+  "n": "Namur",
   "a": [
-   "Province of Namur",
-   "Namur",
-   "Province of Namur"
+   "Namur"
   ],
   "c": "country:BE"
  },
@@ -33947,8 +33774,9 @@
   "t": "region",
   "n": "Oblast Sofia-Stadt",
   "a": [
+   "Sofia City Province",
    "Sofia City",
-   "Sofia City",
+   "Sofia City Province",
    "Sofia-Stadt"
   ],
   "c": "country:BG"
@@ -34276,9 +34104,8 @@
  {
   "id": "region:BR-SP",
   "t": "region",
-  "n": "São Paulo (Staat)",
+  "n": "São Paulo",
   "a": [
-   "São Paulo",
    "São Paulo"
   ],
   "c": "country:BR"
@@ -34295,9 +34122,9 @@
   "t": "region",
   "n": "Breszkaja Woblasz",
   "a": [
-   "Byerastsye Region",
+   "Brest region",
    "Brest",
-   "Byerastsye Region"
+   "Brest region"
   ],
   "c": "country:BY"
  },
@@ -34327,9 +34154,9 @@
   "t": "region",
   "n": "Woblast Hrodna",
   "a": [
-   "Horadnia Region",
+   "Grodno Region",
    "Grodno",
-   "Horadnia Region"
+   "Grodno Region"
   ],
   "c": "country:BY"
  },
@@ -34338,9 +34165,9 @@
   "t": "region",
   "n": "Woblast Mahiljou",
   "a": [
-   "Mahilyow Region",
+   "Mogilev Region",
    "Mogilev",
-   "Mahilyow Region"
+   "Mogilev Region"
   ],
   "c": "country:BY"
  },
@@ -34521,10 +34348,11 @@
  {
   "id": "region:CH-BE",
   "t": "region",
-  "n": "Kleines Schneehorn",
+  "n": "Kanton Bern",
   "a": [
-   "Kleines Schneehorn",
-   "Bern"
+   "Canton of Berne",
+   "Bern",
+   "Canton of Berne"
   ],
   "c": "country:CH"
  },
@@ -34898,9 +34726,9 @@
   "t": "region",
   "n": "Región del Maule",
   "a": [
-   "Maule Región",
+   "Maule Region",
    "Maule",
-   "Maule Región"
+   "Maule Region"
   ],
   "c": "country:CL"
  },
@@ -36304,7 +36132,7 @@
  {
   "id": "region:FI-12",
   "t": "region",
-  "n": "Österbotten",
+  "n": "Ostbottnien",
   "a": [
    "Ostrobothnia",
    "Ostrobothnia"
@@ -36833,9 +36661,8 @@
  {
   "id": "region:HU-DU",
   "t": "region",
-  "n": "Neustadt an der Donau",
+  "n": "Dunaújváros",
   "a": [
-   "Dunaújváros",
    "Dunaújváros"
   ],
   "c": "country:HU"
@@ -37235,12 +37062,11 @@
  {
   "id": "region:ID-JT",
   "t": "region",
-  "n": "Provinz in Indonesien",
+  "n": "Jawa Tengah",
   "a": [
    "Central Java",
    "Zentraljava",
-   "Central Java",
-   "in Indonesien"
+   "Central Java"
   ],
   "c": "country:ID"
  },
@@ -37690,7 +37516,9 @@
   "id": "region:IT-82",
   "t": "region",
   "n": "Sizilien",
-  "a": [],
+  "a": [
+   "Sicily"
+  ],
   "c": "country:IT"
  },
  {
@@ -37707,8 +37535,9 @@
   "t": "region",
   "n": "Hokkaidō",
   "a": [
+   "Hokkaido Prefecture",
    "Hokkaido",
-   "Hokkaido"
+   "Hokkaido Prefecture"
   ],
   "c": "country:JP"
  },
@@ -38448,12 +38277,11 @@
  {
   "id": "region:LV-015",
   "t": "region",
-  "n": "Bezirk Balvi",
+  "n": "Bezirksgemeinde Balvi",
   "a": [
    "Balvi Municipality",
    "Balvu novads",
-   "Balvi Municipality",
-   "Balvi"
+   "Balvi Municipality"
   ],
   "c": "country:LV"
  },
@@ -38471,12 +38299,11 @@
  {
   "id": "region:LV-022",
   "t": "region",
-  "n": "Bezirk Cēsis",
+  "n": "Bezirksgemeinde Cēsis",
   "a": [
    "Cēsis Municipality",
    "Cēsu novads",
-   "Cēsis Municipality",
-   "Cēsis"
+   "Cēsis Municipality"
   ],
   "c": "country:LV"
  },
@@ -39469,9 +39296,8 @@
  {
   "id": "region:NL-ZE",
   "t": "region",
-  "n": "Seeland",
+  "n": "Zeeland",
   "a": [
-   "Zeeland",
    "Zeeland"
   ],
   "c": "country:NL"
@@ -39491,9 +39317,7 @@
   "id": "region:NO-03",
   "t": "region",
   "n": "Oslo",
-  "a": [
-   "Oslo"
-  ],
+  "a": [],
   "c": "country:NO"
  },
  {
@@ -39956,9 +39780,9 @@
   "t": "region",
   "n": "Autonomer Kreis der Chanten und Mansen/Jugra",
   "a": [
-   "Khanty-Mansi Autonomous District",
+   "Khanty-Mansi Autonomous Okrug",
    "Khanty-Mansiysk Autonomous Okrug – Ugra",
-   "Khanty-Mansi Autonomous District"
+   "Khanty-Mansi Autonomous Okrug"
   ],
   "c": "country:RU"
  },
@@ -40020,9 +39844,8 @@
   "t": "region",
   "n": "Karelien",
   "a": [
-   "Karelia",
    "Republic of Karelia",
-   "Karelia"
+   "Republic of Karelia"
   ],
   "c": "country:RU"
  },
@@ -40117,9 +39940,8 @@
   "t": "region",
   "n": "Autonomer Kreis der Nenzen",
   "a": [
-   "Nenets Autonomous District",
    "Nenets Autonomous Okrug",
-   "Nenets Autonomous District"
+   "Nenets Autonomous Okrug"
   ],
   "c": "country:RU"
  },
@@ -40954,8 +40776,11 @@
  {
   "id": "region:UA-40",
   "t": "region",
-  "n": "Sevastopol",
-  "a": [],
+  "n": "Sewastopol",
+  "a": [
+   "Sevastopol",
+   "Sevastopol"
+  ],
   "c": "country:UA"
  },
  {
@@ -41143,9 +40968,7 @@
   "id": "region:US-AZ",
   "t": "region",
   "n": "Arizona",
-  "a": [
-   "Arizona"
-  ],
+  "a": [],
   "c": "country:US"
  },
  {
@@ -41404,8 +41227,9 @@
  {
   "id": "region:US-NM",
   "t": "region",
-  "n": "New Mexico",
+  "n": "Neumexiko",
   "a": [
+   "New Mexico",
    "New Mexico"
   ],
   "c": "country:US"
@@ -41593,11 +41417,11 @@
  {
   "id": "license_plate:AT-BM",
   "t": "license_plate",
-  "n": "Bruck an der Mur",
+  "n": "Bruck-Mürzzuschlag",
   "a": [
-   "Bezirk Bruck an der Mur",
    "Bezirk Bruck-Mürzzuschlag",
-   "Bruck-Mürzzuschlag"
+   "Bezirk Bruck an der Mur",
+   "Bruck an der Mur"
   ],
   "c": "country:AT"
  },
@@ -41676,11 +41500,11 @@
  {
   "id": "license_plate:AT-FB",
   "t": "license_plate",
-  "n": "Feldbach",
+  "n": "Südoststeiermark",
   "a": [
-   "Bezirk Feldbach",
    "Bezirk Südoststeiermark",
-   "Südoststeiermark"
+   "Bezirk Feldbach",
+   "Feldbach"
   ],
   "c": "country:AT"
  },
@@ -42744,6 +42568,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-ALF",
+  "t": "license_plate",
+  "n": "Hildesheim",
+  "a": [
+   "Landkreis Hildesheim"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-ALZ",
   "t": "license_plate",
   "n": "Aschaffenburg",
@@ -43030,7 +42863,7 @@
  {
   "id": "license_plate:DE-BK",
   "t": "license_plate",
-  "n": "Schwäbisch Hall",
+  "n": "Rems-Murr-Kreis",
   "a": [
    "Landkreis Schwäbisch Hall",
    "Landkreis Börde",
@@ -43170,6 +43003,24 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-BRL",
+  "t": "license_plate",
+  "n": "Goslar",
+  "a": [
+   "Landkreis Goslar"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-BRV",
+  "t": "license_plate",
+  "n": "Rotenburg (Wümme)",
+  "a": [
+   "Landkreis Rotenburg (Wümme)"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-BS",
   "t": "license_plate",
   "n": "Braunschweig",
@@ -43277,6 +43128,15 @@
   "n": "Cloppenburg",
   "a": [
    "Landkreis Cloppenburg"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-CLZ",
+  "t": "license_plate",
+  "n": "Goslar",
+  "a": [
+   "Landkreis Goslar"
   ],
   "c": "country:DE"
  },
@@ -43520,6 +43380,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-DUD",
+  "t": "license_plate",
+  "n": "Göttingen",
+  "a": [
+   "Landkreis Göttingen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-DUEW",
   "t": "license_plate",
   "n": "Bad Dürkheim",
@@ -43538,10 +43407,28 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-DZ",
+  "t": "license_plate",
+  "n": "Nordsachsen",
+  "a": [
+   "Landkreis Nordsachsen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-E",
   "t": "license_plate",
   "n": "Essen",
   "a": [],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-EB",
+  "t": "license_plate",
+  "n": "Nordsachsen",
+  "a": [
+   "Landkreis Nordsachsen"
+  ],
   "c": "country:DE"
  },
  {
@@ -43615,6 +43502,15 @@
   "n": "Eichsfeld",
   "a": [
    "Landkreis Eichsfeld"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-EIN",
+  "t": "license_plate",
+  "n": "Northeim",
+  "a": [
+   "Landkreis Northeim"
   ],
   "c": "country:DE"
  },
@@ -43961,6 +43857,15 @@
   "t": "license_plate",
   "n": "Gera",
   "a": [],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-GAN",
+  "t": "license_plate",
+  "n": "Northeim",
+  "a": [
+   "Landkreis Northeim"
+  ],
   "c": "country:DE"
  },
  {
@@ -44319,9 +44224,9 @@
  {
   "id": "license_plate:DE-HB",
   "t": "license_plate",
-  "n": "Bremen",
+  "n": "Bremerhaven",
   "a": [
-   "Bremerhaven"
+   "Bremen"
   ],
   "c": "country:DE"
  },
@@ -44353,11 +44258,20 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-HCH",
+  "t": "license_plate",
+  "n": "Freudenstadt",
+  "a": [
+   "Landkreis Freudenstadt"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-HD",
   "t": "license_plate",
-  "n": "Rhein-Neckar-Kreis",
+  "n": "Heidelberg",
   "a": [
-   "Heidelberg"
+   "Rhein-Neckar-Kreis"
   ],
   "c": "country:DE"
  },
@@ -44505,6 +44419,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-HMUE",
+  "t": "license_plate",
+  "n": "Göttingen",
+  "a": [
+   "Landkreis Göttingen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-HN",
   "t": "license_plate",
   "n": "Heilbronn",
@@ -44537,6 +44460,15 @@
   "n": "Holzminden",
   "a": [
    "Landkreis Holzminden"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-HOR",
+  "t": "license_plate",
+  "n": "Freudenstadt",
+  "a": [
+   "Landkreis Freudenstadt"
   ],
   "c": "country:DE"
  },
@@ -45016,6 +44948,15 @@
   "n": "Dahme-Spreewald",
   "a": [
    "Landkreis Dahme-Spreewald"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-LEO",
+  "t": "license_plate",
+  "n": "Böblingen",
+  "a": [
+   "Landkreis Böblingen"
   ],
   "c": "country:DE"
  },
@@ -45737,6 +45678,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-NOR",
+  "t": "license_plate",
+  "n": "Aurich",
+  "a": [
+   "Landkreis Aurich"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-NP",
   "t": "license_plate",
   "n": "Ostprignitz-Ruppin",
@@ -45751,6 +45701,15 @@
   "n": "Neuwied",
   "a": [
    "Landkreis Neuwied"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-NT",
+  "t": "license_plate",
+  "n": "Esslingen",
+  "a": [
+   "Landkreis Esslingen"
   ],
   "c": "country:DE"
  },
@@ -45912,6 +45871,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-OHA",
+  "t": "license_plate",
+  "n": "Göttingen",
+  "a": [
+   "Landkreis Göttingen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-OEHR",
   "t": "license_plate",
   "n": "Hohenlohekreis",
@@ -46007,6 +45975,15 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-OZ",
+  "t": "license_plate",
+  "n": "Nordsachsen",
+  "a": [
+   "Landkreis Nordsachsen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-P",
   "t": "license_plate",
   "n": "Potsdam",
@@ -46094,9 +46071,9 @@
  {
   "id": "license_plate:DE-PF",
   "t": "license_plate",
-  "n": "Enzkreis",
+  "n": "Pforzheim",
   "a": [
-   "Pforzheim"
+   "Enzkreis"
   ],
   "c": "country:DE"
  },
@@ -46283,6 +46260,15 @@
   "n": "Roth",
   "a": [
    "Landkreis Roth"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-RI",
+  "t": "license_plate",
+  "n": "Schaumburg",
+  "a": [
+   "Landkreis Schaumburg"
   ],
   "c": "country:DE"
  },
@@ -46606,15 +46592,6 @@
   "n": "Wunsiedel i. Fichtelgebirge",
   "a": [
    "Landkreis Wunsiedel i. Fichtelgebirge"
-  ],
-  "c": "country:DE"
- },
- {
-  "id": "license_plate:DE-SF",
-  "t": "license_plate",
-  "n": "Oberallgäu",
-  "a": [
-   "Landkreis Oberallgäu"
   ],
   "c": "country:DE"
  },
@@ -47006,11 +46983,29 @@
   "c": "country:DE"
  },
  {
+  "id": "license_plate:DE-TG",
+  "t": "license_plate",
+  "n": "Nordsachsen",
+  "a": [
+   "Landkreis Nordsachsen"
+  ],
+  "c": "country:DE"
+ },
+ {
   "id": "license_plate:DE-TIR",
   "t": "license_plate",
   "n": "Tirschenreuth",
   "a": [
    "Landkreis Tirschenreuth"
+  ],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-TO",
+  "t": "license_plate",
+  "n": "Nordsachsen",
+  "a": [
+   "Landkreis Nordsachsen"
   ],
   "c": "country:DE"
  },
@@ -47115,9 +47110,9 @@
  {
   "id": "license_plate:DE-UL",
   "t": "license_plate",
-  "n": "Alb-Donau-Kreis",
+  "n": "Ulm",
   "a": [
-   "Ulm"
+   "Alb-Donau-Kreis"
   ],
   "c": "country:DE"
  },
@@ -47151,6 +47146,15 @@
   "t": "license_plate",
   "n": "Vogtlandkreis",
   "a": [],
+  "c": "country:DE"
+ },
+ {
+  "id": "license_plate:DE-VAI",
+  "t": "license_plate",
+  "n": "Ludwigsburg",
+  "a": [
+   "Landkreis Ludwigsburg"
+  ],
   "c": "country:DE"
  },
  {
@@ -47491,7 +47495,10 @@
   "id": "license_plate:DE-WOL",
   "t": "license_plate",
   "n": "Ortenaukreis",
-  "a": [],
+  "a": [
+   "Landkreis Freudenstadt",
+   "Freudenstadt"
+  ],
   "c": "country:DE"
  },
  {

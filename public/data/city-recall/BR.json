@@ -333,7 +333,7 @@
    "geonameId": "3450554"
   },
   {
-   "id": "city:BR-fortaleza",
+   "id": "city:geonames-3399415",
    "name": "Fortaleza",
    "aliases": [
     "Ceara",
@@ -946,7 +946,7 @@
    "geonameId": "3388368"
   },
   {
-   "id": "city:geonames-3467747",
+   "id": "city:BR-campo-grande",
    "name": "Campo Grande",
    "aliases": [
     "CGR",
@@ -29508,8 +29508,8 @@
     "Colonia Leopoldina",
     "Leopoldina"
    ],
-   "lat": -8.90889,
-   "lon": -35.725,
+   "lat": -8.916,
+   "lon": -35.724,
    "population": 15949,
    "geonameId": "3401944"
   },
